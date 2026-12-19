@@ -1,0 +1,151 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "特殊功能房间设计",
+   "c": [
+    {
+     "t": "冷库与动物房设计注意点",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On one project, we found a problem with the cold room.",
+         "在一个项目中，我们发现冷库有一个问题。"
+        ],
+        [
+         "The slab was not lowered, so the finished floor of the cold room was twenty centimetres higher than the floor outside.",
+         "楼板没有下沉，所以冷库的完成面比外面的地面高了二十厘米。"
+        ],
+        [
+         "Since then, I ask for the slab to be lowered by twenty to thirty centimetres wherever there is a cold room.",
+         "从那以后，凡是有冷库的地方，我都要求楼板下沉二十到三十厘米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A cold room needs thick insulation under the floor, and that raises the finished level.",
+         "冷库地面下需要厚保温层，这会抬高完成面。"
+        ],
+        [
+         "So the structural engineer should know about it early, before the slab is designed.",
+         "所以结构工程师要尽早知道，最好在楼板设计之前。"
+        ],
+        [
+         "Raising it early avoids a costly change later.",
+         "尽早提出可以避免后期代价高昂的修改。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the animal room, my rule is to avoid clean wall panels.",
+         "对于动物房，我的原则是不用洁净墙板。"
+        ],
+        [
+         "I also avoid epoxy or polyurethane floors.",
+         "我也不用环氧或聚氨酯地面。"
+        ],
+        [
+         "Instead, we use tiles on the walls and the floor, and aluminium panels on the ceiling.",
+         "我们墙面和地面直接用地砖，顶面用铝扣板吊顶。"
+        ],
+        [
+         "The floor also needs a slope, so that animal waste can be washed away easily.",
+         "地面还要做坡度，保证动物粪便能冲洗干净。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Animal rooms are washed often, so every surface must resist water and cleaning chemicals.",
+         "动物房经常冲洗，所以所有表面都要耐水、耐清洁剂。"
+        ],
+        [
+         "Floor drains should be easy to clean, and the slope should lead the water to them.",
+         "地漏要便于清洁，坡度要把水引向地漏。"
+        ],
+        [
+         "A useful sentence is: based on our past experience, we recommend this, to avoid problems during operation.",
+         "一句有用的话：根据我们以往的经验，我们建议这样做，以避免运行中的问题。"
+        ],
+        [
+         "Explaining the reason, not only the rule, helps the client accept your design.",
+         "解释原因，而不只是讲规则，能帮助客户接受你的设计。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "Tell me about a lesson you learned from a past project.",
+        "说说你从以往项目中学到的一个教训。"
+       ],
+       "a": [
+        [
+         "On one project, the cold room floor ended up twenty centimetres above the floor outside, because the slab was not lowered.",
+         "在一个项目中，冷库地面最后比外面高了二十厘米，因为楼板没有下沉。"
+        ],
+        [
+         "Since then, I check with the structural engineer early, and I ask for a twenty to thirty centimetre drop wherever there is a cold room.",
+         "从那以后，我会尽早和结构工程师确认，凡是有冷库的地方都要求下沉二十到三十厘米。"
+        ],
+        [
+         "This way, we avoid rework and keep the floor levels aligned.",
+         "这样我们就避免了返工，也保证了地面标高一致。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What would you consider when designing an animal room?",
+        "设计动物房时你会考虑什么？"
+       ],
+       "a": [
+        [
+         "I would choose finishes that can be washed often, such as tiles on the floor and the walls.",
+         "我会选择能经常冲洗的饰面，比如地面和墙面用地砖。"
+        ],
+        [
+         "I would avoid clean wall panels and epoxy floors, and I would design a slope toward the drains.",
+         "我会避免洁净墙板和环氧地面，并设计朝向地漏的坡度。"
+        ],
+        [
+         "I would also confirm the requirements with the client early.",
+         "我还会尽早和客户确认各项要求。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "slab": "楼板",
+      "insulation": "保温层",
+      "centimetres": "厘米",
+      "structural": "结构的",
+      "epoxy": "环氧",
+      "polyurethane": "聚氨酯",
+      "aluminium": "铝",
+      "tiles": "地砖",
+      "slope": "坡度",
+      "drains": "地漏",
+      "finishes": "饰面",
+      "rework": "返工",
+      "finished": "完成的",
+      "panels": "板材",
+      "resist": "抵抗，耐",
+      "chemicals": "化学品"
+     }
+    }
+   ]
+  }
+ ]
+}

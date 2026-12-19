@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "洁净室与生产厂房设计",
+   "c": [
+    {
+     "t": "洁净厂房布局评审会",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On one project, I joined a layout review meeting with the client for a new manufacturing facility.",
+         "在一个项目中，我参加了与客户的新厂房布局评审会。"
+        ],
+        [
+         "My job was to record the decisions and update the floor plans.",
+         "我的工作是记录决定并更新平面图。"
+        ],
+        [
+         "The first topic was the sterilization room.",
+         "第一个议题是灭菌室。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In a meeting like this, it helps to open with the agenda and the goal.",
+         "这类会议开头最好先讲议程和目标。"
+        ],
+        [
+         "For example: today we need to confirm the room layout, the cleanroom grades, and the door directions.",
+         "比如：今天我们要确认房间布局、洁净等级和开门方向。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The client wanted the room to fit two VHP sterilizers, so we increased its size.",
+         "客户希望灭菌室放得下两台 VHP 灭菌器，所以我们把房间加大了。"
+        ],
+        [
+         "We also kept at least six hundred millimetres around each machine for maintenance.",
+         "我们还在每台设备周围留了至少六百毫米的维修空间。"
+        ],
+        [
+         "In the warehouse, we added a unisex toilet near the material area.",
+         "在仓库里，我们在物料区附近加了一个男女通用的厕所。"
+        ],
+        [
+         "We also checked the door and the path for moving the production equipment in.",
+         "我们还核对了生产设备搬运进场的门和通道。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you confirm a point, summarize it clearly: so we agree to this, and I will update the drawing by Friday.",
+         "确认一个事项时要清楚复述：所以我们同意这样做，我会在周五前更新图纸。"
+        ],
+        [
+         "If you are unsure, say: could you clarify what you mean by that?",
+         "如果不确定，可以说：你能说明一下这是什么意思吗？"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the cleanrooms, the team agreed to keep the grades proposed earlier.",
+         "对于洁净室，团队同意保持之前建议的等级。"
+        ],
+        [
+         "The gowning room and the soda blasting room would be designed as ISO 8.",
+         "更衣室和喷砂室按 ISO 8 设计。"
+        ],
+        [
+         "I also reminded everyone to show the return air shaft in every cleanroom.",
+         "我还提醒大家要在每个洁净室里画出回风井。"
+        ],
+        [
+         "Finally, the doors should swing toward the higher pressure room.",
+         "最后，门应朝压力较高的房间开启。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Cleanroom doors usually swing toward the higher pressure side, so the pressure helps keep them closed.",
+         "洁净室的门通常朝压力较高的一侧开启，让压差帮助门保持关闭。"
+        ],
+        [
+         "Sliding doors are generally not recommended, because the gaps are hard to seal and clean.",
+         "一般不建议用推拉门，因为缝隙难以密封和清洁。"
+        ],
+        [
+         "A good closing line is: let me confirm the action items before we finish.",
+         "一个好的结束语是：结束前我再确认一下待办事项。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "Tell me about a design review meeting you attended.",
+        "说说你参加过的一次设计评审会。"
+       ],
+       "a": [
+        [
+         "On one project, I joined a layout review with the client for a new cleanroom facility.",
+         "在一个项目中，我参加了与客户的新洁净厂房布局评审。"
+        ],
+        [
+         "I recorded the decisions, such as the sterilizer room size and the door directions, and updated the plans afterwards.",
+         "我记录了各项决定，比如灭菌室尺寸和开门方向，会后更新了图纸。"
+        ],
+        [
+         "As a result, the client confirmed the layout in the next meeting.",
+         "结果客户在下次会议上确认了布局。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you make sure everyone agrees on the action items?",
+        "你如何确保大家对待办事项达成一致？"
+       ],
+       "a": [
+        [
+         "At the end of the meeting, I summarize each decision, the owner, and the deadline.",
+         "会议结束时，我会复述每项决定、负责人和截止日期。"
+        ],
+        [
+         "Then I send the notes by email on the same day, so there is a clear record.",
+         "然后我当天就把纪要用邮件发出，留下清楚的记录。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "sterilizer": "灭菌器",
+      "vhp": "汽化过氧化氢",
+      "gowning": "更衣",
+      "cleanroom": "洁净室",
+      "cleanrooms": "洁净室",
+      "pressure": "压力，压差",
+      "shaft": "井道",
+      "sliding": "推拉的",
+      "warehouse": "仓库",
+      "unisex": "男女通用的",
+      "maintenance": "维修",
+      "agenda": "议程",
+      "grades": "等级",
+      "swing": "（门）开启",
+      "clarify": "澄清，说明",
+      "summarize": "总结，复述",
+      "sterilization": "灭菌",
+      "layout": "布局",
+      "millimetres": "毫米"
+     }
+    }
+   ]
+  },
+  {
+   "n": "建筑规范与无障碍",
+   "c": [
+    {
+     "t": "无障碍卫生间设计要点",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On a recent project, the client asked whether the building needed an accessible toilet.",
+         "在最近的项目中，客户问建筑里是否需要无障碍厕所。"
+        ],
+        [
+         "I checked the local code and collected reference drawings from the design standard atlas.",
+         "我查了当地规范，并收集了标准图集里的参考图。"
+        ],
+        [
+         "Then I summarized the key requirements for the team.",
+         "然后我把关键要求总结给团队。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "An accessible toilet must let a wheelchair user enter, turn around, and use every fixture.",
+         "无障碍厕所必须让轮椅使用者能进入、回转并使用所有设施。"
+        ],
+        [
+         "The turning circle should be at least one point five metres in diameter.",
+         "回转直径不应小于一点五米。"
+        ],
+        [
+         "The door should have a clear width of at least eight hundred millimetres, and it should open outward.",
+         "门的净宽不应小于八百毫米，并且应向外开启。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In my notes, the toilet for women needs at least one accessible stall and one accessible washbasin.",
+         "我的笔记里写着，女厕至少需要一个无障碍厕位和一个无障碍洗手盆。"
+        ],
+        [
+         "The toilet for men needs the same, plus one accessible urinal.",
+         "男厕同样需要，另外还要一个无障碍小便器。"
+        ],
+        [
+         "I also marked the stair details, because the step height and the handrails have strict requirements.",
+         "我还标注了楼梯的细节，因为踏步高度和扶手都有严格要求。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Grab bars are important: a horizontal bar at about nine hundred millimetres, and a vertical bar beside the toilet.",
+         "抓杆很重要：约九百毫米高处设水平抓杆，马桶旁设竖向抓杆。"
+        ],
+        [
+         "Many designs also include an emergency call button, a coat hook, and a shelf.",
+         "很多设计还包括紧急呼叫按钮、挂衣钩和置物台。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "When I explained this to the client, I used the drawings to show the turning circle and the door width.",
+         "向客户解释时，我用图纸展示回转圆和门宽。"
+        ],
+        [
+         "We considered building one at the reception area, using the space the landlord reserved for toilets.",
+         "我们考虑在接待区建一个，用业主预留给厕所的空间。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: according to the code, we need to provide this facility, and here is how it fits.",
+         "一句很有用的话：根据规范，我们需要提供这项设施，这是它的布置方式。"
+        ],
+        [
+         "Always check the latest local code before finalizing the design.",
+         "定稿前一定要核对最新的当地规范。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "What are the key requirements of an accessible toilet?",
+        "无障碍厕所的关键要求有哪些？"
+       ],
+       "a": [
+        [
+         "First, a wheelchair user must be able to turn, so we keep a circle of at least one point five metres.",
+         "第一，轮椅使用者必须能回转，所以我们保留至少一点五米的圆。"
+        ],
+        [
+         "Second, the door needs a clear width of eight hundred millimetres and should open outward.",
+         "第二，门需要八百毫米的净宽，并且应向外开启。"
+        ],
+        [
+         "Third, we provide grab bars, an emergency call button, and an accessible washbasin.",
+         "第三，我们提供抓杆、紧急呼叫按钮和无障碍洗手盆。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you check that a design complies with the code?",
+        "你如何检查设计是否符合规范？"
+       ],
+       "a": [
+        [
+         "I review the relevant code clauses and compare them with the drawings.",
+         "我会查阅相关规范条文，并与图纸对照。"
+        ],
+        [
+         "When I am unsure, I ask the reviewer or the authority for confirmation, and I record the answer.",
+         "不确定时，我会向审查人员或主管部门确认，并记录答复。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "accessible": "无障碍的",
+      "wheelchair": "轮椅",
+      "stall": "厕位",
+      "urinal": "小便器",
+      "washbasin": "洗手盆",
+      "diameter": "直径",
+      "outward": "向外",
+      "code": "规范",
+      "landlord": "业主，房东",
+      "reception": "接待区",
+      "comply": "符合",
+      "complies": "符合",
+      "fixture": "洁具，设施",
+      "atlas": "图集",
+      "handrails": "扶手",
+      "emergency": "紧急",
+      "reserved": "预留的",
+      "clause": "条文",
+      "clauses": "条文"
+     }
+    }
+   ]
+  }
+ ]
+}

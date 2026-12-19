@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>我的职场英语训练场</title>
+<meta name="claude:search" content="A personal workplace English practice page for construction and BIM professionals. Each chapter is one topic written as a short passage that mixes the learner's own experience with general knowledge, plus interview questions with model answers. Practise listening, speaking, reading and typing, similar to a daily English listening app.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fff;--card:#fff;--tx:#3c3c3c;--sub:#7a7a7a;--ac:#58cc02;--acd:#58a700;--bd:#e5e5e5;--ok:#58a700;--bad:#ea2b2b;--me:#1cb0f6;--ai:#ce82ff;--q:#ffc800;--soft:#ddf4ff;--softb:#84d8ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#131f24;--card:#1f2c34;--tx:#f1f7fb;--sub:#9fb3bf;--bd:#37464f;--ok:#58cc02;--bad:#ff6b6b;--soft:#1b3a4b;--softb:#1cb0f6}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#131f24;--card:#1f2c34;--tx:#f1f7fb;--sub:#9fb3bf;--bd:#37464f;--ok:#58cc02;--bad:#ff6b6b;--soft:#1b3a4b;--softb:#1cb0f6}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:600 16px/1.6 "Nunito","PingFang SC","Microsoft YaHei",-apple-system,Helvetica,Arial,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:26px;font-weight:800;color:var(--ac);margin:4px 0 12px}
+select,button,textarea{font:inherit;font-weight:700;color:var(--tx);background:var(--card);border:2px solid var(--bd);border-radius:14px;padding:8px 14px}
+button{cursor:pointer;border-bottom-width:4px}
+button:active{transform:translateY(2px);border-bottom-width:2px}
+button.p{background:var(--ac);border-color:var(--acd);color:#fff}
+button[disabled]{opacity:.4;cursor:default}
+.tabs{display:flex;gap:8px;margin:10px 0}.tabs button{flex:1;padding:10px 0;font-size:15px}
+.tabs button.on{background:var(--soft);border-color:var(--softb);color:var(--me)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.chip{display:inline-flex;gap:6px;align-items:center;padding:6px 14px;border:2px solid var(--bd);border-radius:999px;font-weight:800}
+.g{background:var(--card);border:2px solid var(--bd);border-bottom-width:4px;border-left:8px solid var(--me);border-radius:16px;padding:8px 14px;margin:12px 0}
+.g.ai{border-left-color:var(--ai)}.g.q{border-left-color:var(--q)}
+.g.cur{background:var(--soft)}
+.lab{font-size:13px;font-weight:800;color:var(--sub)}
+.s{padding:8px 0;border-bottom:2px dashed var(--bd);cursor:pointer}.s:last-child{border:0}
+.s.cur{background:var(--soft);border-radius:12px;padding:8px 10px}
+.en{font-size:18px;font-weight:700}.q .s:first-of-type .en{font-weight:800}.zh{color:var(--sub);font-size:14px}
+.blind .en{filter:blur(7px)}
+.wd{cursor:pointer;border-bottom:2px dotted var(--me)}
+.sy{cursor:pointer;border-bottom:2px dotted var(--sub)}
+.tip{position:sticky;bottom:8px;background:var(--card);border:2px solid var(--me);border-bottom-width:4px;border-radius:16px;padding:10px 14px;margin-top:12px;min-height:24px;max-height:45vh;overflow:auto}
+.ty{font:700 21px/2 ui-monospace,Menlo,Consolas,monospace;word-break:break-word;background:var(--card);border:2px solid var(--bd);border-bottom-width:4px;border-radius:16px;padding:12px 14px;letter-spacing:1px}
+.ty .g1{color:var(--ok)}.ty .r{color:var(--bad);text-decoration:underline}.ty .u{color:var(--sub)}.ty .c{border-left:3px solid var(--me)}
+textarea.hid{position:absolute;opacity:0;pointer-events:none;height:1px}
+.sm{font-size:13px;color:var(--sub)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.tile{background:var(--card);border:2px solid var(--bd);border-bottom-width:4px;border-radius:16px;padding:10px 12px;cursor:pointer}
+.tile:active{transform:translateY(2px)}
+.tile.rc{border-color:var(--ac)}.tile.off{cursor:default;color:var(--sub)}
+details.cat{margin:14px 0}
+summary{list-style:none;font-weight:800;font-size:17px;cursor:pointer;padding:12px 16px;border-radius:16px;color:#fff;border-bottom:4px solid rgba(0,0,0,.18)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"▸";float:right}details[open] summary::after{content:"▾"}
+summary .sm{color:rgba(255,255,255,.9);font-weight:600}
+.cc{display:flex;gap:12px;align-items:center;padding:12px;border:2px solid var(--bd);border-bottom-width:4px;border-radius:16px;margin:10px 0;cursor:pointer}
+.cc:active{transform:translateY(2px)}.cc.off{opacity:.55;cursor:default}
+.ico{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;flex:none;background:var(--bd)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0;z-index:5}
+</style>
+</head>
+<body>
+<div class="w">
+<h1>👷 职场英语 <span class=sm>Work English</span></h1>
+<div id="home"></div>
+<div id="prac" hidden>
+<div class="row"><button id="bk">← 返回目录</button><select id="vo" title="选择朗读声音"></select></div>
+<div class="sm" id="crumb"></div>
+<div class="tabs" id="src"></div>
+<div class="tabs" id="tabs"></div>
+<div id="main"></div>
+<div class="tip" id="tip">点击句子播放或暂停，空格键也可以。点带虚线的单词查看释义。</div>
+</div>
+<div id="vb" hidden></div>
+</div>
+<script>
+var ME="🧑 我的经验",AI="🤖 AI 补充";
+var CH=[
+{t:"BIM 碰撞检查：从发现到关闭",a:[
+{k:"me",s:[["On my last project, I ran weekly clash detection for a large commercial building.","在上一个项目中，我每周为一栋大型商业建筑做碰撞检查。"],["Most clashes were between ducts and structural beams.","大部分碰撞发生在风管和结构梁之间。"],["I always walked the site with the foreman before sending any change request.","发出任何变更请求之前，我总会和工长一起去现场看。"]]},
+{k:"ai",s:[["A typical clash workflow has four steps: detect, assign, resolve, and verify.","典型的碰撞处理流程有四步：发现、分配、解决、验证。"],["Each clash should have one clear owner and a due date.","每个碰撞点都应有明确的负责人和截止日期。"],["Hard clashes are physical overlaps, while soft clashes break clearance or maintenance space.","硬碰撞是实体重叠，软碰撞是违反净距或检修空间。"]]},
+{k:"me",s:[["Once, a clash near the ceiling looked minor in the model.","有一次，吊顶附近的碰撞在模型里看起来很小。"],["On site, however, the installation team had no room to work.","但在现场，安装队根本没有操作空间。"],["So I proposed shifting the duct fifty millimetres and updating the model the same day.","于是我建议把风管移动五十毫米，并当天更新模型。"]]},
+{k:"ai",s:[["Good communication means stating the problem, the impact, and your proposed solution.","好的沟通要说清问题、影响和你的建议方案。"],["For example: there is a clash on level three, it blocks the beam, so I suggest rerouting the duct.","比如：三层有碰撞，影响了梁，所以我建议把风管改线。"]]}],
+iv:[{q:["Can you describe how you handle clash detection on a project?","你能描述一下你在项目中如何处理碰撞检查吗？"],a:[["I follow four steps: detect, assign, resolve, and verify.","我遵循四个步骤：发现、分配、解决、验证。"],["For example, I run a weekly check, assign each clash an owner, and track it until it is closed.","比如我每周检查一次，给每个碰撞点指定负责人，并跟踪到关闭。"]]},
+{q:["Tell me about a time you solved a coordination problem on site.","说说你在现场解决协调问题的一次经历。"],a:[["On my last project, a duct clashed with a beam above the corridor.","在上一个项目中，走廊上方的风管和梁发生了碰撞。"],["I visited the site, confirmed the available space, and proposed a small shift.","我去现场确认了可用空间，并提出小幅移位。"],["As a result, we avoided rework and kept the schedule.","结果我们避免了返工，保住了工期。"]]}]},
+{t:"BIM 协调例会发言",a:[
+{k:"me",s:[["Every Monday I presented the coordination status to the project team.","每周一我向项目团队汇报协调进展。"],["I kept my update under three minutes, so people stayed focused.","我把汇报控制在三分钟内，大家才能保持专注。"],["Usually, I started with progress, then risks, and finally decisions needed.","通常我先讲进展，再讲风险，最后讲需要的决定。"]]},
+{k:"ai",s:[["A clear meeting update follows a simple structure: status, issues, and next steps.","清晰的会议汇报有简单结构：现状、问题、下一步。"],["Use numbers when you can, for example, twelve out of eighteen clashes resolved.","尽量用数字，比如十八个碰撞已解决十二个。"],["End by asking for what you need, such as a decision by a specific date.","最后说明你需要什么，比如在某个日期前给出决定。"]]},
+{k:"me",s:[["Once, the structural team was late with their reply.","有一次结构组回复晚了。"],["Instead of blaming anyone, I said the delay affected the installation schedule.","我没有指责任何人，而是说明延误会影响安装进度。"],["Then I asked for a confirmed date, and we agreed on Friday.","然后我请他们确认日期，大家定在周五。"]]},
+{k:"ai",s:[["Polite phrases help: could we, would it be possible, or I would appreciate it if.","礼貌用语很有帮助：我们能否……、是否可能……、如果……我会很感激。"],["To disagree politely, say: I see your point, but I am concerned about the schedule.","礼貌地反对可以说：我理解你的观点，但我担心进度。"]]}],
+iv:[{q:["How do you communicate progress to a team in a meeting?","你在会议上如何向团队汇报进展？"],a:[["I keep it short and structured: status, issues, and next steps.","我保持简短有条理：现状、问题、下一步。"],["I use numbers, such as how many clashes are resolved, so everyone understands the progress quickly.","我会用数字，比如已解决多少碰撞，让大家快速理解进展。"]]},
+{q:["How do you deal with disagreement in a meeting?","你如何处理会议上的分歧？"],a:[["I stay calm and acknowledge their point first.","我保持冷静，先肯定对方的观点。"],["Then I explain my concern with facts, such as the schedule impact, and suggest a solution.","然后我用事实说明我的顾虑，比如对工期的影响，并提出解决方案。"]]}]}];
+var CAT=[{n:"建筑设计",c:[{t:"图纸会审沟通"},{t:"设计变更与签证"}]},
+{n:"BIM 相关",c:[CH[0],{t:"模型审查会议"}]},
+{n:"新能源相关",c:[{t:"光伏项目现场沟通"},{t:"储能系统验收"}]},
+{n:"工程全过程管理",c:[CH[1],{t:"进度汇报与延期沟通"}]}];
+var DEMO=CAT,IMSG="";var CUR=null,PR={},LASTM={},CURT=null,RES=null,PEND=null,pos=0;
+try{PR=JSON.parse(localStorage.getItem("prog")||"{}");LASTM=JSON.parse(localStorage.getItem("lastm")||"{}")}catch(e){}
+function sv(){try{localStorage.setItem("prog",JSON.stringify(PR));localStorage.setItem("lastm",JSON.stringify(LASTM))}catch(e){}}
+var ACT={},XK="";try{ACT=JSON.parse(localStorage.getItem("act")||"{}")}catch(e){}
+function tday(o){var d=new Date(Date.now()-(o||0)*86400000);return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function xp(n){var t=tday();ACT[t]=(ACT[t]||0)+n;try{localStorage.setItem("act",JSON.stringify(ACT))}catch(e){}}
+function streak(){var n=0,o=ACT[tday()]?0:1;while(ACT[tday(o+n)])n++;return n}
+function chips(){var s=vbStat();return '<div class=row><span class=chip>🔥 '+streak()+' 天连续</span><span class=chip>⭐ 今日 '+(ACT[tday()]||0)+'</span><span class=chip>📒 '+s.n+' 词</span></div>'}
+function setPos(i){pos=i;var xk=CURT+mode+i;if(CURT&&xk!==XK){XK=xk;xp(1)}if(CURT){var r=PR[CURT]=PR[CURT]||{m:{}};r.p=r.p||{};r.p[mode]={src:src,pos:i};r.lm=mode;LASTM[mode]={t:CURT,src:src,pos:i,ts:Date.now()};sv()}}
+function find(t){for(var a=0;a<CAT.length;a++)for(var b=0;b<CAT[a].c.length;b++)if(CAT[a].c[b].t==t&&CAT[a].c[b].a)return{g:CAT[a],gi:a,i:b,c:CAT[a].c[b]};return null}
+var V={clash:"碰撞",clashes:"碰撞点",clashed:"发生碰撞",duct:"风管",ducts:"风管",beam:"梁",beams:"梁",foreman:"工长",clearance:"净距",rework:"返工",verify:"验证",owner:"负责人",structural:"结构的",coordination:"协调",detection:"检测",workflow:"工作流程",assign:"分配",resolve:"解决",resolved:"已解决",reroute:"改线",rerouting:"改线",installation:"安装",corridor:"走廊",ceiling:"吊顶",schedule:"工期，进度",delay:"延误",acknowledge:"承认，肯定",concern:"顾虑",status:"现状",risks:"风险",maintenance:"维护，检修",proposed:"提议了",minor:"轻微的",impact:"影响",blaming:"责怪",polite:"礼貌的",appreciate:"感激",millimetres:"毫米"};
+var VN="";try{VN=localStorage.getItem("vn")||""}catch(e){}
+var RD=[
+["sterilizer","ˈstɛrəˌlaɪzər|n.|灭菌器；消毒器|disinfector|—|steam sterilizer 蒸汽灭菌器；sterilizer room 灭菌室"],
+["sterilization","ˌstɛrələˈzeɪʃən|n.|灭菌，消毒|disinfection|contamination 污染|sterilization room 灭菌室；steam sterilization 蒸汽灭菌"],
+["vhp","ˌvi eɪtʃ ˈpi|abbr.|汽化过氧化氢（Vaporized Hydrogen Peroxide）|—|—|VHP sterilizer VHP 灭菌器；VHP cycle VHP 灭菌周期"],
+["gowning","ˈɡaʊnɪŋ|n.|更衣，穿洁净服|dressing|degowning 脱洁净服|gowning room 更衣室；gowning procedure 更衣程序"],
+["cleanroom cleanrooms","ˈklinˌrum|n.|洁净室|controlled environment 受控环境|—|ISO 8 cleanroom ISO 8 洁净室；cleanroom grade 洁净等级"],
+["pressure","ˈprɛʃər|n.|压力；压差|force|—|pressure difference 压差；positive pressure 正压；negative pressure 负压"],
+["shaft","ʃæft|n.|井道；竖井|vertical passage|—|return air shaft 回风井；elevator shaft 电梯井"],
+["sliding","ˈslaɪdɪŋ|adj.|推拉的；滑动的|gliding|hinged 平开的|sliding door 推拉门；sliding window 推拉窗"],
+["warehouse","ˈwɛrˌhaʊs|n.|仓库|storehouse；depot|—|warehouse layout 仓库布局；material warehouse 物料仓库"],
+["unisex","ˈjunəˌsɛks|adj.|男女通用的|gender-neutral|—|unisex toilet 男女通用厕所"],
+["maintenance","ˈmeɪntənəns|n.|维修；维护|upkeep；servicing|neglect 疏忽|maintenance space 维修空间；routine maintenance 日常维护"],
+["agenda","əˈdʒɛndə|n.|议程|schedule；programme|—|set the agenda 确定议程；on the agenda 在议程上"],
+["grades","ɡreɪdz|n.|等级|levels；classes|—|cleanroom grade 洁净等级；high grade 高等级"],
+["swing","swɪŋ|v.|（门）开启；摆动|open|—|door swing 门的开启方向；swing door 平开门"],
+["clarify","ˈklærəˌfaɪ|v.|澄清，说明清楚|explain；make clear|confuse 使混淆|clarify a point 澄清一点；could you clarify…? 你能说明一下……吗"],
+["summarize","ˈsʌməˌraɪz|v.|总结，概括|sum up；recap|elaborate 详述|summarize the decisions 总结决定；to sum up 总之"],
+["layout","ˈleɪˌaʊt|n.|布局，平面布置|arrangement；plan|—|floor layout 平面布局；layout review 布局评审"],
+["millimetres","ˈmɪləˌmitərz|n.|毫米|mm|—|in millimetres 以毫米计；600 mm clearance 600 毫米净距"],
+["accessible","əkˈsɛsəbəl|adj.|无障碍的；可到达的|reachable；barrier-free|inaccessible 无法到达的|accessible toilet 无障碍厕所；wheelchair accessible 轮椅可达"],
+["wheelchair","ˈwilˌtʃɛr|n.|轮椅|—|—|wheelchair user 轮椅使用者；wheelchair space 轮椅空间"],
+["stall","stɔl|n.|厕位；隔间|cubicle|—|accessible stall 无障碍厕位；toilet stall 厕所隔间"],
+["urinal","ˈjʊrənəl|n.|小便器|—|—|accessible urinal 无障碍小便器"],
+["washbasin","ˈwɑʃˌbeɪsən|n.|洗手盆|sink；basin|—|accessible washbasin 无障碍洗手盆"],
+["diameter","daɪˈæmətər|n.|直径|—|—|turning diameter 回转直径；one metre in diameter 直径一米"],
+["outward","ˈaʊtwərd|adv.|向外|outwards|inward 向内|open outward 向外开启；outward-opening door 外开门"],
+["code","koʊd|n.|规范；法规|regulation；standard|—|building code 建筑规范；comply with the code 符合规范"],
+["landlord","ˈlændˌlɔrd|n.|业主；房东|owner；lessor|tenant 租户|landlord approval 业主批准"],
+["reception","rɪˈsɛpʃən|n.|接待区；前台|front desk|—|reception area 接待区"],
+["comply complies","kəmˈplaɪ|v.|符合；遵守|conform；follow|violate 违反|comply with the code 符合规范；in compliance with 符合……"],
+["fixture","ˈfɪkstʃər|n.|固定设施；洁具|fitting|—|sanitary fixture 卫生洁具；light fixture 灯具"],
+["atlas","ˈætləs|n.|图集|—|—|standard atlas 标准图集；design atlas 设计图集"],
+["handrails","ˈhændˌreɪlz|n.|扶手|railing；banister|—|handrail height 扶手高度；stair handrail 楼梯扶手"],
+["emergency","ɪˈmɜrdʒənsi|adj.|紧急的|urgent；critical|routine 日常的|emergency exit 紧急出口；emergency call button 紧急呼叫按钮"],
+["reserved","rɪˈzɜrvd|adj.|预留的|set aside；allocated|available 可用的|reserved space 预留空间；reserved area 预留区域"],
+["clause clauses","klɔz|n.|条文；条款|provision；article|—|code clause 规范条文；check the clause 核对条文"],
+["slab","slæb|n.|楼板|floor plate|—|concrete slab 混凝土楼板；lower the slab 降板"],
+["insulation","ˌɪnsəˈleɪʃən|n.|保温层；绝缘|—|—|thermal insulation 保温；insulation layer 保温层"],
+["centimetres","ˈsɛntəˌmitərz|n.|厘米|cm|—|twenty centimetres 二十厘米"],
+["structural","ˈstrʌktʃərəl|adj.|结构的|—|—|structural engineer 结构工程师；structural drawing 结构图"],
+["epoxy","ɪˈpɑksi|n.|环氧树脂|—|—|epoxy floor 环氧地面；epoxy coating 环氧涂层"],
+["polyurethane","ˌpɑliˈjʊrəˌθeɪn|n.|聚氨酯|PU|—|polyurethane floor 聚氨酯地面"],
+["aluminium","ˌæljəˈmɪniəm|n.|铝（英式拼写）|—|—|aluminium panel 铝扣板；aluminium ceiling 铝吊顶"],
+["tiles","taɪlz|n.|地砖；瓷砖|—|—|floor tiles 地砖；wall tiles 墙砖"],
+["slope","sloʊp|n.|坡度|incline；gradient|level 水平|floor slope 地面坡度；slope toward the drain 朝地漏找坡"],
+["drains","dreɪnz|n.|地漏；排水口|outlet|—|floor drain 地漏；drain cover 地漏盖"],
+["finishes","ˈfɪnɪʃɪz|n.|饰面；装修面层|surface treatments|—|wall finish 墙面饰面；floor finish 地面饰面"],
+["rework","ˈriˌwɜrk|n.|返工|redo|—|avoid rework 避免返工；costly rework 代价高的返工"],
+["finished","ˈfɪnɪʃt|adj.|完成的|completed|unfinished 未完成的|finished floor 完成面；finished level 完成面标高"],
+["panels","ˈpænəlz|n.|板材；面板|boards|—|clean wall panel 洁净墙板；ceiling panel 吊顶板"],
+["resist","rɪˈzɪst|v.|抵抗；耐|withstand|yield 屈服|resist water 耐水；resistant to chemicals 耐化学品"],
+["chemicals","ˈkɛmɪkəlz|n.|化学品|—|—|cleaning chemicals 清洁剂；chemical cabinet 化学品柜"]
+];
+RD.forEach(function(r){r[0].split(" ").forEach(function(k){V[k]=r[1]})});
+var ci=0,src="a",mode="listen",rate=1,cur=0,lv="full",miss={},st={t:0,w:0};
+try{miss=JSON.parse(localStorage.getItem("miss")||"{}")}catch(e){}
+var $=function(i){return document.getElementById(i)};var tok=0,KS=null;
+function G(){var c=CUR;return src=="a"?c.a.map(function(p){return{lab:p.k=="me"?ME:AI,c:p.k,s:p.s}}):c.iv.map(function(v){return{lab:"💼 面试题",c:"q",s:[v.q].concat(v.a)}})}
+function L(){var r=[];G().forEach(function(g){r=r.concat(g.s)});return r}
+function esc(x){return x.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function say(t,done){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=rate;if(VN){var vv=speechSynthesis.getVoices().filter(function(x){return x.name==VN})[0];if(vv){u.voice=vv;u.lang=vv.lang}}if(done)u.onend=done;speechSynthesis.speak(u)}catch(e){$("tip").textContent="当前浏览器不支持朗读。"}}
+function norm(x){return x.toLowerCase().replace(/[^a-z0-9\s]/g,"").split(/\s+/).filter(Boolean)}
+function words(t){return t.split(" ").map(function(w){var k=w.toLowerCase().replace(/[^a-z]/g,"");return V[k]?"<span class=wd data-k="+k+">"+esc(w)+"</span>":esc(w)}).join(" ")}
+var STOP=null,WCTX={c:null,ex:"",exz:""},RV=null,VB={};
+try{VB=JSON.parse(localStorage.getItem("vb")||"{}")}catch(e){}
+function svb(){try{localStorage.setItem("vb",JSON.stringify(VB))}catch(e){}}
+function ent(k){var p=String(V[k]||"").split("|");return p.length>=3?{ipa:p[0],pos:p[1],zh:p[2],syn:p[3],ant:p[4],ph:p[5]}:{zh:String(V[k]||"")}}
+function lst(label,str){if(!str||str=="—")return "";
+ var a=str.split("；").map(function(x){var en=x.replace(/[\u4e00-\u9fff（(].*$/,"").trim().replace(/"/g,"");return en?'<span class=sy data-say="'+en+'">'+x+'</span>':x});
+ return '<div class=sm>'+label+'：'+a.join("；")+'</div>'}
+function dhtml(k){var e=ent(k),h=e.pos?'<div><span class=sm>/'+e.ipa+'/</span>　<i>'+e.pos+'</i>　'+e.zh+'</div>':'<div>'+e.zh+'</div>';
+ [["近义词",e.syn],["反义词",e.ant],["常用词组",e.ph]].forEach(function(r){h+=lst(r[0],r[1])});return h}
+function vbStat(){var a=Object.keys(VB),now=Date.now(),s={n:a.length,due:0,nw:0,ln:0,ok:0};
+ a.forEach(function(k){var e=VB[k];if(e.due<=now)s.due++;if(e.box>=5)s.ok++;else if(!e.n)s.nw++;else s.ln++});return s}
+function vbCard(){var s=vbStat(),st='style="border-left-color:var(--q)"';
+ if(!s.n)return '<div class=g data-go=vocab style="cursor:pointer;border-left-color:var(--q)"><b>📒 生词本</b><div class=sm>还是空的。练习时点带虚线的单词，再点“☆ 加入生词本”。</div></div>';
+ return '<div class=g '+st+'><b>📒 生词本</b> <span class=sm>共 '+s.n+' 词 · 新词 '+s.nw+' · 学习中 '+s.ln+' · 已掌握 '+s.ok+'</span><div class=row><button class=p data-go=vocab-review>▶ 开始复习（今日 '+s.due+' 个）</button><button data-go=vocab>查看全部</button></div></div>'}
+function rvStart(all){var now=Date.now(),a=Object.keys(VB).filter(function(k){return all||VB[k].due<=now});
+ a.sort(function(x,y){return VB[x].due-VB[y].due});RV={q:a,i:0,f:false,tot:a.length,r:{}}}
+var RT={0:"😵 不认识",1:"🤔 模糊",2:"✅ 认识"};
+function vbUndo(o,i){var e=VB[o.sn.k];if(e){e.box=o.sn.box;e.n=o.sn.n;e.due=o.sn.due;e.last=o.sn.last}
+ if(o.sn.pi!=null){var j=RV.q[o.sn.pi]==o.sn.k?o.sn.pi:RV.q.lastIndexOf(o.sn.k);
+  if(j>i&&!RV.r[j]&&Object.keys(RV.r).every(function(x){return +x<j}))RV.q.splice(j,1)}
+ delete RV.r[i]}
+function vbRate(q){var i=RV.i,k=RV.q[i],e=VB[k];if(!e)return;var D=86400000,IN=[0,1,2,4,7,15,30],now=Date.now();
+ if(RV.r[i])vbUndo(RV.r[i],i);
+ var sn={k:k,box:e.box,n:e.n,due:e.due,last:e.last,pi:null};
+ e.n++;e.last=now;
+ if(q==2){e.box=Math.min(e.box+1,6);e.due=now+IN[e.box]*D}
+ else if(q==1){e.due=now+D}
+ else{e.box=0;e.due=now+600000;RV.q.push(k);sn.pi=RV.q.length-1}
+ RV.r[i]={q:q,sn:sn};svb();xp(2);if(q==2){RV.i++;RV.f=!!RV.r[RV.i]}else RV.f=true;renderVB("r")}
+function vbGo(d){RV.i=Math.max(0,Math.min(RV.q.length,RV.i+d));RV.f=!!RV.r[RV.i];renderVB("r")}
+document.addEventListener("keydown",function(e){if($("vb").hidden||!RV||RV.i>=RV.q.length)return;var k=e.key;
+ if(k=="ArrowRight")vbGo(1);else if(k=="ArrowLeft")vbGo(-1);
+ else if(k==" "){if(!RV.f){RV.f=true;renderVB("r")}else vbGo(1)}
+ else if(k=="1"||k=="2"||k=="3")vbRate(+k-1);else return;e.preventDefault()});
+function renderVB(m){var el=$("vb"),s=vbStat(),h='<div class=row><button id=vbk>← 返回目录</button><b>📒 生词本</b></div><div class=tabs><button data-v=r'+(m=="r"?' class=on':'')+'>🧠 复习</button><button data-v=l'+(m=="l"?' class=on':'')+'>📚 列表</button></div>',speakK=null;
+ function ctx(e){return e.ex?'<div class=sm style="margin-top:8px">语境（'+(e.c||'')+'）</div><div>'+esc(e.ex)+'</div><div class=zh>'+esc(e.exz||'')+'</div>':''}
+ if(m=="r"){if(!RV)rvStart(false);
+  if(!s.n)h+='<div class=g>生词本还是空的。练习时点带虚线的单词，再点“☆ 加入生词本”。</div>';
+  else if(RV.i>=RV.q.length){var c=[0,0,0];Object.keys(RV.r).forEach(function(x){c[RV.r[x].q]++});
+   h+='<div class=g style="text-align:center"><b>'+(RV.tot?'本轮完成 🎉':'今天没有需要复习的词 🎉')+'</b>'+(RV.tot?'<div class=sm>✅ 认识 '+c[2]+' · 🤔 模糊 '+c[1]+' · 😵 不认识 '+c[0]+'（不认识的词稍后会再出现）</div>':'<div class=sm>到了复习时间，这里会提醒你。</div>')+'<div class=row style="justify-content:center">'+(RV.q.length?'<button data-n=-1>⏮ 回到上一个</button>':'')+'<button data-a=again>再复习到期的词</button><button data-a=all>提前复习全部 '+s.n+' 个词</button></div></div>'}
+  else{var k=RV.q[RV.i],e=VB[k],o=RV.r[RV.i],pct=Math.round(RV.i/RV.q.length*100);
+   h+='<div class=g style="text-align:center"><div class=sm>第 '+(RV.i+1)+' / '+RV.q.length+(o?' · 已选：'+RT[o.q]:'')+'</div><div style="height:6px;background:var(--bd);border-radius:3px;margin:6px 0"><div style="width:'+pct+'%;height:6px;background:var(--ac);border-radius:3px"></div></div><div class=sy data-say="'+k+'" style="font-size:32px;font-weight:600;margin:8px 0;display:inline-block">'+k+'</div>';
+   if(RV.f)h+='<div style="text-align:left;margin-top:12px">'+dhtml(k)+ctx(e)+'</div>';
+   else h+='<div class=row style="justify-content:center;margin-top:14px"><button data-a=flip>显示答案</button></div>';
+   h+='<div class=row style="justify-content:center;margin-top:14px">'+[0,1,2].map(function(q){return '<button data-q='+q+(o&&o.q==q?' class=p':'')+'>'+RT[q]+'</button>'}).join("")+'</div>';
+   h+='<div class=row style="justify-content:center;margin-top:10px"><button data-n=-1'+(RV.i==0?' disabled':'')+'>⏮ 上一个</button><button data-n=1'+(RV.f&&o?' class=p':'')+'>'+(RV.i==RV.q.length-1?'完成 ✓':'下一个 ⏭')+'</button></div><div class=sm style="margin-top:6px">快捷键：1 不认识 · 2 模糊 · 3 认识（认识会自动跳到下一个）· ←→ 切换 · 空格 翻面/下一个</div></div>';
+   if(!RV.f)speakK=k}}
+ else{var ks=Object.keys(VB).sort(function(a,b){return VB[a].due-VB[b].due}),now=Date.now();
+  h+=s.n?'<div class=sm>共 '+s.n+' 词 · 新词 '+s.nw+' · 学习中 '+s.ln+' · 已掌握 '+s.ok+'。点单词发音，点其他位置展开详情；点近义词、反义词、词组也会发音。</div>':'<div class=g>生词本还是空的。</div>';
+  ks.forEach(function(k){var e=VB[k],b=Math.min(e.box,5),st=e.box>=5?'已掌握':(!e.n?'新词':'学习中'),d=e.due<=now?'现在':new Date(e.due).toLocaleDateString();
+   h+='<div class=g data-o='+k+' style="cursor:pointer"><div class=row><b class=sy data-say="'+k+'" style="font-size:18px">'+k+'</b><span class=sm>'+st+' '+'●'.repeat(b)+'○'.repeat(5-b)+' · 下次 '+d+'</span><button data-sp='+k+'>🔊</button><button data-rm='+k+'>移除</button></div><div class=sm>'+ent(k).zh+'</div><div class=det style="display:none;margin-top:6px">'+dhtml(k)+ctx(e)+'</div></div>'})}
+ el.innerHTML=h;
+ el.onclick=function(ev){var t=ev.target,b;if(t.closest("[data-say]"))return;
+  if(b=t.closest("[data-v]")){RV=null;renderVB(b.dataset.v);return}
+  if(t.closest("#vbk")){go("");return}
+  if(b=t.closest("[data-sp]")){say(b.dataset.sp);return}
+  if(b=t.closest("[data-rm]")){delete VB[b.dataset.rm];svb();renderVB("l");return}
+  if(b=t.closest("[data-q]")){vbRate(+b.dataset.q);return}
+  if(b=t.closest("[data-n]")){vbGo(+b.dataset.n);return}
+  if(b=t.closest("[data-a]")){var a=b.dataset.a;if(a=="flip")RV.f=true;else rvStart(a=="all");renderVB("r");return}
+  if(b=t.closest("[data-o]")){var d=b.querySelector(".det");if(d)d.style.display=d.style.display=="none"?"":"none"}};
+ if(speakK)say(speakK)}
+function showWord(k){var v=String(V[k]||""),p=v.split("|"),h;
+ if(p.length>=3){h='<div><b style="font-size:19px">'+k+'</b> <span class=sm>/'+p[0]+'/</span> <button id=sw data-k="'+k+'">🔊</button></div><div><i>'+p[1]+'</i>　'+p[2]+'</div>';
+  [["近义词",p[3]],["反义词",p[4]],["常用词组",p[5]]].forEach(function(r){h+=lst(r[0],r[1])})}
+ else h='<div><b style="font-size:19px">'+k+'</b> <button id=sw data-k="'+k+'">🔊</button></div><div>'+v+'</div>';
+ h+='<div class=row><button id=vbb data-k="'+k+'">'+(VB[k]?"★ 已在生词本（点击移除）":"☆ 加入生词本")+'</button></div>';$("tip").innerHTML=h;say(k)}
+document.addEventListener("click",function(e){
+ var y=e.target.closest("[data-say]");if(y){if(STOP)STOP();say(y.dataset.say);return}
+ var f=e.target.closest("#vbb");if(f){var k=f.dataset.k;if(VB[k])delete VB[k];else VB[k]={c:WCTX.c,ex:WCTX.ex,exz:WCTX.exz,t:Date.now(),box:0,n:0,due:Date.now()};svb();f.textContent=VB[k]?"★ 已在生词本（点击移除）":"☆ 加入生词本";return}
+ var b=e.target.closest("#sw");if(b){say(b.dataset.k);return}
+ var w=e.target.closest(".wd");if(w){if(STOP)STOP();var s=w.closest(".s,.g[data-i]"),en=s&&s.querySelector(".en"),zz=s&&s.querySelector(".zh");WCTX={c:CURT,ex:en?en.textContent:"",exz:zz?zz.textContent:""};showWord(w.dataset.k)}});
+function init(){
+ $("src").innerHTML='<button data-s=a>📄 文章</button><button data-s=iv>💼 面试题</button>';
+ $("src").onclick=function(e){var b=e.target.closest("button");if(b){src=b.dataset.s=="a"?"a":"iv";cur=0;render()}};
+ var m=[["listen","🎧 听"],["speak","🗣️ 说"],["read","👀 读"],["type","⌨️ 打字"]];
+ $("tabs").innerHTML=m.map(function(a){return "<button data-m="+a[0]+">"+a[1]+"</button>"}).join("");
+ $("tabs").onclick=function(e){var b=e.target.closest("button");if(b){mode=b.dataset.m;cur=0;PEND=null;var r=CURT&&PR[CURT]&&PR[CURT].p&&PR[CURT].p[mode];if(r){src=r.src;cur=r.pos||0;PEND=r.pos||0}render()}};
+ $("bk").onclick=function(){go("")};
+ $("home").onclick=function(e){var r=e.target.closest("[data-resume]");if(r){var m=LASTM[r.dataset.resume],f=m&&find(m.t);if(f){RES={t:m.t,mode:r.dataset.resume,src:m.src,pos:m.pos};go("ch-"+f.gi+"-"+f.i)}return}
+  var c=e.target.closest("[data-go]");if(c)go(c.dataset.go)};
+ initVoice();
+ window.addEventListener("hashchange",function(){route(location.hash)});
+ loadAll(function(){loadImp();last=null;route(location.hash)});
+}
+var last=null;
+function go(h){try{location.hash=h}catch(e){}route(h)}
+function route(h){
+ h=(h||"").replace(/^#/,"");if(h===last)return;last=h;
+ tok++;try{speechSynthesis.cancel()}catch(e){}KS=null;STOP=null;
+ var m=/^ch-(\d+)-(\d+)$/.exec(h),g=m&&CAT[+m[1]],c=g&&g.c[+m[2]];
+ $("vb").hidden=true;
+ if(h=="vocab"||h=="vocab-review"){CURT=null;$("home").hidden=true;$("prac").hidden=true;$("vb").hidden=false;RV=null;renderVB(h=="vocab-review"?"r":"l");window.scrollTo(0,0);return}
+ if(c&&c.a){CUR=c;CURT=c.t;src="a";mode="listen";cur=0;PEND=null;var q=RES&&RES.t==c.t?RES:null,pr=PR[c.t];if(!q&&pr&&pr.lm&&pr.p&&pr.p[pr.lm])q={mode:pr.lm,src:pr.p[pr.lm].src,pos:pr.p[pr.lm].pos};if(q){mode=q.mode;src=q.src;cur=q.pos||0;PEND=q.pos||0}RES=null;$("crumb").textContent=g.n+" › "+c.t;$("home").hidden=true;$("prac").hidden=false;render()}
+ else{CURT=null;$("prac").hidden=true;$("home").hidden=false;renderHome()}
+ window.scrollTo(0,0)}
+var FETCHED=null;
+function mergeC(base,add){var out=JSON.parse(JSON.stringify(base||[]));(add||[]).forEach(function(g){var t=out.filter(function(x){return x.n==g.n})[0];if(!t){t={n:g.n,c:[]};out.push(t)}
+ g.c.forEach(function(c){var i=-1;t.c.forEach(function(y,k){if(y.t==c.t)i=k});if(i>=0)t.c[i]=c;else t.c.push(c)})});return out}
+function loadAll(done){var i=1,acc=[],fin=false;
+ function end(){if(fin)return;fin=true;if(acc.length)FETCHED=acc;done()}
+ function nxt(){fetch("ch-"+i+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){acc=mergeC(acc,j.categories||j);i++;if(i<80)nxt();else end()}).catch(end)}
+ try{nxt()}catch(e){end()}}
+function loadImp(){var d=null;try{d=JSON.parse(localStorage.getItem("imp")||"null")}catch(e){}
+ CAT=FETCHED?mergeC(FETCHED,d):(d&&d.length?d:DEMO);
+ CAT.forEach(function(g){g.c.forEach(function(c){if(c.v)for(var k in c.v){var kk=k.toLowerCase();if(!V[kk]||String(c.v[k]).indexOf("|")>=0)V[kk]=c.v[k]}})})}
+function doImport(f){var r=new FileReader();r.onerror=function(){IMSG="读取文件失败。";renderHome()};
+ r.onload=function(){try{var j=JSON.parse(r.result),cs=j.categories||j,cur=[],n=0;
+  try{cur=JSON.parse(localStorage.getItem("imp")||"[]")||[]}catch(e){cur=[]}
+  cs.forEach(function(g){var t=cur.filter(function(x){return x.n==g.n})[0];if(!t){t={n:g.n,c:[]};cur.push(t)}
+   g.c.forEach(function(c){if(!c.t||!c.a||!c.iv)return;var i=-1;t.c.forEach(function(y,k){if(y.t==c.t)i=k});if(i>=0)t.c[i]=c;else t.c.push(c);n++})});
+  localStorage.setItem("imp",JSON.stringify(cur));loadImp();IMSG="已导入 "+n+" 个章节。"}catch(e){IMSG="导入失败：文件格式不对，或浏览器存储不可用。"}
+  renderHome()};r.readAsText(f)}
+function renderHome(){
+ var MN={listen:"听",speak:"说",read:"读",type:"打字"},ms=["listen","speak","read","type"],ic=["🎧","🗣️","👀","⌨️"];
+ function cnt(c,x){var n=0;if(x=="a")c.a.forEach(function(p){n+=p.s.length});else c.iv.forEach(function(v){n+=1+v.a.length});return n}
+ var rc="",mx=0;ms.forEach(function(m){if(LASTM[m]&&LASTM[m].ts>mx)mx=LASTM[m].ts});
+ var h=chips()+vbCard()+'<div class=sm style="margin-top:10px">▶ 继续练习（听、说、读、打字各自记住上次进度）</div><div class=grid>';
+ ms.forEach(function(m,k){var x=LASTM[m],f=x&&find(x.t);
+  if(f)h+='<div class="tile'+(x.ts==mx?' rc':'')+'" data-resume='+m+'><b>'+ic[k]+' '+MN[m]+(x.ts==mx?' <span class=sm>最近</span>':'')+'</b><div>'+f.c.t+'</div><div class=sm>第 '+((x.pos||0)+1)+' / '+cnt(f.c,x.src)+' 句 · '+(x.src=="iv"?'面试题':'文章')+'</div></div>';
+  else h+='<div class="tile off"><b>'+ic[k]+' '+MN[m]+'</b><div class=sm>还没练过</div></div>'});
+ h+='</div><div class=sm style="margin-top:10px">全部章节（点章节会回到你上次在这章练习的位置）</div>';
+ var PAL=["#58cc02","#1cb0f6","#ff9600","#ce82ff","#ff4b4b"],EM=["🏭","♿","❄️","📐","🔧","🧪"];
+ CAT.forEach(function(g,gi){var ok=0,dn=0;g.c.forEach(function(c){if(c.a){ok++;if(PR[c.t])dn++}});
+  h+='<details class=cat><summary style="background:'+PAL[gi%5]+'">'+EM[gi%6]+' '+g.n+' <span class=sm>　已练 '+dn+' / 共 '+g.c.length+' 章</span></summary>';
+  g.c.forEach(function(c,i){
+   if(c.a){var n=0,w=0,rr=PR[c.t],cn=0,bd="";c.a.forEach(function(p){p.s.forEach(function(x){n++;w+=x[0].split(" ").length})});
+    ms.forEach(function(m,k){var d=rr&&rr.m&&rr.m[m];if(d)cn++;bd+='<span style="opacity:'+(d?1:.25)+'">'+ic[k]+'</span> '});
+    var ico=!rr?'<div class=ico>'+EM[(gi+i)%6]+'</div>':cn==4?'<div class=ico style="background:#ffc800">⭐</div>':'<div class=ico style="background:#58cc02">'+EM[(gi+i)%6]+'</div>';
+    var stt=!rr?'<span class=sm>未开始</span>':cn==4?'<span style="color:var(--ok);font-weight:800">已完成</span>':'<span style="color:var(--me);font-weight:800">练习中 '+cn+'/4</span>';
+    h+='<div class=cc data-go="ch-'+gi+'-'+i+'">'+ico+'<div style="flex:1"><b>'+c.t+'</b><div class=sm>'+n+' 句 · 约 '+Math.max(1,Math.round(w/130*10)/10)+' 分钟 · '+c.iv.length+' 道面试题</div><div>'+bd+'</div></div><div>'+stt+'</div></div>'}
+   else h+='<div class="cc off"><div class=ico>🔒</div><div style="flex:1"><b>'+c.t+'</b><div class=sm>待生成</div></div></div>'});
+  h+='</details>'});
+ h+='<div class=row style="margin-top:16px"><button id=imp>📥 导入章节文件</button><button id=clr>清除导入内容</button><input type=file id=fi accept=".json,application/json" hidden></div><div class=sm id=impmsg></div>';
+ $("home").innerHTML=h;
+ $("imp").onclick=function(){$("fi").click()};
+ $("fi").onchange=function(){if(this.files[0])doImport(this.files[0])};
+ $("clr").onclick=function(){try{localStorage.removeItem("imp")}catch(e){}IMSG="已清除导入内容，恢复为示例章节。";loadImp();renderHome()};
+ $("impmsg").textContent=IMSG;IMSG=""}
+function initVoice(){
+ function sc(v){return /natural|neural|online|premium|enhanced/i.test(v.name)?2:/google/i.test(v.name)?1:0}
+ function fill(){var vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang)});
+  if(!vs.length){$("vo").innerHTML="<option>默认声音</option>";return}
+  vs.sort(function(a,b){return sc(b)-sc(a)});
+  $("vo").innerHTML=vs.map(function(v){return '<option value="'+v.name.replace(/"/g,"")+'">'+esc(v.name)+'</option>'}).join("");
+  if(!vs.some(function(v){return v.name==VN})){var sm=vs.filter(function(v){return /samantha/i.test(v.name)})[0];VN=(sm||vs[0]).name}
+  $("vo").value=VN}
+ try{fill();speechSynthesis.onvoiceschanged=fill}catch(e){}
+ $("vo").onchange=function(){VN=this.value;try{localStorage.setItem("vn",VN)}catch(e){}say("Hello, this is how I sound.")}
+}
+function render(){
+ tok++;try{speechSynthesis.cancel()}catch(e){}KS=null;STOP=null;
+ [].forEach.call($("tabs").children,function(b){b.className=b.dataset.m==mode?"on":""});
+ [].forEach.call($("src").children,function(b){b.className=b.dataset.s==src?"on":""});
+ $("tip").textContent="点击句子播放或暂停，空格键也可以。点带虚线的单词查看释义。";
+ $("tip").style.display=mode=="type"?"none":"";
+ if(CURT){var rr=PR[CURT]=PR[CURT]||{m:{}};rr.m[mode]=1}
+ pos=PEND!=null?PEND:0;if(mode=="type"&&PEND!=null)cur=PEND;
+ if(mode!="type")setPos(pos);
+ if(mode=="type")rType();else if(mode=="speak")rSpeak();else rText();
+ if(PEND!=null&&mode!="type"){var el=document.getElementById("s"+PEND)||document.querySelector('.g[data-i="'+PEND+'"]');if(el){el.classList.add("cur");el.scrollIntoView({block:"center"})}}
+ PEND=null;
+}
+function rText(){
+ var L0=mode=="listen",h='<div class="row bar">';
+ if(L0)h+='<button class=p id=pa>▶ 播放</button><button id=pv>⏮</button><button id=nx>⏭</button><label class=sm><input type=checkbox id=lp> 单句循环</label>';
+ h+='<label class=sm>语速 <select id=rt><option value=0.8>0.8x</option><option value=1>1x</option><option value=1.2>1.2x</option><option value=1.5>1.5x</option></select></label><label class=sm><input type=checkbox id=zz checked> 中文</label>'+(L0?'<label class=sm><input type=checkbox id=bl> 盲听</label>':'')+'</div>';
+ var i=0;
+ G().forEach(function(g){h+='<div class="g '+g.c+'"><div class=lab>'+g.lab+'</div>';
+  g.s.forEach(function(s){h+='<div class=s id=s'+i+'><div class=en>'+words(s[0])+'</div><div class="zh z">'+s[1]+'</div></div>';i++});h+='</div>'});
+ $("main").innerHTML=h;$("rt").value=rate;$("rt").onchange=function(){rate=+this.value};
+ $("zz").onchange=function(){var on=this.checked;[].forEach.call(document.querySelectorAll(".z"),function(z){z.style.display=on?"":"none"})};
+ if(L0)$("bl").onchange=function(){$("main").className=this.checked?"blind":""};
+ var A=L();
+ function hl(i){[].forEach.call(document.querySelectorAll(".s"),function(d,j){d.className="s"+(i==j?" cur":"")})}
+ var playing=false,busy=false;
+ function upd(){if(L0)$("pa").textContent=busy?"⏸ 暂停":"▶ 播放"}
+ function playFrom(i,cont){tok++;var t=tok;try{speechSynthesis.cancel()}catch(e){}setPos(i);hl(i);playing=cont;busy=true;upd();var el=$("s"+i);if(el&&el.scrollIntoView)el.scrollIntoView({block:"nearest"});
+  say(A[i][0],function(){if(t!=tok)return;if($("lp")&&$("lp").checked){playFrom(i,cont);return}if(cont&&i+1<A.length){setTimeout(function(){if(t==tok)playFrom(i+1,true)},400)}else{playing=false;busy=false;upd()}})}
+ if(L0){$("pa").onclick=toggle;
+  $("pv").onclick=function(){playFrom(Math.max(0,pos-1),playing)};
+  $("nx").onclick=function(){playFrom(Math.min(A.length-1,pos+1),playing)}}
+ function stop(){tok++;try{speechSynthesis.cancel()}catch(e){}playing=false;busy=false;upd()}
+ function toggle(){if(busy)stop();else playFrom(pos,true)}
+ KS=toggle;STOP=stop;
+ $("main").onclick=function(e){if(e.target.closest(".wd"))return;var s=e.target.closest(".s");if(!s)return;var j=+s.id.slice(1);if(busy&&pos==j)stop();else playFrom(j,false)};
+}
+function rSpeak(){
+ var R=window.SpeechRecognition||window.webkitSpeechRecognition,A=L(),busy=false,rec=null,ri=-1;
+ var h='<div class="row bar"><button class=p id=pa>▶ 播放</button><button id=pv>⏮</button><button id=nx>⏭</button><label class=sm>语速 <select id=rt><option value=0.8>0.8x</option><option value=1>1x</option><option value=1.2>1.2x</option><option value=1.5>1.5x</option></select></label></div><div class=sm>点句子播放或暂停（空格键也可以）；点“跟读”后对着麦克风说。'+(R?'':'当前浏览器不支持语音识别，请用电脑 Chrome 打开。')+'</div>';
+ A.forEach(function(s,i){h+='<div class=g data-i='+i+'><div class=en>'+words(s[0])+'</div><div class=zh>'+s[1]+'</div><div class=row><button class=p data-r='+i+'>🎤 跟读</button></div><div id=res'+i+' class=sm></div></div>'});
+ $("main").innerHTML=h;$("rt").value=rate;$("rt").onchange=function(){rate=+this.value};
+ function hl(i){[].forEach.call(document.querySelectorAll(".g[data-i]"),function(d){d.className="g"+(d.dataset.i==i?" cur":"")})}
+ function upd(){$("pa").textContent=busy?"⏸ 暂停":"▶ 播放"}
+ function stop(){tok++;try{speechSynthesis.cancel()}catch(e){}busy=false;upd()}
+ function playFrom(i,cont){if(rec){try{rec.abort()}catch(e){}}tok++;var t=tok;try{speechSynthesis.cancel()}catch(e){}setPos(i);hl(i);busy=true;upd();
+  var el=document.querySelector('.g[data-i="'+i+'"]');if(el&&el.scrollIntoView)el.scrollIntoView({block:"nearest"});
+  say(A[i][0],function(){if(t!=tok)return;if(cont&&i+1<A.length){setTimeout(function(){if(t==tok)playFrom(i+1,true)},400)}else{busy=false;upd()}})}
+ function toggle(){if(busy)stop();else playFrom(pos,true)}
+ KS=toggle;STOP=stop;
+ $("pa").onclick=toggle;
+ $("pv").onclick=function(){playFrom(Math.max(0,pos-1),busy)};
+ $("nx").onclick=function(){playFrom(Math.min(A.length-1,pos+1),busy)};
+ function setRes(i,x){var el=$("res"+i);if(el)el.innerHTML=x}
+ function msg(c){
+  if(c=="not-allowed"||c=="service-not-allowed")return "麦克风被拦截（"+c+"）。嵌入窗口里的网页常被禁止用麦克风，请在浏览器新标签页里直接打开这个页面的链接，并在弹窗里点“允许”麦克风。";
+  if(c=="network")return "语音识别服务连不上（network）。中国大陆的 Chrome 通常用不了这个功能，可以试试 iPhone 的 Safari 或电脑 Edge；也可以只听和跟读，不打分。";
+  if(c=="audio-capture")return "没有找到麦克风，请检查设备。";
+  if(c=="no-speech")return "没有听到声音，请再试一次，说话靠近麦克风。";
+  return "识别失败："+c}
+ function record(i,btn){
+  if(!R){setRes(i,"当前浏览器不支持语音识别，请用电脑 Chrome 打开。");return}
+  if(ri==i&&rec){rec.stop();return}
+  stop();if(rec){try{rec.abort()}catch(e){}}
+  var r=new R(),got=false;rec=r;ri=i;r.lang="en-US";r.interimResults=false;
+  btn.textContent="⏹ 停止";setRes(i,"正在听……请说，说完会自动识别，也可再点一次停止。");
+  r.onresult=function(ev){got=true;var said=ev.results[0][0].transcript,t=norm(A[i][0]),sw=norm(said);
+   var n=t.filter(function(w){return sw.indexOf(w)>=0}).length;
+   setRes(i,"你说的："+esc(said)+"<br>"+t.map(function(w){return '<span style="color:var(--'+(sw.indexOf(w)>=0?'ok':'bad')+')">'+w+'</span>'}).join(" ")+"　得分 "+Math.round(n/t.length*100)+"%")};
+  r.onerror=function(ev){got=true;if(ev.error!="aborted")setRes(i,msg(ev.error))};
+  r.onend=function(){btn.textContent="🎤 跟读";if(!got)setRes(i,"没有听到声音，请再试一次。");if(rec===r){rec=null;ri=-1}};
+  try{r.start()}catch(x){got=true;setRes(i,"无法启动麦克风："+x.message)}}
+ $("main").onclick=function(e){
+  var b=e.target.closest("[data-r]");if(b){record(+b.dataset.r,b);return}
+  if(e.target.closest(".wd,button,select,label,input"))return;
+  var g=e.target.closest(".g[data-i]");if(!g)return;var j=+g.dataset.i;
+  if(busy&&pos==j)stop();else playFrom(j,false)};
+}
+function rType(){
+ var A=L(),tg=A[cur];setPos(tg?cur:0);
+ if(!tg){var m=Object.keys(miss).sort(function(a,b){return miss[b]-miss[a]}).slice(0,8),acc=st.t?Math.round((st.t-st.w)/st.t*100):100;
+  $("main").innerHTML='<div class=g><b>本篇完成 🎉</b><div>准确率 '+acc+'%</div><div class=sm>累计易错词：'+(m.length?m.map(function(k){return k+"×"+miss[k]}).join("，"):"暂无")+'</div><div class=row><button class=p id=again>再来一遍</button></div></div>';
+  $("again").onclick=function(){cur=0;st={t:0,w:0};render()};return}
+ $("main").innerHTML='<div class=row><label class=sm>难度 <select id=lv><option value=full>看着打</option><option value=half>半隐藏</option><option value=ear>听写</option></select></label><button id=pl>🔊 重听</button><button id=sk>跳过</button><span class=sm>第 '+(cur+1)+'/'+A.length+' 句</span></div><div class=zh>'+tg[1]+'</div><div class=ty id=ty></div><textarea class=hid id=in autocomplete=off autocapitalize=off spellcheck=false></textarea><div class=sm>点击方框开始，请切换为英文输入法。敲对变绿，敲错变红。</div>';
+ $("lv").value=lv;var inp=$("in"),T=tg[0];
+ function draw(){var v=inp.value,o="";
+  for(var i=0;i<T.length;i++){var c=T[i],cls,ch=c;
+   if(i<v.length){cls=v[i]==c?"g1":"r";ch=v[i]}
+   else{cls="u";var first=i==0||T[i-1]==" ";if(/[a-zA-Z0-9]/.test(c)&&!(lv=="full"||(lv=="half"&&first)))ch="_"}
+   if(i==v.length)cls+=" c";o+='<span class="'+cls+'">'+(ch==" "?"&nbsp;":esc(ch))+'</span>'}
+  $("ty").innerHTML=o}
+ draw();
+ var sp=false;
+ function setpl(){var b=$("pl");if(b)b.textContent=sp?"⏸ 暂停":"🔊 重听"}
+ function speakT(){tok++;var t=tok;sp=true;setpl();say(T,function(){if(t==tok){sp=false;setpl()}})}
+ function stopT(){tok++;try{speechSynthesis.cancel()}catch(e){}sp=false;setpl()}
+ $("lv").onchange=function(){lv=this.value;draw();if(lv=="ear")speakT()};
+ $("pl").onclick=function(){if(sp)stopT();else speakT()};$("sk").onclick=function(){cur++;render()};
+ $("ty").onclick=function(){inp.focus()};
+ inp.onfocus=function(){if(lv=="ear"&&!inp.value&&!sp)speakT()};
+ inp.oninput=function(){var v=inp.value.slice(0,T.length);inp.value=v;
+  if(v.length>(inp._n||0)){var i=v.length-1;st.t++;
+   if(v[i]!=T[i]){st.w++;var s=i,e=i;while(s>0&&T[s-1]!=" ")s--;while(e<T.length&&T[e]!=" ")e++;
+    var w=T.slice(s,e).toLowerCase().replace(/[^a-z]/g,"");if(w){miss[w]=(miss[w]||0)+1;try{localStorage.setItem("miss",JSON.stringify(miss))}catch(x){}}}}
+  inp._n=v.length;draw();
+  if(v==T){var pr=["🎉 太棒了！","👏 完美！","🔥 继续保持！","✨ 做得好！"];$("ty").style.borderColor="var(--ok)";$("ty").insertAdjacentHTML("afterend",'<div style="color:var(--ok);font-weight:800;font-size:18px;margin-top:6px">'+pr[Math.floor(Math.random()*4)]+'</div>');setTimeout(function(){cur++;render();var n=$("in");if(n)n.focus()},700)}};
+ inp.focus();
+}
+document.addEventListener("keydown",function(e){if(e.code!="Space"||!KS)return;var a=document.activeElement,n=a?a.tagName:"";if(n=="TEXTAREA"||n=="SELECT"||(n=="INPUT"&&a.type=="text"))return;if(n=="BUTTON"||n=="INPUT")a.blur();e.preventDefault();KS()});
+init();
+</script>
+</body>
+</html>
