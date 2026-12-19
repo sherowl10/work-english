@@ -1,0 +1,191 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "洁净室与生产厂房设计",
+   "c": [
+    {
+     "t": "实验室设备清单与布局调整",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On one project, the client sent me an equipment list for the microbiology laboratory.",
+         "在一个项目中，客户给我发来微生物实验室的设备清单。"
+        ],
+        [
+         "Before that, I had asked which equipment each lab really needed, and whether it needed so much working space.",
+         "在那之前，我曾问过每个实验室到底需要哪些设备，是否真的需要那么大的操作空间。"
+        ],
+        [
+         "The list showed the quantity, the dimensions, and the possible location of each item.",
+         "清单列出了每件设备的数量、尺寸和可能的位置。"
+        ],
+        [
+         "It included biosafety cabinets, a laminar flow hood, incubators, an autoclave, and a drying oven.",
+         "里面有生物安全柜、层流罩、培养箱、灭菌锅和干燥箱。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you read an equipment list, check the quantity, the dimensions, and the remarks first.",
+         "看设备清单时，先看数量、尺寸和备注。"
+        ],
+        [
+         "Remarks such as table top tell you whether the item sits on a bench or on the floor.",
+         "像“台面式”这样的备注，说明设备是放在台面上还是落地。"
+        ],
+        [
+         "Do not forget the service clearance around each machine.",
+         "别忘了每台设备周围的检修空间。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "There were three biosafety cabinets, one for each testing room.",
+         "一共有三台生物安全柜，每个检测室一台。"
+        ],
+        [
+         "The autoclave, the drying oven, and the incubators were table top items, so I planned enough bench space.",
+         "灭菌锅、干燥箱和培养箱是台面式设备，所以我规划了足够的台面空间。"
+        ],
+        [
+         "Two items were marked TBD, so I asked the client to confirm them.",
+         "有两项标着待定，所以我请客户确认。"
+        ],
+        [
+         "Then I updated the laboratory layout and sent it back for review.",
+         "然后我更新了实验室布局，发回去请他们审阅。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A good reply is: based on the latest equipment list, we updated the layout.",
+         "一个好的回复是：根据最新的设备清单，我们更新了布局。"
+        ],
+        [
+         "Please review it and let us know if you have any questions.",
+         "请审阅，如有任何问题请告诉我们。"
+        ],
+        [
+         "To chase an open item, say: could you confirm the model and the dimensions by Friday?",
+         "催办未定事项可以说：你能在周五前确认型号和尺寸吗？"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "On the ground floor, we removed the door on the right side and added a two metre wide rolling shutter door on the north side.",
+         "在一层，我们删掉右侧的门，在北侧加了一扇两米宽的快速卷帘门。"
+        ],
+        [
+         "We kept two layout options for the ground floor until the owner made a final decision.",
+         "一层我们保留了两个布局方案，等业主做最终决定。"
+        ],
+        [
+         "For the large gowning room, I added a red dot on the plan, with a note in the legend.",
+         "对于大更衣间，我在平面图上加了一个红点，并在图例里加了说明。"
+        ],
+        [
+         "The note says the room is designed as ISO 7, but it will be operated as ISO 8 in the future.",
+         "说明写的是：房间按 ISO 7 设计，但未来按 ISO 8 运行。"
+        ],
+        [
+         "I also noted to check the column sizes on site, and to confirm whether to follow the architectural or the structural drawings.",
+         "我还记下要在现场核对柱子尺寸，并确认以建筑图还是结构图为准。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When two options are still open, label them clearly as option A and option B, and state the decision date.",
+         "当两个方案还没定时，要清楚标成方案 A 和方案 B，并写明决定日期。"
+        ],
+        [
+         "A short legend note on the plan saves a long explanation later.",
+         "图纸上一条简短的图例说明，能省去日后冗长的解释。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you handle incomplete information from the client?",
+        "客户提供的信息不完整时，你怎么处理？"
+       ],
+       "a": [
+        [
+         "First, I list what is missing, for example the items marked TBD in the equipment list.",
+         "首先，我会列出缺少的内容，比如设备清单里标着待定的几项。"
+        ],
+        [
+         "Then I ask the client to confirm them by a specific date, and I record their answer.",
+         "然后我请客户在具体日期前确认，并记录他们的答复。"
+        ],
+        [
+         "In the meantime, I keep the layout flexible, so a small change does not cause big rework.",
+         "同时，我让布局保持灵活，这样小的改动不会造成大的返工。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Tell me about a time you managed more than one design option.",
+        "说说你同时管理多个设计方案的一次经历。"
+       ],
+       "a": [
+        [
+         "On one project, the owner had not decided between two layouts for the ground floor.",
+         "在一个项目中，业主还没在一层的两个布局之间做决定。"
+        ],
+        [
+         "I kept both options on the drawings, labelled them clearly, and noted the decision date.",
+         "我把两个方案都保留在图纸上，清楚标注，并写明决定日期。"
+        ],
+        [
+         "This way, the team always knew which option was which.",
+         "这样团队始终清楚哪个方案是哪个。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "equipment": "ɪˈkwɪpmənt|n.|设备|machinery；apparatus|—|equipment list 设备清单；laboratory equipment 实验室设备",
+      "laboratory": "ˈlæbrəˌtɔri|n.|实验室|lab；testing room|—|microbiology laboratory 微生物实验室；lab layout 实验室布局",
+      "incubators": "ˈɪnkjəˌbeɪtərz|n.|培养箱|—|—|CO2 incubator 二氧化碳培养箱",
+      "autoclave": "ˈɔtoʊˌkleɪv|n.|高压灭菌锅|steam sterilizer|—|autoclave room 灭菌间",
+      "biosafety": "ˌbaɪoʊˈseɪfti|n.|生物安全|—|—|biosafety cabinet 生物安全柜；biosafety level 生物安全等级",
+      "laminar": "ˈlæmənər|adj.|层流的|—|turbulent 湍流的|laminar flow hood 层流罩",
+      "clearance": "ˈklɪrəns|n.|净距；检修空间|gap；space|—|service clearance 检修空间；ceiling clearance 净高",
+      "dimensions": "dəˈmɛnʃənz|n.|尺寸|size；measurements|—|overall dimensions 外形尺寸；check the dimensions 核对尺寸",
+      "remarks": "rɪˈmɑrks|n.|备注|notes；comments|—|remarks column 备注栏",
+      "quantity": "ˈkwɑntəti|n.|数量|amount|—|quantity and size 数量和尺寸",
+      "shutter": "ˈʃʌtər|n.|卷帘；百叶|—|—|rolling shutter door 卷帘门",
+      "legend": "ˈlɛdʒənd|n.|图例|key|—|legend note 图例说明；see the legend 见图例",
+      "column": "ˈkɑləm|n.|柱子|pillar|—|column size 柱子尺寸；column grid 柱网",
+      "architectural": "ˌɑrkəˈtɛktʃərəl|adj.|建筑的|—|structural 结构的|architectural drawing 建筑图",
+      "bench": "bɛntʃ|n.|实验台；台面|worktop|—|bench space 台面空间；table top 台面式",
+      "confirm": "kənˈfɜrm|v.|确认|verify；approve|deny 否认|confirm by Friday 周五前确认；please confirm 请确认",
+      "columns": "ˈkɑləm|n.|柱子|pillar|—|column size 柱子尺寸；column grid 柱网",
+      "incubator": "ˈɪnkjəˌbeɪtərz|n.|培养箱|—|—|CO2 incubator 二氧化碳培养箱"
+     }
+    }
+   ]
+  }
+ ]
+}
