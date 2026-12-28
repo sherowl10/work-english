@@ -1,0 +1,656 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "总图规划与项目协调",
+   "c": [
+    {
+     "t": "总图布局与周会讨论",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On a fine chemical plant project, we held weekly meetings to review the site layout options.",
+         "在一个精细化工厂项目中，我们每周开会评审总图布局方案。"
+        ],
+        [
+         "Option A and option B differed in the position of the warehouse and the production building.",
+         "方案 A 和方案 B 的区别在于仓库和生产楼的位置。"
+        ],
+        [
+         "At each meeting, I checked the distances between the buildings and the setback from the site boundary.",
+         "每次会议上，我都核对建筑之间的间距和退界距离。"
+        ],
+        [
+         "For the production building, we recommended three floors, but the client preferred two floors.",
+         "对于生产楼，我们建议做三层，但客户倾向于两层。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In a layout meeting, present each option with its advantages, its risks, and your recommendation.",
+         "在布局会议上，每个方案都要讲优点、风险和你的建议。"
+        ],
+        [
+         "For example: option A saves land, but option B gives better truck circulation.",
+         "比如：方案 A 节省用地，但方案 B 的货车流线更好。"
+        ],
+        [
+         "If the client decides differently, record the decision and move on.",
+         "如果客户做了不同的决定，记录下来，然后继续推进。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "We also checked the plot ratio, because building only the first floor of the administration building would not reach the target of zero point six.",
+         "我们还核算了容积率，因为行政楼只建一层达不到零点六的目标。"
+        ],
+        [
+         "The emergency water pool does not count in the plot ratio, so we could place it underground.",
+         "应急事故水池不计入容积率，所以可以埋地设置。"
+        ],
+        [
+         "We kept the fire water tank away from the buildings, except under the utility building, with the pump room above it.",
+         "我们让消防水池远离其他建筑，只有公用工程楼例外：泵房在上，水池在下。"
+        ],
+        [
+         "The retention tank should be near the main outlet of the drainage network.",
+         "蓄水池应尽量靠近管网总出口。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Good site planning keeps hazardous areas, such as waste storage, separate from the main buildings.",
+         "好的总图规划会把危险区域（如固废仓库）与主要建筑分开。"
+        ],
+        [
+         "Always check the setback and the fire distance against the latest code.",
+         "间距和防火间距一定要对照最新规范核对。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "At one meeting, I was asked to prepare the quantities by function.",
+         "在一次会议上，我被要求按功能整理工程量。"
+        ],
+        [
+         "I separated production, office, warehouse, and laboratory areas, and I counted the cleanroom area together.",
+         "我把生产、办公、仓库和实验室面积分开，并把洁净室面积集中统计。"
+        ],
+        [
+         "Since the drawings were in Revit, I exported the table directly.",
+         "因为图纸在 Revit 里，我直接导出了表格。"
+        ],
+        [
+         "The client accepted a range of plus or minus twenty five percent at this stage.",
+         "客户接受现阶段有正负百分之二十五的误差范围。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In an early design stage, give quantities as a range, and state your assumptions.",
+         "设计早期，工程量要给出范围，并说明假设条件。"
+        ],
+        [
+         "A useful sentence is: this figure is an estimate and may change by plus or minus twenty five percent.",
+         "一句有用的话：这个数字是估算值，可能有正负百分之二十五的变化。"
+        ],
+        [
+         "After each meeting, send the minutes and update the action list on the same day.",
+         "每次会议后，当天发出纪要并更新待办清单。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you present design options to a client?",
+        "你如何向客户介绍多个设计方案？"
+       ],
+       "a": [
+        [
+         "I explain each option clearly: the advantages, the risks, and the cost impact.",
+         "我会清楚讲解每个方案：优点、风险和对造价的影响。"
+        ],
+        [
+         "Then I give my recommendation and the reason.",
+         "然后我给出我的建议和理由。"
+        ],
+        [
+         "If the client prefers another option, I record the decision and continue.",
+         "如果客户更倾向另一个方案，我会记录决定并继续推进。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Tell me about a time you worked with a tight limit on floor area.",
+        "说说你在建筑面积限制很紧时工作的一次经历。"
+       ],
+       "a": [
+        [
+         "On one project, we checked the plot ratio for the administration building.",
+         "在一个项目中，我们核算了行政楼的容积率。"
+        ],
+        [
+         "With only the first floor built, the plot ratio did not reach the target.",
+         "只建一层的话，容积率达不到目标。"
+        ],
+        [
+         "So we calculated the options and discussed them with the client.",
+         "所以我们把各方案都算了一遍，并与客户讨论。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "setback": "ˈsɛtˌbæk|n.|退线；退界|—|—|building setback 建筑退线；setback distance 退线距离",
+      "plot": "plɑt|n.|地块；用地|site；lot|—|plot ratio 容积率；plot area 用地面积",
+      "ratio": "ˈreɪʃoʊ|n.|比率|proportion|—|plot ratio 容积率；in a ratio of 以……的比例",
+      "retention": "rɪˈtɛnʃən|n.|蓄留；滞留|storage|release 排放|retention tank 蓄水池；water retention 蓄水",
+      "utility": "juˈtɪləti|n.|公用工程；公用设施|service|—|utility building 公用工程楼；utility room 公用设施房",
+      "quantities": "ˈkwɑntətiz|n.|工程量；数量|amounts|—|bill of quantities 工程量清单；estimate quantities 估算工程量",
+      "assumptions": "əˈsʌmpʃənz|n.|假设条件|premises|facts 事实|state your assumptions 说明你的假设；based on assumptions 基于假设",
+      "estimate": "ˈɛstəmət|n.|估算|approximation|exact figure 精确数字|rough estimate 粗略估算；cost estimate 造价估算",
+      "circulation": "ˌsɜrkjəˈleɪʃən|n.|流线；通行|flow；movement|—|truck circulation 货车流线；vertical circulation 垂直交通",
+      "boundary": "ˈbaʊndri|n.|边界；红线|border|—|site boundary 用地红线；boundary line 边界线",
+      "recommend": "ˌrɛkəˈmɛnd|v.|建议；推荐|suggest；advise|discourage 劝阻|we recommend 我们建议；highly recommended 强烈推荐",
+      "recommended": "ˌrɛkəˈmɛnd|v.|建议；推荐|suggest；advise|discourage 劝阻|we recommend 我们建议；highly recommended 强烈推荐",
+      "advantages": "ədˈvæntɪdʒɪz|n.|优点|benefits|disadvantages 缺点|advantages and risks 优点和风险"
+     }
+    },
+    {
+     "t": "房间表与周报协调",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "At the kickoff meeting, we listed the main tasks: the room book, the building description, and the facade.",
+         "在启动会上，我们列出了主要任务：房间表、建筑说明和立面。"
+        ],
+        [
+         "The room book needed the client to confirm the room names and the room numbers.",
+         "房间表需要客户确认房间名称和房间编号。"
+        ],
+        [
+         "We suggested a numbering guideline, and the client approved it.",
+         "我们建议了一套编号规则，由客户审批。"
+        ],
+        [
+         "The preliminary room book was due to the client on the twenty eighth of January.",
+         "房间表初版要在一月二十八日提交给客户。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A room book lists each room with its name, number, area, and finishes.",
+         "房间表列出每个房间的名称、编号、面积和装修做法。"
+        ],
+        [
+         "A clear numbering system makes drawings, schedules, and models easier to match.",
+         "清晰的编号系统让图纸、表格和模型更容易对应。"
+        ],
+        [
+         "Agree on the numbering system early, before the room book work starts.",
+         "房间表工作开始前，尽早确定编号系统。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The client also asked for a weekly report, to be sent before noon every Monday.",
+         "客户还要求每周提交周报，每周一中午之前发出。"
+        ],
+        [
+         "So I asked every discipline to send their part by Friday, and by ten o clock on Monday at the latest.",
+         "所以我请各专业周五前提交自己的部分，最晚周一早上十点。"
+        ],
+        [
+         "Items for discussion with the client went into the weekly report, and we reviewed them at the Tuesday meeting.",
+         "需要与客户讨论的事项放进周报，周二的会议上一起过。"
+        ],
+        [
+         "I asked the team to send only the useful pages of the template.",
+         "我请团队只发模板里有用的页面。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "To set a deadline politely, say: could you send your part by Friday morning?",
+         "礼貌地设定截止时间可以说：你能在周五上午前把你的部分发过来吗？"
+        ],
+        [
+         "To remind someone, say: just a friendly reminder that the report is due on Monday.",
+         "提醒别人可以说：友情提醒，周报周一截止。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the weekly meeting, the owner asked us to suggest a function for two empty rooms.",
+         "在周会上，业主要求我们为两个空出来的房间建议用途。"
+        ],
+        [
+         "The diesel generator was cancelled, and the oil tank would only serve the diesel fire pump.",
+         "柴油发电机取消了，储油罐只供柴油消防泵使用。"
+        ],
+        [
+         "The owner asked whether the tank could be placed directly in the pump room, without a separate room.",
+         "业主问油罐能否直接放在泵房里，而不单独设房间。"
+        ],
+        [
+         "We asked the process team to update the tank size and the room size.",
+         "我们请工艺团队更新油罐规格和房间尺寸。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When the scope changes, confirm the new requirements in writing.",
+         "范围变化时，要以书面形式确认新的要求。"
+        ],
+        [
+         "A good sentence is: since the generator was cancelled, may we propose a new use for this room?",
+         "一句好话：既然发电机取消了，我们可以为这个房间提出新的用途吗？"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you keep a multidiscipline team on schedule?",
+        "你如何让多专业团队按进度推进？"
+       ],
+       "a": [
+        [
+         "I set clear deadlines for each discipline, for example Friday for inputs and Monday morning for the final report.",
+         "我给每个专业设定明确的截止时间，比如周五提交资料，周一早上出最终周报。"
+        ],
+        [
+         "I send a short reminder, and I follow up with anyone who is late.",
+         "我会发简短的提醒，并跟进迟交的人。"
+        ],
+        [
+         "This way, the weekly report always goes out on time.",
+         "这样周报总能准时发出。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Tell me about a time the scope changed during a project.",
+        "说说项目中范围发生变化的一次经历。"
+       ],
+       "a": [
+        [
+         "On one project, the diesel generator was cancelled, which left an empty room.",
+         "在一个项目中，柴油发电机取消了，空出来一个房间。"
+        ],
+        [
+         "We asked the process team to update the tank information, and we proposed a new use for the room.",
+         "我们请工艺团队更新油罐信息，并为这个房间提出新的用途。"
+        ],
+        [
+         "I confirmed the change in writing, and I updated the drawings.",
+         "我以书面形式确认了变更，并更新了图纸。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "kickoff": "ˈkɪkˌɔf|n.|启动会；开始|start；launch|—|kickoff meeting 启动会",
+      "guideline": "ˈɡaɪdˌlaɪn|n.|指南；规则|rule；standard|—|numbering guideline 编号规则；follow the guideline 遵循指南",
+      "numbering": "ˈnʌmbərɪŋ|n.|编号|—|—|numbering system 编号系统",
+      "preliminary": "prɪˈlɪməˌnɛri|adj.|初步的|initial；draft|final 最终的|preliminary design 初步设计；preliminary version 初版",
+      "discipline": "ˈdɪsəplɪn|n.|专业|field；trade|—|each discipline 各专业；multidiscipline 多专业",
+      "scope": "skoʊp|n.|范围|extent；range|—|scope of work 工作范围；change in scope 范围变更",
+      "approve": "əˈpruv|v.|批准；审批|authorize|reject 否决|approve the drawings 批准图纸",
+      "approved": "əˈpruv|v.|批准；审批|authorize|reject 否决|approve the drawings 批准图纸",
+      "reminder": "rɪˈmaɪndər|n.|提醒|prompt|—|friendly reminder 友情提醒",
+      "template": "ˈtɛmpˌleɪt|n.|模板|format|—|report template 报告模板",
+      "generator": "ˈdʒɛnəˌreɪtər|n.|发电机|—|—|diesel generator 柴油发电机",
+      "weekly": "ˈwikli|adj.|每周的|—|—|weekly report 周报；weekly meeting 周会"
+     }
+    }
+   ]
+  },
+  {
+   "n": "业主审图与设计变更",
+   "c": [
+    {
+     "t": "业主审图意见的回复",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "After the owner review, we received a long list of comments on the site plan, the buildings, and the details.",
+         "业主评审后，我们收到一长串关于总图、各单体和细节的意见。"
+        ],
+        [
+         "I tracked every comment in a table and marked each one as done or open.",
+         "我把每条意见记在表里，标成已完成或待处理。"
+        ],
+        [
+         "For the warehouse, the movable flood barrier conflicted with the fire shutter, so I asked the team to check it.",
+         "对于仓库，活动挡水板与防火卷帘有冲突，所以我请团队复核。"
+        ],
+        [
+         "For the roofs, I confirmed that each roof needs at least two rainwater pipes, so one can serve as a backup if the other is blocked.",
+         "对于屋面，我确认每个屋面至少需要两根雨水管，这样一根堵了另一根还能备用。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you answer review comments, reply to each comment with the action taken and the drawing reference.",
+         "回复评审意见时，每条都要写明采取的措施和图纸索引。"
+        ],
+        [
+         "Use short status words, such as done, open, or waiting for confirmation.",
+         "使用简短的状态词，比如已完成、待处理、等待确认。"
+        ],
+        [
+         "If you disagree, explain the reason politely and offer an alternative.",
+         "如果不同意，要礼貌地说明理由并给出替代方案。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The owner asked us to remove the ladders at the waste water monitoring point and the waste room.",
+         "业主要求取消废水监测点和垃圾房的爬梯。"
+        ],
+        [
+         "We agreed, and we added a note in the drawings that a movable ladder will be used for maintenance.",
+         "我们同意了，并在图纸上加了说明：检修用可移动梯子。"
+        ],
+        [
+         "For the roof of the waste room, the owner wanted a single layer standing seam panel, to keep the materials consistent.",
+         "对于垃圾房屋面，业主想用单层直立锁边板，以保持材料统一。"
+        ],
+        [
+         "I also added a note that the panel thickness should be calculated by the supplier.",
+         "我还加了说明：板厚由厂家计算确定。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Notes on drawings should be short and specific, for example: all electric smoke windows open more than seventy degrees.",
+         "图纸说明要简短具体，比如：所有电动排烟窗开启角度大于七十度。"
+        ],
+        [
+         "A manual opening device is usually placed at about one point three metres above the floor.",
+         "手动开启装置通常设在距地面约一点三米处。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "Another comment was about the micro fire station, where the site safety team preferred cabinets instead of racks.",
+         "另一条意见是关于微型消防站，现场安全团队更倾向用柜子而不是货架。"
+        ],
+        [
+         "I passed the request to the project team and marked it as open.",
+         "我把这个要求转给了项目团队，并标为待处理。"
+        ],
+        [
+         "For the hazardous waste warehouse, the owner asked for a strong exhaust outlet to reduce the smell.",
+         "对于危废仓库，业主要求增加强排风口以减少异味。"
+        ],
+        [
+         "Also, all vertical ladders and roof access stairs should be locked.",
+         "另外，所有垂直爬梯和通向屋顶的楼梯都要上锁。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "To close a comment, say: this has been updated in the latest drawings, please check.",
+         "关闭一条意见时可以说：这点已在最新图纸中更新，请查看。"
+        ],
+        [
+         "When you need more information, say: we are waiting for the owner to confirm, and we will update once we hear back.",
+         "需要更多信息时可以说：我们在等业主确认，收到答复后会立即更新。"
+        ],
+        [
+         "Keep a clear record of every decision, so nothing is forgotten.",
+         "清楚记录每一项决定，这样就不会遗漏。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you manage a long list of review comments?",
+        "你如何管理一长串评审意见？"
+       ],
+       "a": [
+        [
+         "I put every comment into a tracking table with the owner, the status, and the drawing reference.",
+         "我把每条意见放进跟踪表，写明负责人、状态和图纸索引。"
+        ],
+        [
+         "I reply to each one clearly, and I mark it as done, open, or waiting for confirmation.",
+         "我逐条清楚回复，并标成已完成、待处理或等待确认。"
+        ],
+        [
+         "Then I update the drawings and send a short summary to the client.",
+         "然后我更新图纸，并给客户发一份简短的汇总。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What do you do if you do not agree with a comment?",
+        "如果你不同意某条意见，你会怎么做？"
+       ],
+       "a": [
+        [
+         "I first make sure I understand the reason behind it.",
+         "我首先确保自己理解意见背后的原因。"
+        ],
+        [
+         "Then I explain my concern politely, with facts, and I offer an alternative.",
+         "然后我用事实礼貌地说明我的顾虑，并提出替代方案。"
+        ],
+        [
+         "For example, when the owner removed the ladders, we added a note so that maintenance was still safe.",
+         "比如业主取消爬梯后，我们加了说明，保证检修仍然安全。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "comments": "ˈkɑmɛnts|n.|意见；评语|feedback；remarks|—|review comments 评审意见；reply to comments 回复意见",
+      "barrier": "ˈbæriər|n.|挡板；屏障|obstacle|—|flood barrier 挡水板；vapour barrier 隔汽层",
+      "ladder": "ˈlædər|n.|爬梯；梯子|steps|—|mobile ladder 移动梯；fixed ladder 固定爬梯",
+      "ladders": "ˈlædər|n.|爬梯；梯子|steps|—|mobile ladder 移动梯；fixed ladder 固定爬梯",
+      "louvres": "ˈluvərz|n.|百叶|shutters；vents|—|rainproof louvre 防雨百叶；louvre window 百叶窗",
+      "seam": "sim|n.|接缝；锁边|joint|—|standing seam roof 直立锁边屋面",
+      "backup": "ˈbækˌʌp|n.|备用|spare；reserve|—|backup pipe 备用管；as a backup 作为备用",
+      "hazardous": "ˈhæzərdəs|adj.|危险的；有害的|dangerous|safe 安全的|hazardous waste 危险废物；hazardous area 危险区",
+      "exhaust": "ɪɡˈzɔst|n.|排风；排气|ventilation outlet|intake 进风|exhaust outlet 排风口；exhaust fan 排风机",
+      "status": "ˈsteɪtəs|n.|状态；进展|progress；state|—|status update 进展更新；open status 待处理状态",
+      "alternative": "ɔlˈtɜrnətɪv|n.|替代方案|option；substitute|—|offer an alternative 提出替代方案",
+      "consistent": "kənˈsɪstənt|adj.|一致的|uniform|inconsistent 不一致的|consistent materials 统一的材料",
+      "tracking": "ˈtrækɪŋ|n.|跟踪|monitoring|—|tracking table 跟踪表"
+     }
+    },
+    {
+     "t": "向业主解释设计优化",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On the third floor, we optimized the fire evacuation route, based on the original drawing from the client.",
+         "在三层，我们在客户原始图纸的基础上优化了消防疏散路线。"
+        ],
+        [
+         "We moved the lift to the lower side, and we added a stair at its original position.",
+         "我们把升降机调整到下方，并在原位置增加了楼梯。"
+        ],
+        [
+         "The client agreed to this change.",
+         "客户认可了这项调整。"
+        ],
+        [
+         "Because the stair was improved, we moved the process equipment above it up a little, to keep enough width for passage.",
+         "由于楼梯优化了，我们把上方的工艺设备往上移了一点，以留出足够的通行宽度。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you explain a design change, state the reason first, then the change, then the result.",
+         "解释设计变更时，先讲原因，再讲变化，最后讲结果。"
+        ],
+        [
+         "For example: to improve the escape route, we moved the lift, so people can reach the stair faster.",
+         "比如：为了改善逃生路线，我们移动了升降机，所以人们能更快到达楼梯。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The client also asked us to add a lifting opening on the third floor.",
+         "客户还要求我们在三层增加吊装口。"
+        ],
+        [
+         "If the lift breaks down, an electric hoist can be used in an emergency.",
+         "万一升降机坏了，可以在紧急情况下使用电动葫芦。"
+        ],
+        [
+         "The four tanks were not clearly shown in the client drawing, so we will adjust them in the next stage according to the process needs.",
+         "业主图纸上那四个罐子画得不够明确，所以我们会在下一阶段按工艺要求调整。"
+        ],
+        [
+         "The feeding area is an explosion hazard zone, so we designed it with explosion proof measures, as agreed with the client before.",
+         "投料区属于爆炸危险区，所以我们按防爆要求设计，这点之前已与客户确认。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Explosion hazard zones need special equipment, ventilation, and clear escape routes.",
+         "爆炸危险区需要专用设备、通风和清晰的逃生路线。"
+        ],
+        [
+         "A useful sentence is: this has already been discussed and agreed with you earlier.",
+         "一句有用的话：这点之前已经和您讨论并确认过。"
+        ],
+        [
+         "If the client is unsure, show a sketch, and explain the benefit in simple words.",
+         "如果客户不确定，就拿出草图，用简单的话解释好处。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "Tell me about a design change you explained to a client.",
+        "说说你向客户解释过的一次设计变更。"
+       ],
+       "a": [
+        [
+         "On one project, we optimized the fire escape route on the third floor.",
+         "在一个项目中，我们优化了三层的消防逃生路线。"
+        ],
+        [
+         "I explained the reason, showed the sketch, and described how the stair and the process equipment were adjusted.",
+         "我讲了原因，展示了草图，并说明楼梯和工艺设备是怎么调整的。"
+        ],
+        [
+         "The client accepted the change, and we updated the drawings.",
+         "客户接受了这项变更，我们更新了图纸。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you handle safety in a hazardous area?",
+        "你如何处理危险区域的安全问题？"
+       ],
+       "a": [
+        [
+         "I confirm the hazard classification with the client early.",
+         "我会尽早与客户确认危险等级的划分。"
+        ],
+        [
+         "Then I use explosion proof design, proper ventilation, and clear escape routes.",
+         "然后采用防爆设计、合理通风和清晰的逃生路线。"
+        ],
+        [
+         "I also record the agreement, so everyone has the same understanding.",
+         "我还会记录双方的共识，让大家理解一致。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "evacuation": "ɪˌvækjuˈeɪʃən|n.|疏散|—|—|fire evacuation 消防疏散；evacuation route 疏散路线",
+      "escape": "ɪˈskeɪp|n.|逃生|exit|—|escape route 逃生路线；emergency escape 紧急逃生",
+      "hoist": "hɔɪst|n.|葫芦；起重机|lift；crane|—|electric hoist 电动葫芦",
+      "lift": "lɪft|n.|升降机；电梯|elevator|—|lift shaft 电梯井；goods lift 货梯",
+      "hazard": "ˈhæzərd|n.|危险；隐患|danger；risk|safety 安全|explosion hazard 爆炸危险；hazard zone 危险区",
+      "explosion": "ɪkˈsploʊʒən|n.|爆炸|blast|—|explosion proof 防爆；explosion relief 泄爆",
+      "ventilation": "ˌvɛntəˈleɪʃən|n.|通风|airflow|—|mechanical ventilation 机械通风；natural ventilation 自然通风",
+      "optimize": "ˈɑptəˌmaɪz|v.|优化|improve|—|optimize the layout 优化布局；optimized design 优化设计",
+      "optimized": "ˈɑptəˌmaɪz|v.|优化|improve|—|optimize the layout 优化布局；optimized design 优化设计"
+     }
+    }
+   ]
+  }
+ ]
+}
