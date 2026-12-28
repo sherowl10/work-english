@@ -1,0 +1,926 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "建筑构造与做法",
+   "c": [
+    {
+     "t": "屋面排水与屋面做法",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On a plant project, the owner decided that most buildings would use gravity drainage to the outside, with external gutters.",
+         "在一个工厂项目中，业主决定大部分单体采用重力外排水，设外天沟。"
+        ],
+        [
+         "Only the office building kept gravity drainage inside the roof.",
+         "只有办公楼保留重力内排水。"
+        ],
+        [
+         "I added the gutters and the downpipes to the drawings, and I checked that every roof had at least two rainwater pipes.",
+         "我在图纸里补充了天沟和雨水管，并核对每个屋面至少有两根雨水管。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "External downpipes affect the look of the building, so choose the material carefully.",
+         "外露雨水管会影响建筑外观，所以要认真选材质。"
+        ],
+        [
+         "A plastic pipe can be painted in the wall colour, or you can use stainless steel.",
+         "塑料管可以刷成与外墙一样的颜色，也可以用不锈钢。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For a concrete roof, the layers from top to bottom were the protective layer, the waterproof layer, the leveling layer, the slope layer, the insulation, and the slab.",
+         "对于混凝土屋面，自上而下的做法依次是保护层、防水层、找平层、找坡层、保温层和屋面板。"
+        ],
+        [
+         "The slope layer was made of light aggregate concrete, with a two percent slope.",
+         "找坡层用轻集料混凝土，坡度百分之二。"
+        ],
+        [
+         "I also noted that the parapet should be about three hundred millimetres above the roof finish at the lowest point.",
+         "我还记下，女儿墙在最低点应高出屋面完成面约三百毫米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "For an organized drainage roof, the flashing height should be more than two hundred and fifty millimetres.",
+         "对于有组织排水的屋面，泛水高度应大于二百五十毫米。"
+        ],
+        [
+         "A common rule of thumb for a non accessible roof is to leave about six hundred millimetres of parapet above the structural slab.",
+         "对于不上人屋面，一个常用经验是女儿墙高出结构板约六百毫米。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "We also discussed ALC boards for the walls.",
+         "我们还讨论了墙体使用 ALC 板。"
+        ],
+        [
+         "ALC saves time and cost, because it does not need plastering, while brick walls do.",
+         "ALC 板省时省钱，因为不需要抹灰，而砌砖墙需要。"
+        ],
+        [
+         "A one hundred millimetre ALC board can reach four hours of fire resistance, and thin ALC boards can wrap exposed steel beams.",
+         "一百毫米厚的 ALC 板可以达到四小时耐火极限，薄的 ALC 板还能包住外露的钢梁。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you compare two materials, explain the effect on time, cost, and fire performance.",
+         "比较两种材料时，要说明对工期、造价和防火性能的影响。"
+        ],
+        [
+         "A useful sentence is: this option is faster and cheaper, and it still meets the fire rating.",
+         "一句有用的话：这个方案更快更省，而且仍然满足耐火等级。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you decide the roof drainage system?",
+        "你如何确定屋面排水系统？"
+       ],
+       "a": [
+        [
+         "I first confirm with the owner whether the drainage is inside or outside.",
+         "我首先与业主确认是内排水还是外排水。"
+        ],
+        [
+         "Then I check that each roof has at least two rainwater pipes, so one can serve as a backup.",
+         "然后我核对每个屋面至少有两根雨水管，一根堵了另一根能备用。"
+        ],
+        [
+         "Finally, I make sure the parapet and flashing heights meet the requirement.",
+         "最后我确保女儿墙和泛水高度满足要求。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Why would you choose ALC boards instead of brick walls?",
+        "为什么你会选择 ALC 板而不是砖墙？"
+       ],
+       "a": [
+        [
+         "ALC boards are quicker to install and do not need plastering, so they save time and cost.",
+         "ALC 板安装更快，不需要抹灰，所以省时省钱。"
+        ],
+        [
+         "They can also reach a high fire rating, even at one hundred millimetres.",
+         "它们也能达到较高的耐火等级，哪怕只有一百毫米厚。"
+        ],
+        [
+         "For exposed steel beams, thin ALC boards can wrap them to give fire protection.",
+         "对于外露的钢梁，薄的 ALC 板可以包住它们起到防火保护作用。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "gutter": "ˈɡʌtər|n.|天沟；檐沟|channel|—|external gutter 外天沟；internal gutter 内天沟",
+      "gutters": "ˈɡʌtər|n.|天沟；檐沟|channel|—|external gutter 外天沟；internal gutter 内天沟",
+      "downpipe": "ˈdaʊnˌpaɪp|n.|雨水管|rainwater pipe|—|external downpipe 外露雨水管",
+      "downpipes": "ˈdaʊnˌpaɪp|n.|雨水管|rainwater pipe|—|external downpipe 外露雨水管",
+      "parapet": "ˈpærəpɪt|n.|女儿墙|low wall|—|parapet height 女儿墙高度",
+      "flashing": "ˈflæʃɪŋ|n.|泛水|—|—|flashing height 泛水高度",
+      "waterproof": "ˈwɔtərˌpruf|adj.|防水的|water-resistant|permeable 透水的|waterproof layer 防水层；waterproof membrane 防水卷材",
+      "plastering": "ˈplæstərɪŋ|n.|抹灰|rendering|—|no plastering needed 无需抹灰",
+      "gravity": "ˈɡrævəti|n.|重力|—|—|gravity drainage 重力排水",
+      "stainless": "ˈsteɪnləs|adj.|不锈的|rustproof|—|stainless steel 不锈钢",
+      "leveling": "ˈlɛvəlɪŋ|n.|找平|—|—|leveling layer 找平层",
+      "rainwater": "ˈreɪnˌwɔtər|n.|雨水|—|—|rainwater pipe 雨水管；rainwater tank 雨水池"
+     }
+    },
+    {
+     "t": "地坪与防渗漏做法",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On one project, I asked the structural engineer who should write the floor build up.",
+         "在一个项目中，我问结构工程师地坪构造该由谁来写。"
+        ],
+        [
+         "The answer was that the architect writes it, and the structural engineer only designs the slab if the floor needs uplift resistance.",
+         "答案是由建筑专业来写，只有地面需要抗浮时，结构才设计结构地坪。"
+        ],
+        [
+         "In our case, there was no uplift requirement, so we added the architectural finish on top of the structural slab.",
+         "我们的项目没有抗浮要求，所以在结构地坪上加建筑面层。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A super flat floor needs a special build up and a careful construction method.",
+         "超平地坪需要特殊的构造和细致的施工方法。"
+        ],
+        [
+         "For a normal floor, adding steel mesh or steel fibre helps reduce cracks.",
+         "对于普通地坪，加钢丝网或钢纤维有助于减少开裂。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the hazardous warehouse, I added a polyurethane waterproof layer to the spark free concrete floor.",
+         "对于危险品仓库，我在无火花混凝土地面上加了一道聚氨酯防水层。"
+        ],
+        [
+         "The floor finish drawing needed anti seepage in the hazardous warehouse and in the production building.",
+         "地面铺装图中，危险品仓库和厂房都需要防渗漏。"
+        ],
+        [
+         "We used a finish thickness of one hundred and thirty millimetres for the anti seepage floor.",
+         "防渗漏地面的面层厚度按一百三十毫米考虑。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Anti seepage levels depend on the pollution risk: the higher the risk, the stricter the requirement.",
+         "防渗等级取决于污染风险：风险越高，要求越严。"
+        ],
+        [
+         "Always ask what chemicals will be stored, before you choose the floor system.",
+         "选择地面系统之前，一定要先问清会存放什么化学品。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the production building, the client sent photos of a floor scale, which is one point five metres square.",
+         "在厂房里，客户发来一台地秤的照片，尺寸是一点五米见方。"
+        ],
+        [
+         "Next to the scale, we designed a low collection pit, because the one cubic metre IBC may leak.",
+         "地秤旁我们设计了一个低位收集坑，因为一立方米的 IBC 桶可能泄漏。"
+        ],
+        [
+         "The pit would hold liquid for a long time, so we treated it as a heavily polluted area.",
+         "这个坑会长期积液，所以我们把它当作重污染区。"
+        ],
+        [
+         "If the scale is deep, the architectural finish may not be thick enough, so the structure needs a local drop.",
+         "如果地秤嵌入较深，建筑面层厚度不够，结构就需要局部降板。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A good question to ask is: how deep is the equipment, and does the slab need to drop?",
+         "一个好问题：设备嵌入多深，楼板需要降板吗？"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you design the floor in an area with chemicals?",
+        "你如何设计有化学品区域的地面？"
+       ],
+       "a": [
+        [
+         "First, I ask what chemicals are used and how much could leak.",
+         "首先我会问清用了什么化学品，可能泄漏多少。"
+        ],
+        [
+         "Then I choose an anti seepage build up, for example a polyurethane waterproof layer on top of the concrete floor.",
+         "然后选择防渗构造，比如在混凝土地面上加聚氨酯防水层。"
+        ],
+        [
+         "For pits that always hold liquid, I treat them as heavily polluted areas.",
+         "对于长期积液的坑，我按重污染区处理。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Who is responsible for the floor build up, the architect or the structural engineer?",
+        "地坪构造由谁负责，建筑还是结构？"
+       ],
+       "a": [
+        [
+         "Usually the architect writes the floor build up.",
+         "通常由建筑专业来写地坪构造。"
+        ],
+        [
+         "The structural engineer is only involved if the floor takes structural load, for example for uplift resistance.",
+         "只有地面需要承担结构荷载时，比如抗浮，结构专业才参与。"
+        ],
+        [
+         "When equipment sits in the floor, we coordinate any local slab drop together.",
+         "设备嵌入地面时，我们一起协调局部降板。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "seepage": "ˈsipɪdʒ|n.|渗漏|leakage|—|anti seepage 防渗漏；seepage control 渗漏控制",
+      "uplift": "ˈʌpˌlɪft|n.|抗浮；上浮力|buoyancy|—|uplift resistance 抗浮；uplift pressure 浮力",
+      "spark": "spɑrk|n.|火花|—|—|spark free 无火花；non-sparking floor 不发火地面",
+      "pit": "pɪt|n.|坑；池|sump|—|collection pit 收集坑；scale pit 地秤坑",
+      "polluted": "pəˈlutɪd|adj.|污染的|contaminated|clean 洁净的|heavily polluted area 重污染区",
+      "scale": "skeɪl|n.|秤；比例|balance|—|floor scale 地秤；weighing scale 称重",
+      "mesh": "mɛʃ|n.|钢丝网|net|—|steel mesh 钢丝网；wire mesh 金属网",
+      "fibre": "ˈfaɪbər|n.|纤维|—|—|steel fibre 钢纤维；fibre concrete 纤维混凝土",
+      "leak": "lik|v.|泄漏|seep|—|leak control 泄漏控制；may leak 可能泄漏",
+      "ibc": "ˌaɪ bi ˈsi|abbr.|中型散装容器（吨桶）|—|—|1 m³ IBC 一立方米吨桶"
+     }
+    }
+   ]
+  },
+  {
+   "n": "消防与防爆",
+   "c": [
+    {
+     "t": "防火封堵与防爆构造",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the fire protection drawings, I checked the distance between fire stopping and the nearest windows or doors.",
+         "在防火图纸中，我核对了防火封堵与最近的门窗之间的距离。"
+        ],
+        [
+         "Near a fire wall, the distance is two metres, and near a stair, it is one metre.",
+         "在防火墙附近距离是两米，在楼梯间附近是一米。"
+        ],
+        [
+         "For the other fire partition walls, I added a note in the general notes, because the distance was not defined.",
+         "对于其他防火隔墙，由于距离没有明确，我在说明里加了注释。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Fire stopping seals the openings where pipes and cables pass through a fire rated wall or floor.",
+         "防火封堵是对管线穿过防火墙或楼板的洞口进行密封。"
+        ],
+        [
+         "Always check that the sealing system has the same fire rating as the wall.",
+         "一定要检查封堵系统的耐火等级与墙体相同。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "At the curtain wall, I noted that a solid wall is needed between two floors, and mineral wool cannot replace it.",
+         "在幕墙处，我记下上下层之间需要实体墙，不能用岩棉代替。"
+        ],
+        [
+         "Where a steel column sticks out of the wall, we wrapped it with light steel framing and boards.",
+         "钢柱凸出墙面的地方，我们用轻钢龙骨和板材把它包起来。"
+        ],
+        [
+         "At first the wrapping overlapped, but we changed it to a non overlapping detail.",
+         "起初包覆构造是重叠的，后来我们改成了不重叠的做法。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Steel structures need fire protection, such as fireproof paint or board wrapping.",
+         "钢结构需要防火保护，比如防火涂料或板材包覆。"
+        ],
+        [
+         "Indoor steel often uses thin intumescent paint, while outdoor steel may use thick non intumescent paint.",
+         "室内钢结构常用薄型膨胀型涂料，室外钢结构可用厚型非膨胀型涂料。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the explosion relief wall in the production building, we used a metal sandwich panel, with special relief fittings.",
+         "对于厂房的泄爆墙，我们采用金属夹芯板，并配了专用泄爆配件。"
+        ],
+        [
+         "For the blast resistant wall, we used fibre cement composite steel plates filled with mineral wool, about one hundred and seventy millimetres thick.",
+         "对于抗爆墙，我们采用纤维水泥复合钢板内填岩棉，约一百七十毫米厚。"
+        ],
+        [
+         "The client asked whether our blast wall met the local requirements, and we confirmed that it did.",
+         "客户问我们的防爆墙是否满足当地要求，我们确认满足。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you answer a safety question, give a clear yes or no first, then the reason.",
+         "回答安全问题时，先给出明确的是或否，再讲理由。"
+        ],
+        [
+         "A useful sentence is: the design meets the code requirement, and here is the reference.",
+         "一句有用的话：该设计满足规范要求，依据在这里。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you handle fire protection details in your drawings?",
+        "你如何在图纸中处理防火细节？"
+       ],
+       "a": [
+        [
+         "I define the fire rating of every wall and opening, and I show the fire stopping details.",
+         "我会明确每面墙和每个洞口的耐火等级，并画出防火封堵详图。"
+        ],
+        [
+         "I add notes where the code does not give a clear distance.",
+         "规范没有给出明确距离的地方，我会加注释说明。"
+        ],
+        [
+         "Then I coordinate with the structural and MEP teams, so every penetration is sealed.",
+         "然后与结构和机电团队协调，确保每个穿洞都被封堵。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Tell me about a time you answered a safety question from a client.",
+        "说说你回答客户安全问题的一次经历。"
+       ],
+       "a": [
+        [
+         "The client asked whether our blast wall met the local requirements.",
+         "客户问我们的防爆墙是否满足当地要求。"
+        ],
+        [
+         "I checked the code and the drawings, and I confirmed that it met them.",
+         "我核对了规范和图纸，并确认它满足要求。"
+        ],
+        [
+         "I gave a short written answer with the reference, to keep a record.",
+         "我给了一份附有依据的简短书面答复，留下记录。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "stopping": "ˈstɑpɪŋ|n.|封堵|sealing|—|fire stopping 防火封堵",
+      "partition": "pɑrˈtɪʃən|n.|隔墙|dividing wall|—|fire partition 防火隔墙",
+      "curtain": "ˈkɜrtən|n.|幕墙；帘|—|—|curtain wall 幕墙",
+      "mineral": "ˈmɪnərəl|adj.|矿物的|—|—|mineral wool 岩棉",
+      "intumescent": "ɪnˈtumɪsənt|adj.|膨胀型的|—|—|intumescent paint 膨胀型防火涂料",
+      "blast": "blæst|n.|爆炸；冲击波|explosion|—|blast wall 防爆墙；blast resistant 抗爆",
+      "relief": "rɪˈlif|n.|泄放|release|—|explosion relief 泄爆；relief fittings 泄爆配件",
+      "sandwich": "ˈsændwɪtʃ|n.|夹芯|—|—|sandwich panel 夹芯板",
+      "rated": "ˈreɪtɪd|adj.|有耐火等级的|—|—|fire rated 耐火；fire rating 耐火等级",
+      "wrapping": "ˈræpɪŋ|n.|包覆|cladding|—|column wrapping 包柱"
+     }
+    },
+    {
+     "t": "实验室废水收集与防爆问题",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "The laboratory waste water contained class A and class B substances, so the client asked us to define the outdoor collection pit.",
+         "实验室废水含有甲、乙类物质，所以客户要求我们明确室外集水坑的性质。"
+        ],
+        [
+         "The client also asked whether the pit needed a distance from the buildings.",
+         "客户还问这个坑与建筑物是否需要保持间距。"
+        ],
+        [
+         "Our team discussed the explosion protection of the pit and prepared a written reply.",
+         "我们团队讨论了集水坑的防爆问题，并准备了书面回复。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you report a problem, state the impact first, then the options.",
+         "反映问题时，先讲影响，再讲选项。"
+        ],
+        [
+         "For example: if the pit must be explosion proof, the site layout will be affected a lot.",
+         "比如：如果集水坑必须防爆，总图布局会受到很大影响。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "According to the standard we checked, a buried tank for class A or B liquid needs fifteen metres from main roads and ten metres from secondary roads.",
+         "根据我们查阅的标准，埋地甲乙类液体储罐距主要道路要十五米，距次要道路要十米。"
+        ],
+        [
+         "It also needs six metres from class C plants, so it was almost impossible on our site.",
+         "它与丙类厂房还需要六米间距，所以在我们的场地上几乎无法实现。"
+        ],
+        [
+         "Whether the pit needs explosion protection depends on the flash point and the explosion limits of the mixed liquid.",
+         "集水坑是否需要防爆，取决于混合液体的闪点和爆炸极限。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Flash point is the lowest temperature at which a liquid can form an ignitable vapour.",
+         "闪点是液体能形成可燃蒸气的最低温度。"
+        ],
+        [
+         "A mixed liquid is hard to classify, so mixing different wastes is usually not recommended.",
+         "混合液体很难定性，所以通常不建议把不同废液混在一起。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "So we proposed not to discharge ordinary washing water and class A or B reagents into the same pit.",
+         "所以我们建议不要把普通清洗用水和甲乙类试剂排到同一个坑里。"
+        ],
+        [
+         "Instead, the waste reagents should be collected in an explosion proof cabinet in the laboratory.",
+         "废试剂应当集中收集在实验室的防爆柜里。"
+        ],
+        [
+         "Every day after work, they should be sent to the hazardous warehouse, and taken away regularly.",
+         "每天下班后把它们送到危险品仓库，再定期运走。"
+        ],
+        [
+         "The final decision needed the client and the laboratory users to confirm.",
+         "最终决定需要客户和实验室使用者来确认。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A good proposal includes the problem, the impact, your recommendation, and who needs to decide.",
+         "一份好的建议包括：问题、影响、你的推荐，以及需要谁来决定。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "Tell me about a time you raised a safety risk to a client.",
+        "说说你向客户提出安全风险的一次经历。"
+       ],
+       "a": [
+        [
+         "On one project, the laboratory waste water contained class A and class B substances.",
+         "在一个项目中，实验室废水含有甲类和乙类物质。"
+        ],
+        [
+         "I explained that an explosion proof pit would need large safety distances, which our site could not provide.",
+         "我解释说，防爆集水坑需要很大的安全间距，而我们的场地提供不了。"
+        ],
+        [
+         "So I proposed to collect the waste reagents separately, and I asked the laboratory users to confirm.",
+         "所以我建议单独收集废试剂，并请实验室使用者确认。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you propose an alternative when the first solution is not feasible?",
+        "首选方案行不通时，你怎么提出替代方案？"
+       ],
+       "a": [
+        [
+         "I first explain clearly why the first solution cannot work, using facts and the code.",
+         "我首先用事实和规范讲清楚第一个方案为什么行不通。"
+        ],
+        [
+         "Then I offer one or two alternatives, with their advantages and risks.",
+         "然后我提出一到两个替代方案，并说明优点和风险。"
+        ],
+        [
+         "I always say who needs to make the final decision.",
+         "我总会说明最终需要谁来做决定。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "flash": "flæʃ|n.|闪点（flash point）|—|—|flash point 闪点",
+      "vapour": "ˈveɪpər|n.|蒸气|vapor|—|flammable vapour 可燃蒸气",
+      "reagents": "riˈeɪdʒənts|n.|试剂|chemicals|—|waste reagent 废试剂；laboratory reagents 实验室试剂",
+      "cabinet": "ˈkæbənət|n.|柜|cupboard|—|explosion proof cabinet 防爆柜；chemical cabinet 化学品柜",
+      "collection": "kəˈlɛkʃən|n.|收集|gathering|—|collection pit 集水坑；waste collection 废物收集",
+      "buried": "ˈbɛrid|adj.|埋地的|underground|above-ground 地上的|buried tank 埋地储罐",
+      "discharge": "ˈdɪstʃɑrdʒ|v.|排放|release|—|discharge water 排放废水",
+      "flammable": "ˈflæməbəl|adj.|易燃的|combustible|non-flammable 不可燃的|flammable liquid 易燃液体"
+     }
+    }
+   ]
+  },
+  {
+   "n": "业主审图与设计变更",
+   "c": [
+    {
+     "t": "50%深度评审会的答复",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "At the fifty percent design review, engineers from the client sent us a list of questions on the production building.",
+         "在百分之五十设计深度评审会上，客户的工程师发来一份关于厂房的问题清单。"
+        ],
+        [
+         "They asked us to add steel protection posts on walls and columns where forklifts and pallet stackers can enter.",
+         "他们要求在叉车和托盘堆垛机能进入的墙和柱子上增加钢制防撞柱。"
+        ],
+        [
+         "We agreed, and we said that a crash protection plan would follow later.",
+         "我们同意了，并说明防撞方案会稍后提供。"
+        ],
+        [
+         "They also asked us to shorten the stair, to keep a forklift clearance of more than two thousand seven hundred and fifty millimetres.",
+         "他们还要求缩短楼梯，让叉车通过的净距大于两千七百五十毫米。"
+        ],
+        [
+         "We replied that this was not possible, because the stair length was set by the minimum escape distance.",
+         "我们回复这做不到，因为楼梯长度是由最小疏散距离决定的。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you cannot accept a request, say: we understand your concern, but this is not possible because of the code.",
+         "当你无法接受某个要求时，可以说：我们理解您的顾虑，但由于规范要求，这点做不到。"
+        ],
+        [
+         "Then offer another solution, if you have one.",
+         "如果有别的办法，接着提出来。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the emergency exits, the client asked if double leaf doors were required in a low occupancy building.",
+         "关于紧急出口，客户问在低人员密度的建筑里是否必须用双扇门。"
+        ],
+        [
+         "We answered that we use unequal double doors, with a clear width of one point three metres.",
+         "我们回答说采用子母门，净宽一点三米。"
+        ],
+        [
+         "For the filling area, the door clear width is at least one point two metres.",
+         "对于灌装区，门的净宽至少为一点二米。"
+        ],
+        [
+         "The client also asked us to keep the vessels away from the columns, so maintenance is possible later.",
+         "客户还要求把容器设备与柱子留出距离，方便以后维修。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A clear answer includes the design, the number, and the reason, for example: unequal double doors, one point three metres wide, to meet the code.",
+         "清楚的回答包括：设计、数字和理由，比如：子母门，一点三米宽，满足规范。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the hazardous warehouse, the client asked about drains in front of the door.",
+         "对于危险品仓库，客户问门前是否设排水沟。"
+        ],
+        [
+         "My answer was that we place floor drains only where water collects, and normally not in a class A warehouse.",
+         "我的回答是：地漏只设在容易积水的地方，通常甲类库里不设。"
+        ],
+        [
+         "Normal leaks stay inside and are cleaned by hand, while fire water flows over the barrier to a trench outside, and then to the emergency water pool.",
+         "常规泄漏留在库内人工清理，消防废水漫过挡水坎流到室外的沟里，再进入应急事故水池。"
+        ],
+        [
+         "For the hazardous waste room, the client needed seventy six pallet positions, and about twenty percent of them could not go on racks.",
+         "危险固废仓库客户需要七十六个托盘位，其中约百分之二十不能上货架。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you describe a process, use words like first, then, and finally.",
+         "描述流程时，使用 first、then、finally 这样的词。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you respond to technical questions at a design review?",
+        "你如何回答设计评审会上的技术问题？"
+       ],
+       "a": [
+        [
+         "I answer each question directly, and I give the design decision and the reason.",
+         "我直接回答每个问题，并给出设计决定和理由。"
+        ],
+        [
+         "If I cannot accept a request, I explain the code limit, and I offer an alternative.",
+         "如果我无法接受某个要求，我会说明规范限制，并提出替代方案。"
+        ],
+        [
+         "I record every answer in the review table.",
+         "我把每个答复都记在评审表里。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Tell me about a time you could not accept a client request.",
+        "说说你无法接受客户要求的一次经历。"
+       ],
+       "a": [
+        [
+         "On one project, the client asked us to shorten a stair to give forklifts more space.",
+         "在一个项目中，客户要求我们缩短楼梯，给叉车留出更多空间。"
+        ],
+        [
+         "I explained that the stair length was set by the minimum escape distance.",
+         "我解释说楼梯长度是由最小疏散距离决定的。"
+        ],
+        [
+         "So we kept the stair, and we added protection posts to keep the forklifts safe.",
+         "所以我们保留了楼梯，并增加防撞柱来保证叉车安全。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "bollards": "ˈbɑlərdz|n.|防撞柱|posts|—|steel bollard 钢制防撞柱",
+      "forklift": "ˈfɔrkˌlɪft|n.|叉车|lift truck|—|forklift charger 叉车充电；forklift route 叉车通道",
+      "forklifts": "ˈfɔrkˌlɪft|n.|叉车|lift truck|—|forklift charger 叉车充电；forklift route 叉车通道",
+      "pallet": "ˈpælət|n.|托盘|skid|—|pallet position 托盘位；pallet rack 托盘货架",
+      "stackers": "ˈstækərz|n.|堆垛机|—|—|pallet stacker 托盘堆垛机",
+      "occupancy": "ˈɑkjəpənsi|n.|使用人数；占用|—|—|low occupancy 低人员密度",
+      "racks": "ræks|n.|货架|shelves|—|pallet racks 托盘货架",
+      "trench": "trɛntʃ|n.|沟；排水沟|channel|—|drainage trench 排水沟",
+      "leaf": "lif|n.|门扇|—|—|double leaf door 双扇门",
+      "unequal": "ʌnˈikwəl|adj.|不等的|—|equal 相等的|unequal double doors 子母门"
+     }
+    }
+   ]
+  },
+  {
+   "n": "总图规划与项目协调",
+   "c": [
+    {
+     "t": "BOQ清单与交付检查",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "At the one hundred percent stage, the client asked for a bill of quantities, called BOQ.",
+         "在百分之一百阶段，客户要求提供工程量清单，简称 BOQ。"
+        ],
+        [
+         "They wanted to know which items could be exported directly from Revit, and which could not.",
+         "他们想知道哪些项目可以直接从 Revit 导出，哪些不能。"
+        ],
+        [
+         "I checked the BOQ against the drawings, line by line.",
+         "我把 BOQ 与图纸逐项核对。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A BOQ lists each item with its description, unit, and quantity.",
+         "BOQ 列出每个项目的描述、单位和数量。"
+        ],
+        [
+         "Check that the specification in the BOQ matches the drawing notes.",
+         "要检查清单里的规格与图纸说明一致。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the production building list, I found missing items: the unequal double doors, the explosion proof doors, the indoor railings, and the ladder cages.",
+         "在厂房清单里，我发现漏了几项：子母门、防爆门、室内栏杆和爬梯护笼。"
+        ],
+        [
+         "In the utility building, the hoist and the curb around the equipment were missing.",
+         "在公用工程楼里，漏了电动葫芦和设备周围的围堰。"
+        ],
+        [
+         "Only the guard house had seventy five millimetres of insulation on the exterior wall, and the utility building had none.",
+         "只有门卫室外墙有七十五毫米保温，公用工程楼没有保温。"
+        ],
+        [
+         "The raised floor is three hundred millimetres high in normal rooms, and eight hundred in the utility building.",
+         "架空地板在普通房间高三百毫米，在公用工程楼高八百毫米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Louvres need different accessories: an intake louvre needs an insect screen and a filter, while an exhaust louvre needs only an insect screen.",
+         "百叶需要不同配件：进风百叶要加防虫网和过滤网，排风百叶只需防虫网。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "I also calculated the outer wall length of each building for the BOQ.",
+         "我还为 BOQ 计算了每个单体的外墙周长。"
+        ],
+        [
+         "For example, the production building has an outer wall of about two hundred and ninety one metres.",
+         "比如厂房外墙约两百九十一米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "At the delivery stage, check the drawing list, the print settings, and the margins before you send the files.",
+         "交付阶段，发文件前要检查图纸目录、打印设置和页边距。"
+        ],
+        [
+         "Use the same abbreviation for all plans, and keep the remarks consistent with the drawings.",
+         "所有平面图使用相同的缩写，说明要与图纸一致。"
+        ],
+        [
+         "Deliver on the agreed date, and never later.",
+         "按约定日期交付，不要迟交。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you check a BOQ before sending it?",
+        "发送 BOQ 之前你如何检查？"
+       ],
+       "a": [
+        [
+         "I compare each item with the drawings and the specification.",
+         "我把每个项目与图纸和规格对照。"
+        ],
+        [
+         "I look for missing items, for example doors, railings, and ladders.",
+         "我会找漏项，比如门、栏杆和爬梯。"
+        ],
+        [
+         "Then I confirm the quantities, such as wall lengths, and I fix any difference.",
+         "然后我确认数量，比如墙的长度，并修正任何差异。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you make sure drawings are delivered on time and consistent?",
+        "你如何确保图纸按时交付且保持一致？"
+       ],
+       "a": [
+        [
+         "I set an internal deadline before the client deadline.",
+         "我设一个早于客户截止日期的内部截止时间。"
+        ],
+        [
+         "I use a checklist for the drawing list, the abbreviations, the remarks, and the print settings.",
+         "我用清单检查图纸目录、缩写、说明和打印设置。"
+        ],
+        [
+         "Then another team member reviews the set before it goes out.",
+         "然后由另一位同事在发出前审核整套图纸。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "boq": "ˌbi oʊ ˈkju|abbr.|工程量清单（Bill of Quantities）|—|—|BOQ check 清单核对",
+      "specification": "ˌspɛsəfəˈkeɪʃən|n.|规格；说明|spec；requirement|—|technical specification 技术规格",
+      "insect": "ˈɪnsɛkt|n.|昆虫|—|—|insect screen 防虫网",
+      "raised": "reɪzd|adj.|架空的；抬高的|elevated|—|raised floor 架空地板",
+      "railings": "ˈreɪlɪŋz|n.|栏杆|handrails|—|indoor railings 室内栏杆",
+      "cages": "ˈkeɪdʒɪz|n.|护笼|—|—|ladder cage 爬梯护笼",
+      "abbreviation": "əˌbrivɪˈeɪʃən|n.|缩写|short form|—|common abbreviation 通用缩写",
+      "curb": "kɜrb|n.|围堰；反坎|kerb|—|curb around equipment 设备围堰",
+      "margins": "ˈmɑrdʒɪnz|n.|页边距|—|—|print margins 打印页边距"
+     }
+    }
+   ]
+  }
+ ]
+}

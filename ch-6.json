@@ -1,0 +1,763 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "业主审图与设计变更",
+   "c": [
+    {
+     "t": "90%设计深度的业主意见修改",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "At the ninety percent design stage, the owner sent a new list of comments on the production building and the small buildings.",
+         "在百分之九十设计深度阶段，业主发来关于厂房和小单体的新意见。"
+        ],
+        [
+         "The owner asked us to remove six ovens from the outdoor area, and to move the steel roof ladder to the middle for safety.",
+         "业主要求取消室外六台烘箱，并为了安全把屋顶钢爬梯移到中间。"
+        ],
+        [
+         "For the hazardous waste and solid waste buildings, we changed the exterior wall panels, and we added a curb of one hundred and fifty millimetres around the room.",
+         "对于危废和固废仓库，我们修改了外墙板，并在房间周围加了一圈一百五十毫米的反坎。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you update the drawings after comments, mark every change in a cloud, and list it in a change table.",
+         "根据意见修改图纸时，每处改动都用云线标出，并列入变更表。"
+        ],
+        [
+         "Also check that the wall and floor codes match the material notes.",
+         "还要检查墙体和地面的编号与材料说明一致。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the guard house, the fire control room needed a window, but the electrical engineer advised against automatic closing fire windows because of the risk.",
+         "在门卫室，消防控制室需要窗，但电气工程师建议不要用自动关闭的防火窗，因为有风险。"
+        ],
+        [
+         "So we added two fixed windows instead.",
+         "所以我们改为加两扇固定窗。"
+        ],
+        [
+         "We also removed the vision panels from the toilet doors of both guard houses.",
+         "我们还取消了两个门卫室卫生间门上的视窗。"
+        ],
+        [
+         "After the BIM review, the double doors in the utility building became unequal double doors.",
+         "BIM 评审后，公用工程楼的双开门改成了子母门。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Floor materials have a fire rating, and escape stairs usually need the highest class.",
+         "地面材料有燃烧性能等级，疏散楼梯通常要求最高等级。"
+        ],
+        [
+         "Vinyl tile is class B1, so it can be used in the laboratory, but not on an escape stair.",
+         "聚氯乙烯地板是 B1 级，可以用在实验室，但不能用在疏散楼梯上。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the stair floors, we used the same floor build up as the production building, because the escape stair needs class A material.",
+         "对于楼梯地面，我们采用与厂房地面一致的做法，因为疏散楼梯要用 A 级材料。"
+        ],
+        [
+         "The owner also wanted a cheaper canopy with purlins, so every canopy finished level went up by the height of the purlin.",
+         "业主还想用更省钱的檩条式雨棚，所以每个雨棚的完成面都在原来基础上加了檩条的高度。"
+        ],
+        [
+         "The structural engineer planned to optimize the columns of three buildings to three hundred and fifty by three hundred and fifty millimetres.",
+         "结构工程师计划把三个单体的柱子截面优化成 350 乘 350 毫米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "To reply to a comment, you can say: we have updated it, and the changes are marked on the drawing.",
+         "回复意见时可以说：我们已经更新，改动已在图纸上标出。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "Tell me about a time you chose a safer option over the first idea.",
+        "说说你选择更安全方案而不是最初想法的一次经历。"
+       ],
+       "a": [
+        [
+         "On one project, the guard house control room needed a window.",
+         "在一个项目中，门卫室控制室需要开窗。"
+        ],
+        [
+         "The electrical engineer warned that an automatic closing fire window is risky.",
+         "电气工程师提醒说，自动关闭的防火窗有风险。"
+        ],
+        [
+         "So we used two fixed windows, which solved the problem safely.",
+         "所以我们用了两扇固定窗，安全地解决了问题。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you check that your updated drawings match the material notes?",
+        "你如何检查更新后的图纸与材料说明一致？"
+       ],
+       "a": [
+        [
+         "I list every wall and floor code in a table and compare it with the material notes.",
+         "我把每个墙体和地面编号列成表，与材料说明对照。"
+        ],
+        [
+         "After each update, I check the numbers again before sending the drawings.",
+         "每次更新后，发图前我会再核对一遍编号。"
+        ],
+        [
+         "I also ask a colleague to review them.",
+         "我还会请同事复核。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "purlin": "ˈpɜrlɪn|n.|檩条|roof beam|—|purlin canopy 檩条雨棚；roof purlin 屋面檩条",
+      "purlins": "ˈpɜrlɪn|n.|檩条|roof beam|—|purlin canopy 檩条雨棚；roof purlin 屋面檩条",
+      "canopy": "ˈkænəpi|n.|雨棚|awning|—|canopy height 雨棚高度；entrance canopy 入口雨棚",
+      "vinyl": "ˈvaɪnəl|n.|聚氯乙烯；乙烯基|PVC|—|vinyl tile 聚氯乙烯地板；vinyl flooring 乙烯基地板",
+      "fixed": "fɪkst|adj.|固定的|stationary|operable 可开启的|fixed window 固定窗；fixed price 固定价格",
+      "ovens": "ˈʌvənz|n.|烘箱|dryers|—|drying oven 干燥箱；oven room 烘房",
+      "vision": "ˈvɪʒən|n.|视窗；视野|view|—|vision panel 观察窗；door vision panel 门视窗"
+     }
+    }
+   ]
+  },
+  {
+   "n": "总图规划与项目协调",
+   "c": [
+    {
+     "t": "设计变更与量单同步",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "After the ninety percent stage, many design changes affected the bill of quantities.",
+         "在百分之九十阶段之后，许多设计变更影响了工程量清单。"
+        ],
+        [
+         "I kept a change list, and I updated the BOQ every time the design changed.",
+         "我维护了一份变更清单，每次设计变更都更新 BOQ。"
+        ],
+        [
+         "For example, a laboratory bench was missing in the quality testing room, so we added it.",
+         "比如质检间少了一张实验台，我们把它补上了。"
+        ],
+        [
+         "The steel double doors of the laboratory became glass double doors, one thousand five hundred by two thousand four hundred millimetres.",
+         "实验室的钢制双开门改成了玻璃双开门，尺寸一千五百乘两千四百毫米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A change list should show what changed, why it changed, and how it affects cost.",
+         "变更清单应说明改了什么、为什么改、对造价有什么影响。"
+        ],
+        [
+         "Send the update to the cost team quickly, so they can recalculate.",
+         "要尽快把更新发给造价团队，让他们重新计算。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "An outdoor pipe rack clashed with a window in the production building, so we cancelled the window.",
+         "室外管架与厂房的一扇窗发生碰撞，所以我们取消了这扇窗。"
+        ],
+        [
+         "Three rooms on the first floor changed from a spark free floor to a hardened concrete floor.",
+         "一层三个房间的地面从无火花地面改成了硬化混凝土地面。"
+        ],
+        [
+         "The metal roof changed to a five percent slope, and the single slope became a double slope, so the area had to be recalculated.",
+         "金属屋面坡度改成百分之五，单坡改成双坡，所以面积要重新计算。"
+        ],
+        [
+         "I also corrected a mistake: the emergency showers were ten, not fourteen.",
+         "我还纠正了一个错误：紧急淋浴是十个，不是十四个。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "If you find a mistake in your own work, say: I found an error, and I have corrected it.",
+         "如果发现自己工作中的错误，可以说：我发现了一个错误，已经更正。"
+        ],
+        [
+         "Being open about mistakes builds trust with the client.",
+         "坦诚面对错误能建立客户对你的信任。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the solid waste building, the louvre numbers changed after the ventilation team confirmed their input.",
+         "对于固废仓库，通风团队确认提资后，百叶数量发生了变化。"
+        ],
+        [
+         "Some changes had a big cost impact, such as the chemical resistant floor in the production area, so I asked the owner to confirm early.",
+         "有些变更对造价影响很大，比如生产区的防化学腐蚀地面，所以我请业主尽早确认。"
+        ],
+        [
+         "When the roof was raised, we also checked the parapet height and the platform levels.",
+         "屋面抬高后，我们还核对了女儿墙高度和平台标高。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: this change has a large cost impact, so we need your confirmation before we continue.",
+         "一句有用的话：这项变更对造价影响很大，继续之前需要您的确认。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you keep the BOQ updated when the design changes?",
+        "设计变更时，你如何保持 BOQ 同步更新？"
+       ],
+       "a": [
+        [
+         "I keep a change list with the item, the reason, and the cost impact.",
+         "我维护一份变更清单，写明项目、原因和对造价的影响。"
+        ],
+        [
+         "Each time the drawings change, I update the quantities in the same week.",
+         "每次图纸变化，我都在当周更新工程量。"
+        ],
+        [
+         "For big changes, I ask the owner to confirm before we continue.",
+         "对于大的变更，我会请业主确认后再继续。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Tell me about a mistake you found in your own work.",
+        "说说你在自己工作中发现的一个错误。"
+       ],
+       "a": [
+        [
+         "On one project, the BOQ listed fourteen emergency showers, but the drawings showed ten.",
+         "在一个项目中，BOQ 列了十四个紧急淋浴，但图纸上是十个。"
+        ],
+        [
+         "I checked the drawings again, corrected the list, and told the cost team.",
+         "我重新核对了图纸，更正了清单，并告知造价团队。"
+        ],
+        [
+         "Since then, I compare the BOQ with the drawings after every update.",
+         "从那以后，每次更新后我都把 BOQ 与图纸对照一遍。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "recalculate": "riˈkælkjəˌleɪt|v.|重新计算|recompute|—|recalculate the quantities 重新计算工程量",
+      "impact": "ˈɪmpækt|n.|影响|effect|—|cost impact 对造价的影响；impact on schedule 对工期的影响",
+      "hardened": "ˈhɑrdənd|adj.|硬化的|—|—|hardened concrete floor 硬化混凝土地面",
+      "confirmation": "ˌkɑnfərˈmeɪʃən|n.|确认|approval|—|written confirmation 书面确认；need your confirmation 需要您确认",
+      "mistake": "mɪˈsteɪk|n.|错误|error|—|correct a mistake 更正错误；find a mistake 发现错误",
+      "cancelled": "ˈkænsəld|adj.|取消的|called off|—|cancelled item 取消项"
+     }
+    }
+   ]
+  },
+  {
+   "n": "消防与防爆",
+   "c": [
+    {
+     "t": "叉车充电与气瓶间的安全设计",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "When forklifts charge their batteries, they can produce hydrogen.",
+         "叉车电池充电时可能产生氢气。"
+        ],
+        [
+         "On the third floor, there was also combustible dust outside the door, so the risk of fire and explosion was high.",
+         "在三层，门斗外还有可燃粉尘，所以火灾和爆炸风险较高。"
+        ],
+        [
+         "So we proposed to separate the charging area and to provide ventilation.",
+         "所以我们建议把充电区单独隔离出来，并提供通风。"
+        ],
+        [
+         "We also kept a safety distance of at least five metres from other areas.",
+         "我们还保持了与其他区域至少五米的安全距离。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Hydrogen is lighter than air, so it rises, and good ventilation at a high level helps remove it.",
+         "氢气比空气轻，会上升，所以高处通风有助于排出。"
+        ],
+        [
+         "Lithium batteries produce much less gas, so they can often be charged indoors with normal ventilation.",
+         "锂电池产生的气体少得多，所以通常可以在有通风的室内充电。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The client confirmed that their two lithium batteries could be charged indoors with ventilation.",
+         "客户确认他们的两块锂电池可以在有通风的室内充电。"
+        ],
+        [
+         "The big dust bags came up on a pallet lift and moved to the workshop, so we kept the charging area apart from this route.",
+         "大粉尘包袋由托盘提升机运上来再移到车间，所以我们把充电区与这条路线分开。"
+        ],
+        [
+         "For the oxygen cylinders, the fine chemical rule says they must be stored in a cylinder room.",
+         "对于氧气瓶，精细化工的要求是必须存放在钢瓶间。"
+        ],
+        [
+         "The room must be nine metres from the substation, and it should be on an exterior wall.",
+         "这个房间与变配电室要相距九米，并应靠外墙布置。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Cylinder rooms need good ventilation, a strong door that opens outward, and clear warning signs.",
+         "钢瓶间需要良好通风、向外开启的坚固门和清楚的警示标志。"
+        ],
+        [
+         "Gas cylinders should be fixed, so they cannot fall.",
+         "气瓶应固定好，防止倾倒。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the nitrogen cylinder room, we kept the original stair without a ladder cage, and added a single door in the rolling shutter.",
+         "对于氮气瓶间，我们保留原方案的楼梯，不加爬梯护笼，并在卷帘门上加一扇单开门。"
+        ],
+        [
+         "A colleague reminded me that building explosion protection is passive, because it only works after an accident.",
+         "一位同事提醒我，建筑的防爆措施是被动的，因为它只在事故发生后起作用。"
+        ],
+        [
+         "Automatic measures belong to the process system, and they keep production safe.",
+         "自动措施属于工艺系统，用来保障生产过程的安全。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: this is a passive measure, and the process team provides the active protection.",
+         "一句有用的话：这是被动措施，主动保护由工艺团队提供。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you design the safety for forklift charging?",
+        "你如何设计叉车充电的安全措施？"
+       ],
+       "a": [
+        [
+         "First, I identify the risk, for example hydrogen from the batteries and dust nearby.",
+         "首先我识别风险，比如电池产生的氢气和附近的粉尘。"
+        ],
+        [
+         "Then I separate the charging area, provide ventilation, and keep a safe distance of at least five metres.",
+         "然后我把充电区隔离出来，提供通风，并保持至少五米的安全距离。"
+        ],
+        [
+         "I also confirm the battery type with the client, because lithium batteries are different.",
+         "我还会与客户确认电池类型，因为锂电池情况不同。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is the difference between passive and active explosion protection?",
+        "被动防爆和主动防爆有什么区别？"
+       ],
+       "a": [
+        [
+         "Passive measures, such as relief walls and blast walls, work only after an accident.",
+         "被动措施，比如泄爆墙和防爆墙，只在事故发生后起作用。"
+        ],
+        [
+         "Active measures, such as detection and automatic shutdown, belong to the process system.",
+         "主动措施，比如检测和自动停机，属于工艺系统。"
+        ],
+        [
+         "As an architect, I design the passive part and coordinate with the process team.",
+         "作为建筑师，我设计被动部分，并与工艺团队协调。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "hydrogen": "ˈhaɪdrədʒən|n.|氢气|—|—|hydrogen release 氢气释放",
+      "charging": "ˈtʃɑrdʒɪŋ|n.|充电|—|discharging 放电|forklift charging 叉车充电；charging area 充电区",
+      "dust": "dʌst|n.|粉尘|powder|—|combustible dust 可燃粉尘；dust explosion 粉尘爆炸",
+      "combustible": "kəmˈbʌstəbəl|adj.|可燃的|flammable|non-combustible 不可燃的|combustible dust 可燃粉尘",
+      "lithium": "ˈlɪθiəm|n.|锂|—|—|lithium battery 锂电池",
+      "cylinder": "ˈsɪləndər|n.|钢瓶；气瓶|gas bottle|—|gas cylinder 气瓶；cylinder room 钢瓶间",
+      "cylinders": "ˈsɪləndər|n.|钢瓶；气瓶|gas bottle|—|gas cylinder 气瓶；cylinder room 钢瓶间",
+      "passive": "ˈpæsɪv|adj.|被动的|—|active 主动的|passive protection 被动防护",
+      "substation": "ˈsʌbˌsteɪʃən|n.|变电所|—|—|substation room 变配电室"
+     }
+    },
+    {
+     "t": "消防救援窗与防爆区门窗",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the production building, the owner asked about vision panels on class A fire doors in the explosion area.",
+         "在厂房里，业主问防爆区甲级防火门上是否需要视窗。"
+        ],
+        [
+         "My answer was that a vision panel is allowed, if the glass is protective glass that does not break into pieces.",
+         "我的回答是：可以设视窗，但要用不会产生碎片的防护玻璃。"
+        ],
+        [
+         "For the guard house, we used fixed windows instead of automatic closing fire windows.",
+         "对于门卫室，我们用固定窗代替自动关闭的防火窗。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A fire door with a vision panel still needs the same fire rating as the door.",
+         "带视窗的防火门，其耐火等级仍须与门相同。"
+        ],
+        [
+         "In explosion hazard areas, avoid glass that can create sharp fragments.",
+         "在爆炸危险区，要避免使用会产生锋利碎片的玻璃。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "I also checked the fire rescue windows on the exterior walls of the factory.",
+         "我还核对了厂房外墙上的消防救援窗。"
+        ],
+        [
+         "The standard says the rescue window must be at least one metre high and one metre wide.",
+         "标准规定救援窗的净高和净宽都不应小于一米。"
+        ],
+        [
+         "The lower edge must be no more than one point two metres above the floor.",
+         "窗下沿距地面不应大于一点二米。"
+        ],
+        [
+         "Each floor and each fire compartment needs at least two windows, and the distance between them should not exceed twenty four metres.",
+         "每层每个防火分区至少要有两个窗，间距不宜大于二十四米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "The glass should be easy for firefighters to break, for example single tempered glass not thicker than eight millimetres.",
+         "玻璃应便于消防人员击碎，比如厚度不大于八毫米的单片钢化玻璃。"
+        ],
+        [
+         "In an explosion hazard building, the glass thickness should not be more than four millimetres.",
+         "有爆炸危险的厂房，玻璃厚度不应大于四毫米。"
+        ],
+        [
+         "There must be a clear sign outside, so that the window is easy to recognize.",
+         "室外必须设置明显标志，方便识别。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "I marked the rescue windows on the elevation and added a note to the general notes.",
+         "我在立面图上标出了救援窗，并在总说明里加了注释。"
+        ],
+        [
+         "Where the facade design changed, I rechecked the number and the spacing of the windows.",
+         "立面设计变化的地方，我重新核对了窗的数量和间距。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: according to the code, we provide at least two rescue windows per floor in each fire compartment.",
+         "一句有用的话：根据规范，每层每个防火分区我们至少设置两个救援窗。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "What do you know about fire rescue windows?",
+        "你对消防救援窗了解多少？"
+       ],
+       "a": [
+        [
+         "They are windows on the exterior wall that firefighters can enter through.",
+         "它们是外墙上供消防人员进入的窗口。"
+        ],
+        [
+         "The clear size should be at least one metre by one metre, with the lower edge not higher than one point two metres.",
+         "净尺寸至少一米乘一米，下沿不高于一点二米。"
+        ],
+        [
+         "Each floor in each fire compartment needs at least two, and they need a clear sign outside.",
+         "每层每个防火分区至少要有两个，室外还要有明显标志。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you choose glass for a hazardous area?",
+        "你如何为危险区域选择玻璃？"
+       ],
+       "a": [
+        [
+         "I avoid ordinary glass, because it breaks into sharp pieces.",
+         "我避免用普通玻璃，因为它会碎成锋利的碎片。"
+        ],
+        [
+         "I use protective glass, or thin tempered glass in explosion hazard buildings.",
+         "我用防护玻璃，在有爆炸危险的建筑里用薄的钢化玻璃。"
+        ],
+        [
+         "I always check the code and the fire rating before I decide.",
+         "决定之前，我总会先核对规范和耐火等级。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "rescue": "ˈrɛskju|n.|救援|salvage|—|fire rescue window 消防救援窗；rescue access 救援通道",
+      "firefighters": "ˈfaɪərˌfaɪtərz|n.|消防人员|fire fighters|—|firefighter access 消防员进入",
+      "tempered": "ˈtɛmpərd|adj.|钢化的|toughened|—|tempered glass 钢化玻璃",
+      "fragments": "ˈfræɡmənts|n.|碎片|pieces|—|glass fragments 玻璃碎片",
+      "compartment": "kəmˈpɑrtmənt|n.|分区；隔间|zone|—|fire compartment 防火分区",
+      "protective": "prəˈtɛktɪv|adj.|防护的|—|—|protective glass 防护玻璃",
+      "spacing": "ˈspeɪsɪŋ|n.|间距|distance|—|window spacing 窗间距"
+     }
+    }
+   ]
+  },
+  {
+   "n": "建筑构造与做法",
+   "c": [
+    {
+     "t": "雨棚、吊顶与净高的细节核对",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the detailed design stage, I checked the heights of the canopies and the ceilings.",
+         "在深化设计阶段，我核对了雨棚和吊顶的高度。"
+        ],
+        [
+         "For a steel structure, the canopy is usually about five hundred millimetres above a door opening of two point four metres.",
+         "对于钢结构，雨棚通常设在两点四米高的门洞上方约五百毫米处。"
+        ],
+        [
+         "For a concrete structure, it is usually about three hundred.",
+         "对于混凝土结构，通常是约三百毫米。"
+        ],
+        [
+         "Later, the owner asked for a clear height of five metres under the production canopy, instead of four metres.",
+         "后来业主要求厂房雨棚下的净高为五米，而不是四米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Clear height means the free space below the lowest part, such as a beam or a pipe.",
+         "净高是指最低构件（如梁或管道）下方的自由空间。"
+        ],
+        [
+         "Always ask which height the client means: the finished level, or the clear height.",
+         "一定要问清客户指的是哪个高度：完成面标高还是净高。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The two control rooms in the production building needed a ceiling with a clear height of two point eight metres.",
+         "厂房里两个控制室需要做吊顶，净高两点八米。"
+        ],
+        [
+         "The beam bottom was at three point two metres, and the ceiling needed half a metre of space above it.",
+         "梁底在三点二米，吊顶上方还需要半米空间。"
+        ],
+        [
+         "So two point eight plus zero point five equals three point three, which is higher than the beam, so there was not enough height.",
+         "所以二点八加零点五等于三点三，超过了梁底，高度不够。"
+        ],
+        [
+         "We changed the raised floor to three hundred millimetres, and updated the room book.",
+         "我们把架空地板改成三百毫米，并更新了房间表。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When the height is not enough, offer options: lower the equipment, raise the roof, or reduce the ceiling space.",
+         "高度不够时，提出方案：降低设备、抬高屋面或减小吊顶空间。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the sandwich panels on the facade, I made the joints even, using modules of seven hundred and fifty to nine hundred millimetres.",
+         "对于外立面夹芯板，我把分缝调匀，采用七百五十到九百毫米的模数。"
+        ],
+        [
+         "The columns were five hundred by five hundred in the structural model, but six hundred by six hundred in the architectural model, so I asked for a check.",
+         "柱子在结构模型里是 500 乘 500，在建筑模型里是 600 乘 600，所以我请求核对。"
+        ],
+        [
+         "I also asked the structural engineer to check the foundation size of the tank area.",
+         "我还请结构工程师核对罐区的基础尺寸。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A good habit is to compare the models of different disciplines before every drawing issue.",
+         "一个好习惯是每次出图前，对比各专业的模型。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you check clear heights in your design?",
+        "你如何检查设计中的净高？"
+       ],
+       "a": [
+        [
+         "I check the lowest element in each room, such as the beam or the pipe.",
+         "我检查每个房间里最低的构件，比如梁或管道。"
+        ],
+        [
+         "I add the ceiling thickness and the space for services.",
+         "我加上吊顶厚度和管线所需空间。"
+        ],
+        [
+         "If the height is not enough, I propose options and discuss them with the team.",
+         "如果高度不够，我会提出方案并与团队讨论。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you find differences between the architectural and structural models?",
+        "你如何发现建筑和结构模型之间的差异？"
+       ],
+       "a": [
+        [
+         "I overlay the two models and compare the main dimensions, such as columns and slab levels.",
+         "我把两个模型叠合，对比主要尺寸，比如柱子和楼板标高。"
+        ],
+        [
+         "When I find a difference, I record it and ask the structural engineer to confirm.",
+         "发现差异时，我记录下来，并请结构工程师确认。"
+        ],
+        [
+         "Then I update my drawings, so both models match.",
+         "然后我更新图纸，让两个模型一致。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "joints": "dʒɔɪnts|n.|接缝；分缝|seams|—|panel joint 板缝；expansion joint 伸缩缝",
+      "modules": "ˈmɑdʒulz|n.|模数|units|—|panel modules 板材模数",
+      "overlay": "ˈoʊvərˌleɪ|v.|叠加|superimpose|—|overlay the models 叠合模型",
+      "ceiling": "ˈsilɪŋ|n.|吊顶；天花|—|—|ceiling height 吊顶高度；suspended ceiling 吊顶",
+      "foundation": "faʊnˈdeɪʃən|n.|基础|footing|—|foundation size 基础尺寸",
+      "levels": "ˈlɛvəlz|n.|标高|elevation|—|finished level 完成面标高；slab level 楼板标高"
+     }
+    }
+   ]
+  }
+ ]
+}
