@@ -1,0 +1,893 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "沟通类",
+   "c": [
+    {
+     "t": "施工技术交底会",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "Before construction started, we held a technical briefing with the contractor.",
+         "施工开始前，我们与施工单位开了技术交底会。"
+        ],
+        [
+         "I prepared a checklist of the key points for each building, and I presented them one by one.",
+         "我为每个单体准备了关注点清单，并逐项讲解。"
+        ],
+        [
+         "For the general layout, I explained that the open drain crossing the road needs a cover for heavy vehicles.",
+         "对于总图，我说明了穿过道路的明沟需要能承受重型车辆的盖板。"
+        ],
+        [
+         "I also mentioned that some fences were moved, and some were removed.",
+         "我还提到部分围墙位置变了，部分被取消。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In a technical briefing, group the points by building, and start with the most important changes.",
+         "在技术交底会上，要按单体分组，并先讲最重要的变更。"
+        ],
+        [
+         "Use short sentences, and show the drawing while you speak.",
+         "用短句，并在讲的同时展示图纸。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the production building, we added concrete bases for the steel columns in the formulation area.",
+         "对于厂房，我们在制剂区给钢柱增加了混凝土柱脚。"
+        ],
+        [
+         "We also changed the wall crash protection, and the number and position of the eyewash stations.",
+         "我们还改了墙面防撞措施，以及洗眼器的数量和位置。"
+        ],
+        [
+         "For the warehouse, the bund in a class C warehouse must also work as crash protection.",
+         "对于仓库，丙类仓库里的围堰还必须兼作防撞设施。"
+        ],
+        [
+         "The fire wall above the roof uses silicate boards, to reach four hours of fire resistance.",
+         "屋面以上的防火墙采用硅酸盐板，达到四小时耐火极限。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A bund is a low wall that keeps spilled liquid inside the area.",
+         "围堰是一道矮墙，把泄漏的液体拦在区域内。"
+        ],
+        [
+         "At the end, ask: are there any questions about these points?",
+         "最后问：这些要点有什么问题吗？"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The waste room roof changed to a single slope with free drainage, and we added a floor drain for washing.",
+         "垃圾房屋面改成无组织排水的单坡屋面，并增加了冲洗地面用的地漏。"
+        ],
+        [
+         "For the administration building, the multi function room became a control room, with a class B fire window.",
+         "对于行政楼，多功能房间改成了控制室，并增加了一扇乙级防火窗。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "After the briefing, send the minutes and the checklist to everyone, so the contractor can follow.",
+         "交底会后，把纪要和清单发给所有人，方便施工单位对照执行。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you prepare a technical briefing for a contractor?",
+        "你如何为施工单位准备技术交底会？"
+       ],
+       "a": [
+        [
+         "I list the key points for each building and rank them by importance.",
+         "我列出每个单体的关键点，并按重要性排序。"
+        ],
+        [
+         "I prepare drawings and short explanations, so everyone can follow.",
+         "我准备图纸和简短的说明，让大家都能听懂。"
+        ],
+        [
+         "After the meeting, I send the minutes and record any questions.",
+         "会后我发送纪要，并记录所有问题。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you make sure the contractor understands a design change?",
+        "你如何确保施工单位理解设计变更？"
+       ],
+       "a": [
+        [
+         "I explain the reason and show the drawing.",
+         "我讲清原因，并展示图纸。"
+        ],
+        [
+         "I ask the contractor to repeat the key points in their own words.",
+         "我请施工单位用自己的话复述关键点。"
+        ],
+        [
+         "Then I confirm the answer in writing.",
+         "然后我以书面形式确认答复。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "briefing": "ˈbrifɪŋ|n.|交底会；简报|handover meeting|—|technical briefing 技术交底",
+      "contractor": "ˈkɑntræktər|n.|施工单位；承包商|builder|—|general contractor 总包；subcontractor 分包",
+      "formulation": "ˌfɔrmjəˈleɪʃən|n.|配制；制剂|preparation|—|formulation area 制剂区",
+      "bund": "bʌnd|n.|围堰|containment wall|—|bund wall 围堰墙；spill bund 防泄漏围堰",
+      "crash": "kræʃ|n.|撞击|collision|—|crash protection 防撞；crash barrier 防撞栏",
+      "silicate": "ˈsɪləkət|n.|硅酸盐|—|—|silicate board 硅酸盐板",
+      "checklist": "ˈtʃɛkˌlɪst|n.|检查清单|list|—|handover checklist 交底清单",
+      "minutes": "ˈmɪnɪts|n.|会议纪要|notes|—|send the minutes 发会议纪要"
+     }
+    }
+   ]
+  },
+  {
+   "n": "技术类",
+   "c": [
+    {
+     "t": "防火门、顺位器与门锁的技术要点",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "When I reviewed the shop drawings of the steel doors, I found a conflict between the magnetic lock and the door sequencer.",
+         "审查钢制门深化图时，我发现电磁锁和顺位器有冲突。"
+        ],
+        [
+         "A double leaf fire door must have a sequencer, which closes the leaves in the right order.",
+         "双扇防火门必须配顺位器，让两扇门按正确顺序关闭。"
+        ],
+        [
+         "But the sequencer moves in the same area as the access control lock.",
+         "但顺位器的动作范围与门禁锁的位置相同。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A door closer closes the door, and a sequencer makes sure the leaf with the overlap closes last.",
+         "闭门器负责关门，顺位器保证带搭接的那扇门最后关闭。"
+        ],
+        [
+         "If the leaves close in the wrong order, the door cannot latch, and the fire rating is lost.",
+         "如果门扇关闭顺序不对，门就锁不上，耐火性能也就失效了。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "We discussed three solutions.",
+         "我们讨论了三个方案。"
+        ],
+        [
+         "First, for a door narrower than one thousand three hundred millimetres, use unequal double doors, with the small leaf fixed by a bolt, so no sequencer is needed.",
+         "第一，宽度小于一千三百毫米的门，用子母门，小扇用插销固定，就不需要顺位器。"
+        ],
+        [
+         "Second, use a hidden sequencer, but it costs more and must be installed in the upper frame.",
+         "第二，用隐藏式顺位器，但造价更高，而且必须装在上门框里。"
+        ],
+        [
+         "Third, add an L shaped bracket that extends below the magnetic lock.",
+         "第三，加一块 L 形支架板，延伸到电磁锁下方。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you give options, explain the cost, the effect on use, and your recommendation.",
+         "提出方案时，要讲造价、对使用的影响和你的推荐。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "I also checked the fire door vision panel, which must use fire resistant glass, not ordinary glass.",
+         "我还检查了防火门的视窗，必须用防火玻璃，不能用普通玻璃。"
+        ],
+        [
+         "The steel door must be filled with fire resistant material, as written in the design notes.",
+         "钢制门内必须填充防火材料，设计说明里有这条要求。"
+        ],
+        [
+         "For a door on an escape route, we use a push bar on one side, and a handle lock on the other side, so goods can still come in.",
+         "对于疏散路线上的门，一侧用推杆锁，另一侧用执手锁，这样货物仍能从外面运进来。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Hardware on a fire door, such as locks and hinges, must also resist high temperatures.",
+         "防火门上的五金，比如锁和合页，也必须耐高温。"
+        ],
+        [
+         "A single leaf door should have a door closer, and a double leaf door also needs a cover strip between the leaves.",
+         "单扇门应设闭门器，双扇门两扇之间还要有盖缝板。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you solve a conflict between access control and fire door hardware?",
+        "门禁与防火门五金发生冲突时，你怎么解决？"
+       ],
+       "a": [
+        [
+         "I first understand the fire requirement, for example the sequencer for double leaf doors.",
+         "我首先弄清消防要求，比如双扇门要有顺位器。"
+        ],
+        [
+         "Then I compare options, such as unequal doors, a hidden sequencer, or a bracket.",
+         "然后比较各方案，比如子母门、隐藏式顺位器或支架。"
+        ],
+        [
+         "I recommend one, with the cost and the effect on use, and I confirm with the client.",
+         "我推荐其中一个，说明造价和对使用的影响，并与客户确认。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What do you check on a fire door shop drawing?",
+        "你在防火门深化图上检查什么？"
+       ],
+       "a": [
+        [
+         "I check the fire rating, the filling material, and the vision panel glass.",
+         "我检查耐火等级、填充材料和视窗玻璃。"
+        ],
+        [
+         "I check the closer, the sequencer, and the hardware.",
+         "我检查闭门器、顺位器和五金。"
+        ],
+        [
+         "I also compare the drawing with the door schedule.",
+         "我还会把图纸与门表对照。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "sequencer": "ˈsikwənsər|n.|顺位器|—|—|door sequencer 顺位器",
+      "closer": "ˈkloʊzər|n.|闭门器|—|—|door closer 闭门器",
+      "hinges": "ˈhɪndʒɪz|n.|合页|—|—|fire door hinge 防火门合页",
+      "bracket": "ˈbrækɪt|n.|支架|support|—|L shaped bracket L形支架",
+      "latch": "lætʃ|v.|锁闭；插销|lock|—|door latch 门闩",
+      "bolt": "boʊlt|n.|插销；螺栓|pin|—|bolt the leaf 用插销固定门扇",
+      "magnetic": "mæɡˈnɛtɪk|adj.|磁力的|—|—|magnetic lock 电磁锁"
+     }
+    },
+    {
+     "t": "停车位配建计算与说明",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On one project, I prepared the parking calculation for the site.",
+         "在一个项目中，我为场地编制了停车位计算。"
+        ],
+        [
+         "The number of motor vehicle spaces follows the local design guide, and it depends on the building area.",
+         "机动车位数量按当地设计指导手册，取决于建筑面积。"
+        ],
+        [
+         "For a factory, it is zero point four spaces per one hundred square metres.",
+         "厂房按每一百平方米建筑面积零点四个车位。"
+        ],
+        [
+         "For other buildings, it is one point one, and for a warehouse, it is zero point five.",
+         "非厂房按一点一个，仓库按零点五个。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Parking rules differ from city to city, so always use the local regulation.",
+         "停车规则各城市不同，所以一定要用当地规定。"
+        ],
+        [
+         "Show the calculation in a table, with the area, the ratio, and the result.",
+         "用表格展示计算，包括面积、比例和结果。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In total, we designed one hundred and fifty eight car spaces.",
+         "我们一共设计了一百五十八个机动车位。"
+        ],
+        [
+         "Sixteen of them have charging points, and five of these are barrier free spaces.",
+         "其中十六个带充电桩，这十六个里有五个是无障碍车位。"
+        ],
+        [
+         "Another five car spaces were used to offset one hundred bicycle spaces.",
+         "另外五个机动车位用来抵扣一百个非机动车位。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A barrier free parking space should be close to the entrance, and wide enough for a wheelchair.",
+         "无障碍车位应靠近入口，并且宽度要够轮椅使用。"
+        ],
+        [
+         "Charging spaces need power supply, so coordinate with the electrical engineer.",
+         "充电车位需要供电，所以要与电气工程师协调。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For bicycles, the outside spaces follow the area ratio of zero point six per one hundred square metres for factory and office areas, and zero point four for warehouses.",
+         "对于非机动车，外部车位按面积比例：厂房和办公区每一百平方米零点六个，仓库零点四个。"
+        ],
+        [
+         "The inside spaces are based on seventy percent of the number of employees.",
+         "内部车位按职工人数的百分之七十配置。"
+        ],
+        [
+         "The total number of bicycle spaces is two hundred and forty four.",
+         "非机动车位合计二百四十四个。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: the parking number meets the local requirement, and the calculation is shown in the table.",
+         "一句有用的话：车位数量满足当地要求，计算见表格。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you calculate parking spaces for an industrial project?",
+        "你如何计算工业项目的停车位？"
+       ],
+       "a": [
+        [
+         "I use the local regulation, and I multiply the building area by the ratio for each type.",
+         "我采用当地规定，用建筑面积乘以每种类型的比例。"
+        ],
+        [
+         "I add special spaces, such as charging and barrier free spaces.",
+         "我再加上特殊车位，比如充电车位和无障碍车位。"
+        ],
+        [
+         "I show the calculation in a table, so it is easy to check.",
+         "我把计算写成表格，方便检查。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What do you consider when you place barrier free parking?",
+        "布置无障碍车位时你考虑什么？"
+       ],
+       "a": [
+        [
+         "I place it close to the building entrance, with a short, flat path.",
+         "我把它布置在靠近建筑入口的位置，路径短而平整。"
+        ],
+        [
+         "I make the space wide enough for a wheelchair.",
+         "我让车位宽度足够轮椅使用。"
+        ],
+        [
+         "I also add clear signs and markings.",
+         "我还会加清楚的标志和标线。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "spaces": "ˈspeɪsɪz|n.|车位；空间|lots|—|parking spaces 停车位",
+      "offset": "ˈɔfˌsɛt|v.|抵扣；抵消|compensate|—|offset the number 抵扣数量",
+      "regulation": "ˌrɛɡjəˈleɪʃən|n.|规定；法规|rule|—|local regulation 地方规定",
+      "vehicle": "ˈviəkəl|n.|车辆|car|—|motor vehicle 机动车；non-motor vehicle 非机动车",
+      "employees": "ɪmˈplɔɪiz|n.|员工|staff|—|number of employees 职工人数"
+     }
+    },
+    {
+     "t": "高架货架与仓库消防布置",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the high bay warehouse, the fire protection needed to be coordinated with the racks.",
+         "对于高架仓库，消防设施需要与货架协调。"
+        ],
+        [
+         "A galvanized steel plate, zero point eight millimetres thick, is laid on every rack level, as a heat shield.",
+         "每层货架上铺一块零点八毫米厚的镀锌钢板，作隔热板。"
+        ],
+        [
+         "The sprinkler pipes and heads are installed inside the racks.",
+         "喷淋管和喷头装在货架内部。"
+        ],
+        [
+         "There are also air sampling pipes, which detect a fire inside the rack early.",
+         "还有空气采样管，可以及早探测货架内部的火情。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In a high rack, a fire can spread fast, so the sprinklers must be close to the goods.",
+         "在高货架里火势蔓延很快，所以喷淋要靠近货物。"
+        ],
+        [
+         "Always ask the fire engineer how the racks, the sprinklers, and the detectors work together.",
+         "一定要问消防工程师：货架、喷淋和探测器如何配合。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "At the first level of the high rack, the fire hydrant needs a diagonal brace to protect it from forklifts.",
+         "在高架库货架一层，消火栓需要斜撑来保护，免受叉车撞击。"
+        ],
+        [
+         "The column bases of the racks also need protection.",
+         "货架的柱脚也需要保护。"
+        ],
+        [
+         "For the hazardous waste warehouse, the owner will check the maximum lifting height of the forklift.",
+         "对于危废仓库，业主要核对叉车的最大起升高度。"
+        ],
+        [
+         "Then we changed the width of the solid waste and hazardous waste warehouses.",
+         "然后我们修改了固废和危废仓库的宽度。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "The rack height, the forklift height, and the ceiling height must work together.",
+         "货架高度、叉车高度和顶棚高度必须相互匹配。"
+        ],
+        [
+         "Always keep a clear distance between the top of the goods and the sprinklers.",
+         "货物顶部与喷淋头之间一定要保留足够的净距。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the main warehouse, the detectors are fixed on the ceiling, and their coverage meets the requirement.",
+         "在大仓库里，探测器装在顶棚上，覆盖范围满足要求。"
+        ],
+        [
+         "The foam station has a wall and a door opening that can be removed as a whole.",
+         "泡沫站的墙和门洞口做成可整体拆卸的。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: the racks, the sprinklers, and the detectors have been coordinated, and the layout is shown on the drawing.",
+         "一句有用的话：货架、喷淋和探测器已协调，布置见图纸。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "What do you coordinate when you design a warehouse with high racks?",
+        "设计带高货架的仓库时，你要协调什么？"
+       ],
+       "a": [
+        [
+         "I coordinate the rack layout with the sprinklers, the detectors, and the fire hydrants.",
+         "我把货架布置与喷淋、探测器和消火栓协调起来。"
+        ],
+        [
+         "I check the forklift height and the clear distance below the roof.",
+         "我检查叉车高度和屋面下的净距。"
+        ],
+        [
+         "I also protect hydrants and column bases from forklift impact.",
+         "我还保护消火栓和柱脚，免受叉车撞击。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you protect equipment from forklift impact?",
+        "你如何保护设备不被叉车撞击？"
+       ],
+       "a": [
+        [
+         "I add steel bollards, guard rails, or diagonal braces, depending on the case.",
+         "我根据情况加钢制防撞柱、防护栏杆或斜撑。"
+        ],
+        [
+         "I keep a safe distance from the wall for pedestrians and forklifts.",
+         "我为行人和叉车保持与墙的安全距离。"
+        ],
+        [
+         "I mark these protections clearly on the drawings.",
+         "我在图纸上清楚标出这些防护措施。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "sampling": "ˈsæmplɪŋ|n.|采样|testing|—|air sampling pipe 空气采样管；sampling point 采样点",
+      "detectors": "dɪˈtɛktərz|n.|探测器|sensors|—|smoke detector 烟感探测器；fire detector 火灾探测器",
+      "brace": "breɪs|n.|斜撑|support|—|diagonal brace 斜撑",
+      "galvanized": "ˈɡælvəˌnaɪzd|adj.|镀锌的|zinc-coated|—|galvanized steel 镀锌钢",
+      "hydrant": "ˈhaɪdrənt|n.|消火栓|fire plug|—|fire hydrant 消火栓",
+      "shield": "ʃild|n.|隔热板；防护罩|guard|—|heat shield 隔热板"
+     }
+    }
+   ]
+  },
+  {
+   "n": "管理类",
+   "c": [
+    {
+     "t": "分包深化图纸的审查与反馈",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "When the subcontractor sent the shop drawings, I reviewed them against the design drawings and the notes.",
+         "分包单位提交深化图后，我对照设计图和说明进行审查。"
+        ],
+        [
+         "I found that the quantity in the list was six, but the drawing showed five.",
+         "我发现清单里的数量是六个，而图纸上是五个。"
+        ],
+        [
+         "The steel door in the design was filled with fire resistant material, but the shop drawing did not say this.",
+         "设计里的钢制门要内填防火材料，但深化图里没有写。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A shop drawing must follow the design intent, so check the list, the drawing, and the notes together.",
+         "深化图必须符合设计意图，所以要把清单、图纸和说明放在一起核对。"
+        ],
+        [
+         "Write your comments in a table, with the drawing number, the problem, and the requested action.",
+         "把意见写在表里，包括图号、问题和要求的措施。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the roof, the subcontractor submitted the drawings twice.",
+         "对于屋面，分包单位提交了两次图纸。"
+        ],
+        [
+         "At the fan opening, the detail was different from our suggestion, but the upturn was added.",
+         "在风机洞口处，节点与我们的建议有差别，但已经加了上翻。"
+        ],
+        [
+         "The overflow detail of the gutter was still missing.",
+         "天沟溢流口的节点仍然缺失。"
+        ],
+        [
+         "The design notes said that all doors are installed in the middle of the wall, but the shop drawing showed them flush with the outside.",
+         "设计说明写的是所有门居墙中安装，但深化图里门是与外墙平齐的。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "To ask for a clarification, say: could you confirm whether the door is installed in the middle or flush?",
+         "要求澄清时可以说：你能确认门是居中安装还是平齐安装吗？"
+        ],
+        [
+         "Say clearly what is acceptable, and what must be changed.",
+         "清楚说明什么可以接受，什么必须修改。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "We also asked the subcontractor to confirm the lock type with the site team and the owner.",
+         "我们还要求分包单位与现场团队和业主确认锁具类型。"
+        ],
+        [
+         "For one door, a hoist enters through it, so there cannot be a frame above, and the detail was redone.",
+         "有一扇门要通过电动葫芦进出，所以上方不能有门框，节点重新深化了。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Always give a clear deadline for the revised drawings.",
+         "一定要给修改后图纸一个明确的截止日期。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you review a subcontractor shop drawing?",
+        "你如何审查分包单位的深化图？"
+       ],
+       "a": [
+        [
+         "I compare it with the design drawings, the notes, and the list.",
+         "我把它与设计图、说明和清单对照。"
+        ],
+        [
+         "I write every difference in a comment table, with the action needed.",
+         "我把每处差异写进意见表，并写明需要的措施。"
+        ],
+        [
+         "Then I follow up until the revised drawing is approved.",
+         "然后持续跟进，直到修改后的图纸获批。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you give feedback when a drawing is not acceptable?",
+        "图纸不能接受时，你怎么给反馈？"
+       ],
+       "a": [
+        [
+         "I state the problem clearly, and I refer to the design requirement.",
+         "我清楚说明问题，并引用设计要求。"
+        ],
+        [
+         "I say what must change, and I give a deadline.",
+         "我说明必须修改什么，并给出截止日期。"
+        ],
+        [
+         "I keep the tone polite, and I offer help if the subcontractor has questions.",
+         "我保持礼貌的语气，如果分包单位有疑问，我愿意提供帮助。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "subcontractor": "ˌsʌbˈkɑntræktər|n.|分包单位|—|—|roof subcontractor 屋面分包",
+      "intent": "ɪnˈtɛnt|n.|意图|purpose|—|design intent 设计意图",
+      "flush": "flʌʃ|adj.|平齐的|level|recessed 凹进的|flush with the wall 与墙平齐",
+      "upturn": "ˈʌpˌtɜrn|n.|上翻|upstand|—|membrane upturn 卷材上翻",
+      "overflow": "ˈoʊvərˌfloʊ|n.|溢流|spill|—|overflow outlet 溢流口",
+      "clarification": "ˌklɛrəfəˈkeɪʃən|n.|澄清；说明|explanation|—|ask for clarification 要求澄清"
+     }
+    },
+    {
+     "t": "变更包的交付计划与自检",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "Before the final submission, the project manager sent a day by day schedule for the whole package.",
+         "在最终提交前，项目经理发来整套文件逐日的交付计划。"
+        ],
+        [
+         "On the fifth, we updated the site plan for the client to review.",
+         "五日要更新总图供客户审阅。"
+        ],
+        [
+         "On the seventh, there was a review meeting with the client to go through all the deliverables.",
+         "七日要与客户开会，过一遍所有交付文件。"
+        ],
+        [
+         "From the tenth, the files were uploaded to the third party online platform.",
+         "从十日起，文件上传到第三方在线平台。"
+        ],
+        [
+         "Every discipline had to finish its own part before the deadline.",
+         "每个专业都必须在截止日期前完成自己的部分。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A good schedule shows the date, the task, and the person in charge.",
+         "好的计划要写明日期、任务和负责人。"
+        ],
+        [
+         "Send a short reminder one day before each deadline.",
+         "每个截止日期前一天发一个简短的提醒。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the architectural drawings, the cloud marks must match the change description.",
+         "对于建筑图纸，云线必须与变更说明一致。"
+        ],
+        [
+         "The background also had to show the vessels, the heat exchanger, and the decanter.",
+         "底图还必须显示容器、换热器和离心机。"
+        ],
+        [
+         "I double checked the size of the equipment foundation of the steam generator.",
+         "我再次核对了蒸汽发生器的设备基础尺寸。"
+        ],
+        [
+         "Where needed, I added the related section.",
+         "需要的地方，我补充了相关剖面。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A cloud mark shows exactly what changed, so the reviewer does not need to search.",
+         "云线准确标出变更内容，审阅者就不用到处找。"
+        ],
+        [
+         "Before you send a package, check the drawing names, the numbers, and the revision letters.",
+         "发出文件包之前，检查图名、图号和版本号。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The lower platform may need a railing with a door, and the client will decide.",
+         "较低的平台可能需要带门的栏杆，由客户决定。"
+        ],
+        [
+         "Until then, I marked it as to be decided in the notes.",
+         "在此之前，我在说明里把它标为待定。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: this item is pending the client decision, and we will update once confirmed.",
+         "一句有用的话：这项等待客户决定，确认后我们会更新。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you prepare for a major submission?",
+        "你如何准备一次重要的文件提交？"
+       ],
+       "a": [
+        [
+         "I list every deliverable with the date and the person in charge.",
+         "我列出每个交付文件、日期和负责人。"
+        ],
+        [
+         "I check the drawings against the change description and the cloud marks.",
+         "我对照变更说明和云线检查图纸。"
+        ],
+        [
+         "I do an internal review before the deadline, so we can fix problems early.",
+         "我在截止日期前做内部审核，这样能及早发现并解决问题。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you handle items that are still undecided?",
+        "对于还没决定的事项，你怎么处理？"
+       ],
+       "a": [
+        [
+         "I mark them clearly as pending in the notes and on the drawing.",
+         "我在说明和图纸上把它们清楚标为待定。"
+        ],
+        [
+         "I tell the client what decision is needed, and by when.",
+         "我告诉客户需要做什么决定，以及截止时间。"
+        ],
+        [
+         "Once they decide, I update the drawings quickly.",
+         "客户一旦决定，我就迅速更新图纸。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "deliverables": "dɪˈlɪvərəbəlz|n.|交付文件|outputs|—|deliverable list 交付清单",
+      "platform": "ˈplætˌfɔrm|n.|平台|stage|—|online platform 在线平台；steel platform 钢平台",
+      "cloud": "klaʊd|n.|云线；云|—|—|cloud mark 云线标记；revision cloud 修订云线",
+      "revision": "rɪˈvɪʒən|n.|版本；修订|edit|—|revision letter 版本字母",
+      "pending": "ˈpɛndɪŋ|adj.|待定的|undecided|decided 已定的|pending decision 待定事项",
+      "exchanger": "ɪksˈtʃeɪndʒər|n.|换热器|—|—|heat exchanger 换热器",
+      "vessels": "ˈvɛsəlz|n.|容器|tanks|—|process vessels 工艺容器"
+     }
+    }
+   ]
+  }
+ ]
+}

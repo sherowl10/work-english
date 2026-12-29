@@ -68,7 +68,7 @@ summary .sm{color:rgba(255,255,255,.9);font-weight:600}
 <div id="vb" hidden></div>
 </div>
 <script>
-var ME="🧑 我的经验",AI="🤖 AI 补充";
+var ME="👷 我的经验",AI="🤖 AI 补充";
 var CH=[
 {t:"BIM 碰撞检查：从发现到关闭",a:[
 {k:"me",s:[["On my last project, I ran weekly clash detection for a large commercial building.","在上一个项目中，我每周为一栋大型商业建筑做碰撞检查。"],["Most clashes were between ducts and structural beams.","大部分碰撞发生在风管和结构梁之间。"],["I always walked the site with the foreman before sending any change request.","发出任何变更请求之前，我总会和工长一起去现场看。"]]},
@@ -263,7 +263,7 @@ var FETCHED=null;
 function mergeC(base,add){var out=JSON.parse(JSON.stringify(base||[]));(add||[]).forEach(function(g){var t=out.filter(function(x){return x.n==g.n})[0];if(!t){t={n:g.n,c:[]};out.push(t)}
  g.c.forEach(function(c){var i=-1;t.c.forEach(function(y,k){if(y.t==c.t)i=k});if(i>=0)t.c[i]=c;else t.c.push(c)})});return out}
 function applyMap(cats,m){var by={},used={},out=[];cats.forEach(function(g){g.c.forEach(function(c){by[c.t]=c})});
- m.categories.forEach(function(mc){var cc=[];(mc.groups||[]).forEach(function(gr){(gr.titles||[]).forEach(function(t){var c=by[t];if(c){used[t]=1;var d=JSON.parse(JSON.stringify(c));d.g=gr.g||"";cc.push(d)}})});
+ m.categories.forEach(function(mc){var cc=[];(mc.groups||[]).forEach(function(gr){(gr.titles||[]).forEach(function(t){var c=by[t];if(c){used[t]=1;var d=JSON.parse(JSON.stringify(c));d.g=gr.g||"";d.ic=(m.icons||{})[t]||c.ic;cc.push(d)}})});
   if(cc.length)out.push({n:mc.n,e:mc.e,col:mc.c,c:cc})});
  var rest=[];cats.forEach(function(g){g.c.forEach(function(c){if(!used[c.t])rest.push(c)})});if(rest.length)out.push({n:"未分类",c:rest});return out}
 function loadAll(done){var i=1,acc=[],fin=false;
@@ -298,8 +298,8 @@ function renderHome(){
    if(c.g&&c.g!==pg){pg=c.g;h+='<div style="font-weight:800;margin:14px 2px 0;color:var(--sub)">'+c.g+'</div>'}
    if(c.a){var n=0,w=0,rr=PR[c.t],cn=0,bd="";c.a.forEach(function(p){p.s.forEach(function(x){n++;w+=x[0].split(" ").length})});
     ms.forEach(function(m,k){var d=rr&&rr.m&&rr.m[m];if(d)cn++;bd+='<span style="opacity:'+(d?1:.25)+'">'+ic[k]+'</span> '});
-    var ico=!rr?'<div class=ico>'+EM[(gi+i)%6]+'</div>':cn==4?'<div class=ico style="background:#ffc800">⭐</div>':'<div class=ico style="background:#58cc02">'+EM[(gi+i)%6]+'</div>';
-    var stt=!rr?'<span class=sm>未开始</span>':cn==4?'<span style="color:var(--ok);font-weight:800">已完成</span>':'<span style="color:var(--me);font-weight:800">练习中 '+cn+'/4</span>';
+    var ico='<div class=ico'+(!rr?'':' style="background:'+(cn==4?'#ffc800':'#58cc02')+'"')+'>'+(c.ic||"📘")+'</div>';
+    var stt=!rr?'<span class=sm>未开始</span>':cn==4?'<span style="color:var(--ok);font-weight:800">⭐ 已完成</span>':'<span style="color:var(--me);font-weight:800">练习中 '+cn+'/4</span>';
     h+='<div class=cc data-go="ch-'+gi+'-'+i+'">'+ico+'<div style="flex:1"><b>'+c.t+'</b><div class=sm>'+n+' 句 · 约 '+Math.max(1,Math.round(w/130*10)/10)+' 分钟 · '+c.iv.length+' 道面试题</div><div>'+bd+'</div></div><div>'+stt+'</div></div>'}
    else h+='<div class="cc off"><div class=ico>🔒</div><div style="flex:1"><b>'+c.t+'</b><div class=sm>待生成</div></div></div>'});
   h+='</details>'});
