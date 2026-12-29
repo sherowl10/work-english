@@ -262,8 +262,13 @@ function route(h){
 var FETCHED=null;
 function mergeC(base,add){var out=JSON.parse(JSON.stringify(base||[]));(add||[]).forEach(function(g){var t=out.filter(function(x){return x.n==g.n})[0];if(!t){t={n:g.n,c:[]};out.push(t)}
  g.c.forEach(function(c){var i=-1;t.c.forEach(function(y,k){if(y.t==c.t)i=k});if(i>=0)t.c[i]=c;else t.c.push(c)})});return out}
+function applyMap(cats,m){var by={},used={},out=[];cats.forEach(function(g){g.c.forEach(function(c){by[c.t]=c})});
+ m.categories.forEach(function(mc){var cc=[];(mc.groups||[]).forEach(function(gr){(gr.titles||[]).forEach(function(t){var c=by[t];if(c){used[t]=1;var d=JSON.parse(JSON.stringify(c));d.g=gr.g||"";cc.push(d)}})});
+  if(cc.length)out.push({n:mc.n,e:mc.e,col:mc.c,c:cc})});
+ var rest=[];cats.forEach(function(g){g.c.forEach(function(c){if(!used[c.t])rest.push(c)})});if(rest.length)out.push({n:"未分类",c:rest});return out}
 function loadAll(done){var i=1,acc=[],fin=false;
- function end(){if(fin)return;fin=true;if(acc.length)FETCHED=acc;done()}
+ function end(){if(fin)return;fin=true;if(!acc.length){done();return}
+  fetch("map.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(m){FETCHED=applyMap(acc,m)}).catch(function(){FETCHED=acc}).then(done)}
  function nxt(){fetch("ch-"+i+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){acc=mergeC(acc,j.categories||j);i++;if(i<80)nxt();else end()}).catch(end)}
  try{nxt()}catch(e){end()}}
 function loadImp(){var d=null;try{d=JSON.parse(localStorage.getItem("imp")||"null")}catch(e){}
@@ -287,8 +292,10 @@ function renderHome(){
  h+='</div><div class=sm style="margin-top:10px">全部章节（点章节会回到你上次在这章练习的位置）</div>';
  var PAL=["#58cc02","#1cb0f6","#ff9600","#ce82ff","#ff4b4b"],EM=["🏭","♿","❄️","📐","🔧","🧪"];
  CAT.forEach(function(g,gi){var ok=0,dn=0;g.c.forEach(function(c){if(c.a){ok++;if(PR[c.t])dn++}});
-  h+='<details class=cat><summary style="background:'+PAL[gi%5]+'">'+EM[gi%6]+' '+g.n+' <span class=sm>　已练 '+dn+' / 共 '+g.c.length+' 章</span></summary>';
+  h+='<details class=cat><summary style="background:'+(g.col||PAL[gi%5])+'">'+(g.e||EM[gi%6])+' '+g.n+' <span class=sm>　已练 '+dn+' / 共 '+g.c.length+' 章</span></summary>';
+ var pg="";
   g.c.forEach(function(c,i){
+   if(c.g&&c.g!==pg){pg=c.g;h+='<div style="font-weight:800;margin:14px 2px 0;color:var(--sub)">'+c.g+'</div>'}
    if(c.a){var n=0,w=0,rr=PR[c.t],cn=0,bd="";c.a.forEach(function(p){p.s.forEach(function(x){n++;w+=x[0].split(" ").length})});
     ms.forEach(function(m,k){var d=rr&&rr.m&&rr.m[m];if(d)cn++;bd+='<span style="opacity:'+(d?1:.25)+'">'+ic[k]+'</span> '});
     var ico=!rr?'<div class=ico>'+EM[(gi+i)%6]+'</div>':cn==4?'<div class=ico style="background:#ffc800">⭐</div>':'<div class=ico style="background:#58cc02">'+EM[(gi+i)%6]+'</div>';

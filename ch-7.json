@@ -1,0 +1,1043 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "n": "沟通类",
+   "c": [
+    {
+     "t": "第三方审图意见的处理",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "After the third party review, we received a list of comments from the reviewer.",
+         "第三方审图后，我们收到审图人员的一份意见清单。"
+        ],
+        [
+         "On the first floor of the production building, a rework room became a tool room, so its door changed from an escape door to a fire door.",
+         "厂房一层的返工间改成了工具间，所以门从逃生门改成了防火门。"
+        ],
+        [
+         "At the floor slab joint of the second floor, the fire barrier must be one thousand two hundred millimetres high where there are no sprinklers, and eight hundred where there are.",
+         "在二层楼板交接处，没有喷淋的地方阻火带要一千二百毫米高，有喷淋的地方是八百毫米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you reply to a reviewer, quote the clause, explain your design, and attach the revised drawing.",
+         "回复审图人员时，要引用条文、说明你的设计，并附上修改后的图纸。"
+        ],
+        [
+         "A useful sentence is: we have revised the drawing as requested, please check the updated sheet.",
+         "一句有用的话：我们已按要求修改图纸，请查看更新后的图纸。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The reviewer pointed out that the doors and windows of class A and class B warehouses need static grounding and spark preventing details.",
+         "审图人员指出，甲乙类仓库的门窗需要做静电接地和防火花的构造措施。"
+        ],
+        [
+         "We preferred aluminium windows that can be grounded, because plastic windows may burn and drip in a fire.",
+         "我们倾向用可以接地的铝合金窗，因为塑钢窗在火灾中可能燃烧并滴落熔融物。"
+        ],
+        [
+         "For other metal parts, we added an anti static coating, and the reviewer accepted it.",
+         "对于其他金属部件，我们加了防静电涂料，审图人员接受了。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Metal doors and windows in explosion hazard areas must be grounded, so static electricity cannot build up.",
+         "爆炸危险区的金属门窗必须接地，防止静电积聚。"
+        ],
+        [
+         "It is better to give the reason, for example: plastic windows can block rescue and escape when they melt.",
+         "最好说明理由，比如：塑料窗熔化后会阻碍救援和逃生。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The reviewer also asked us to clarify the explosion proof vestibule between the explosion area and the normal area.",
+         "审图人员还要求我们明确防爆区与非防爆区之间的防爆门斗。"
+        ],
+        [
+         "For the office area, we added an independent exit that locks during a fire and is linked to the access control system.",
+         "对于办公区，我们增加了一个独立出口，火灾时锁闭，并与门禁系统联动。"
+        ],
+        [
+         "This door is not used for escape, so it is only for daily use.",
+         "这扇门不作疏散用，只供日常使用。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Always keep a table of every reviewer comment, your answer, and the status.",
+         "一定要保留一张表，记录每条审图意见、你的答复和状态。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you respond to comments from a third party reviewer?",
+        "你如何回复第三方审图人员的意见？"
+       ],
+       "a": [
+        [
+         "I read each comment carefully, and I check the code clause behind it.",
+         "我仔细阅读每条意见，并核对背后的规范条文。"
+        ],
+        [
+         "Then I revise the drawing and reply with a clear explanation.",
+         "然后修改图纸，并给出清楚的说明。"
+        ],
+        [
+         "I keep a table with the status of every comment until all are closed.",
+         "我用一张表记录每条意见的状态，直到全部关闭。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Give an example of a safety detail you improved after a review.",
+        "举一个你在审图后改进安全细节的例子。"
+       ],
+       "a": [
+        [
+         "After a review, we changed plastic windows to grounded aluminium windows in a hazardous warehouse.",
+         "审图后，我们把危险品仓库的塑钢窗改成了可接地的铝合金窗。"
+        ],
+        [
+         "Plastic windows can burn and drip, and they can block escape.",
+         "塑钢窗可能燃烧滴落，还会阻碍逃生。"
+        ],
+        [
+         "We also added anti static coating to other metal parts.",
+         "我们还给其他金属部件加了防静电涂料。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "reviewer": "rɪˈvjuər|n.|审图人员；评审人|checker|—|third party reviewer 第三方审图人员",
+      "grounding": "ˈɡraʊndɪŋ|n.|接地|earthing|—|static grounding 静电接地",
+      "grounded": "ˈɡraʊndɪŋ|n.|接地|earthing|—|static grounding 静电接地",
+      "static": "ˈstætɪk|adj.|静电的；静止的|—|dynamic 动态的|static electricity 静电；anti static 防静电",
+      "vestibule": "ˈvɛstəˌbjul|n.|门斗|airlock；lobby|—|explosion proof vestibule 防爆门斗",
+      "sprinklers": "ˈsprɪŋklərz|n.|喷淋头|—|—|sprinkler system 喷淋系统",
+      "drip": "drɪp|v.|滴落|fall in drops|—|burning drip 燃烧滴落物",
+      "access": "ˈæksɛs|n.|出入；通道|entry|—|access control 门禁；roof access 上屋面通道"
+     }
+    }
+   ]
+  },
+  {
+   "n": "技术类",
+   "c": [
+    {
+     "t": "货梯与楼梯的尺寸核对",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "The client needed a freight lift with a capacity of two tons.",
+         "客户需要一台载重两吨的货梯。"
+        ],
+        [
+         "The lift has to carry a pallet jack and a pallet, and the pallet is one point two by one point two metres.",
+         "货梯要载运地牛和托盘，托盘尺寸是一点二乘一点二米。"
+        ],
+        [
+         "I left three hundred millimetres on each side of the pallet, so the car width is one thousand eight hundred millimetres.",
+         "我在托盘两侧各留三百毫米，所以轿厢宽度是一千八百毫米。"
+        ],
+        [
+         "The depth is one thousand five hundred millimetres, and the height for a person is two thousand one hundred millimetres.",
+         "深度是一千五百毫米，供人通过的高度是两千一百毫米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A machine room less lift has no separate machine room, because the drive is in the shaft or on the car.",
+         "无机房电梯不需要单独机房，驱动主机装在井道里或轿厢上。"
+        ],
+        [
+         "Always check the pit depth, the overhead height, and the door size with the lift supplier.",
+         "一定要与电梯供应商核对底坑深度、顶层高度和门的尺寸。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the vertical sliding door, the car door and the landing door are one thousand eight hundred by two thousand one hundred millimetres.",
+         "对于垂直滑动门，轿门和层门尺寸是一千八百乘两千一百毫米。"
+        ],
+        [
+         "The pit depth is one thousand four hundred millimetres, and the shaft must be smaller than the space we reserved.",
+         "底坑深度一千四百毫米，井道要小于我们预留的空间。"
+        ],
+        [
+         "I sent the shaft size to the structural engineer, so they could check the beams.",
+         "我把井道尺寸发给结构工程师，让他核对梁。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "To confirm dimensions, say: could you send the shaft drawing and the load data?",
+         "确认尺寸时可以说：你能发一下井道图和荷载数据吗？"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the stairs, the beam is usually three hundred and fifty millimetres high, so the landing needs extra space for the beam and the finish.",
+         "对于楼梯，梯梁一般高三百五十毫米，所以休息平台处要为梁和面层留出额外空间。"
+        ],
+        [
+         "The stair beam usually sits about five hundred millimetres back from the edge of the outer step.",
+         "梯梁通常位于外侧踏步边线后退约五百毫米处。"
+        ],
+        [
+         "On platforms, we added a steel kick plate of one hundred and fifty millimetres at the bottom of the railing, to stop objects from falling.",
+         "在平台上，我们在栏杆底部加了一百五十毫米高的钢制挡板，防止物体坠落。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A kick plate and a handrail protect in different ways: the plate stops objects, and the rail stops people.",
+         "挡板和扶手的保护方式不同：挡板防止物体坠落，扶手防止人坠落。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you size a freight lift?",
+        "你如何确定货梯的尺寸？"
+       ],
+       "a": [
+        [
+         "I start with the load, for example two tons, and the biggest item that goes in.",
+         "我先看载重，比如两吨，以及要放进去的最大物品。"
+        ],
+        [
+         "For a pallet jack and a pallet, I add clearance on both sides.",
+         "对于地牛和托盘，我会在两侧加上余量。"
+        ],
+        [
+         "Then I confirm the shaft, the pit, and the door size with the supplier.",
+         "然后与供应商确认井道、底坑和门的尺寸。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you prevent objects from falling from a platform?",
+        "你如何防止物体从平台上坠落？"
+       ],
+       "a": [
+        [
+         "I add a steel kick plate at the bottom of the railing.",
+         "我在栏杆底部加钢制挡板。"
+        ],
+        [
+         "It is about one hundred and fifty millimetres high.",
+         "它大约一百五十毫米高。"
+        ],
+        [
+         "I also check the platform edge details with the structural team.",
+         "我还会与结构团队核对平台边缘的节点。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "freight": "freɪt|n.|货运|cargo|passenger 客运|freight lift 货梯",
+      "jack": "dʒæk|n.|地牛；千斤顶|—|—|pallet jack 托盘搬运车（地牛）",
+      "landing": "ˈlændɪŋ|n.|休息平台；层站|platform|—|stair landing 楼梯休息平台；landing door 层门",
+      "plate": "pleɪt|n.|板；挡板|sheet|—|kick plate 踢脚挡板；steel plate 钢板",
+      "handrail": "ˈhændˌreɪl|n.|扶手|railing|—|stair handrail 楼梯扶手",
+      "capacity": "kəˈpæsəti|n.|载重；容量|load|—|lift capacity 电梯载重",
+      "pit": "pɪt|n.|坑；池|sump|—|lift pit 电梯底坑；collection pit 收集坑"
+     }
+    },
+    {
+     "t": "有水房间与变电所的防水做法",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the utility building, the substation was next to rooms with water, such as the pump room.",
+         "在公用工程楼里，变电所紧挨着有水的房间，比如水泵房。"
+        ],
+        [
+         "So we used a double wall between them, with a curb two hundred millimetres high at the bottom.",
+         "所以它们之间做了双墙，底部设两百毫米高的反坎。"
+        ],
+        [
+         "I asked the structural engineer to pour the curb together with the ring beam.",
+         "我请结构工程师把反坎和圈梁一起整浇。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Water and electricity must be kept apart, so the wall between them needs a careful waterproof design.",
+         "水和电必须隔开，所以它们之间的墙需要精细的防水设计。"
+        ],
+        [
+         "A curb at the bottom of the wall stops water from creeping into the next room.",
+         "墙底的反坎能防止水渗入隔壁房间。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "Under every partition wall of a wet room, we added a concrete curb two hundred millimetres high.",
+         "在每个有水房间的隔墙下，我们都做了两百毫米高的混凝土墩。"
+        ],
+        [
+         "When a substation is next to a wet room, the whole wall gets a layer of polymer cement waterproof coating, one point five millimetres thick.",
+         "当变电所与有水房间相邻时，整面墙刷一层一点五毫米厚的聚合物水泥防水涂料。"
+        ],
+        [
+         "The coating must be free of leaks and condensation.",
+         "涂层必须做到无渗漏、无结露。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Condensation happens when warm moist air meets a cold surface, so insulation matters too.",
+         "当温暖潮湿的空气遇到冷表面就会结露，所以保温也很重要。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the electrical rooms, the walls are plastered and painted white, but the ceilings are only painted.",
+         "在配电房里，墙面抹灰刷白，但顶棚只刷白，不抹灰。"
+        ],
+        [
+         "The reason is that plaster may fall and cause a short circuit on live parts.",
+         "原因是抹灰可能脱落，造成带电部分短路。"
+        ],
+        [
+         "We also marked the ceiling as class A for flammability.",
+         "我们还把顶棚的燃烧性能标为 A 级。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: this detail protects the equipment from water, and it follows the code.",
+         "一句有用的话：这个做法能保护设备不受水影响，并且符合规范。"
+        ],
+        [
+         "When you explain a detail to the client, use a simple section drawing.",
+         "向客户解释节点时，用一张简单的剖面图。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you design a wall between a substation and a wet room?",
+        "你如何设计变电所与有水房间之间的墙？"
+       ],
+       "a": [
+        [
+         "I use a double wall, with a concrete curb at the bottom.",
+         "我用双墙，底部做混凝土反坎。"
+        ],
+        [
+         "I add a waterproof coating on the whole wall, so there is no leakage or condensation.",
+         "我在整面墙上加防水涂料，做到无渗漏、无结露。"
+        ],
+        [
+         "Then I coordinate the curb with the structural engineer.",
+         "然后与结构工程师协调反坎。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Why are some ceilings only painted and not plastered?",
+        "为什么有些顶棚只刷漆、不抹灰？"
+       ],
+       "a": [
+        [
+         "In electrical rooms, plaster may fall and touch live parts.",
+         "在配电房里，抹灰可能脱落，碰到带电部分。"
+        ],
+        [
+         "That could cause a short circuit.",
+         "那会造成短路。"
+        ],
+        [
+         "So the walls are plastered, but the ceiling is only painted white.",
+         "所以墙面抹灰，顶棚只刷白。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "condensation": "ˌkɑndənˈseɪʃən|n.|结露；冷凝|moisture|—|condensation risk 结露风险",
+      "plaster": "ˈplæstər|n.|抹灰；石膏|render|—|plaster wall 抹灰墙",
+      "plastered": "ˈplæstər|n.|抹灰；石膏|render|—|plaster wall 抹灰墙",
+      "coating": "ˈkoʊtɪŋ|n.|涂层|paint；layer|—|waterproof coating 防水涂料；anti static coating 防静电涂料",
+      "circuit": "ˈsɜrkɪt|n.|电路|—|—|short circuit 短路",
+      "live": "laɪv|adj.|带电的|energized|dead 不带电的|live parts 带电部分",
+      "wet": "wɛt|adj.|有水的；潮湿的|damp|dry 干燥的|wet room 有水房间"
+     }
+    },
+    {
+     "t": "节能与防排烟的专项说明",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "The reviewer asked for a special energy saving section, because the office and laboratory areas in the production building are large.",
+         "审图人员要求补充节能专篇，因为厂房里办公区和实验室面积较大。"
+        ],
+        [
+         "So we calculated the energy use by functional zone.",
+         "所以我们按使用功能分区计算能耗。"
+        ],
+        [
+         "As a result, the roof insulation became thicker, from one hundred to one hundred and ninety millimetres.",
+         "结果屋面保温加厚了，从一百毫米增加到一百九十毫米。"
+        ],
+        [
+         "The exterior windows also changed to triple glazing.",
+         "外窗也改成了三层玻璃。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Energy saving design looks at the wall, the roof, the windows, and the thermal bridges.",
+         "节能设计会看墙体、屋面、外窗和热桥部位。"
+        ],
+        [
+         "A thermal bridge is a place where heat passes through easily, such as a steel beam through a wall.",
+         "热桥是热量容易通过的部位，比如穿过墙体的钢梁。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For smoke control, the standard requires fixed windows when a plant uses a mechanical smoke exhaust system.",
+         "对于防排烟，当厂房采用机械排烟系统时，标准要求设置固定窗。"
+        ],
+        [
+         "This applies to a class C plant where any floor is larger than two thousand five hundred square metres.",
+         "这适用于任一层面积大于两千五百平方米的丙类厂房。"
+        ],
+        [
+         "On the top floor, the total area of fixed windows should be at least two percent of the floor area.",
+         "顶层区域固定窗的总面积不应小于楼面面积的百分之二。"
+        ],
+        [
+         "On the exterior wall, each fixed window should be at least one square metre, with a spacing of no more than twenty metres.",
+         "在外墙上，每个固定窗不应小于一平方米，间距不宜大于二十米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Fixed windows can be broken by firefighters, so smoke and heat can leave the building.",
+         "固定窗可以被消防人员破拆，让烟和热排出建筑。"
+        ],
+        [
+         "Show the fixed windows clearly on the plans and the elevations.",
+         "要在平面图和立面图上清楚标出固定窗。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "For the stairs, we added three top hung windows for natural smoke exhaust, each one point five by zero point nine metres.",
+         "对于楼梯间，我们增加了三扇上悬窗作自然排烟，每扇一点五乘零点九米。"
+        ],
+        [
+         "Each window opens more than seventy degrees, has an effective area of more than one square metre, and has a manual opening device at one point three metres above the floor.",
+         "每扇窗开启角度大于七十度，有效面积大于一平方米，并在离地一点三米处设手动开启装置。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: the window meets the smoke exhaust requirement, and the details are in the notes.",
+         "一句有用的话：该窗满足排烟要求，具体做法见说明。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "What do you consider for natural smoke exhaust windows?",
+        "设计自然排烟窗时你会考虑什么？"
+       ],
+       "a": [
+        [
+         "I check the opening angle, which should be more than seventy degrees.",
+         "我检查开启角度，应大于七十度。"
+        ],
+        [
+         "I check the effective opening area, and I add a manual opening device.",
+         "我检查有效开启面积，并加手动开启装置。"
+        ],
+        [
+         "I also confirm the position with the HVAC engineer.",
+         "我还会与暖通工程师确认位置。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you respond when a review asks for an energy saving section?",
+        "审图要求补充节能专篇时，你怎么应对？"
+       ],
+       "a": [
+        [
+         "I calculate the energy use by functional zone, for example offices and laboratories.",
+         "我按使用功能分区计算能耗，比如办公区和实验室。"
+        ],
+        [
+         "I update the insulation and the windows to meet the result.",
+         "我根据结果更新保温和外窗。"
+        ],
+        [
+         "Then I revise the drawings and the BOQ.",
+         "然后修改图纸和工程量清单。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "glazing": "ˈɡleɪzɪŋ|n.|玻璃；玻璃窗|glass|—|triple glazing 三层玻璃；double glazing 双层玻璃",
+      "thermal": "ˈθɜrməl|adj.|热的；保温的|heat|—|thermal bridge 热桥；thermal insulation 保温",
+      "smoke": "smoʊk|n.|烟|—|—|smoke exhaust 排烟；smoke control 防排烟",
+      "mechanical": "mɪˈkænɪkəl|adj.|机械的|—|natural 自然的|mechanical smoke exhaust 机械排烟",
+      "effective": "ɪˈfɛktɪv|adj.|有效的|—|—|effective area 有效面积",
+      "opening": "ˈoʊpənɪŋ|n.|开启；洞口|gap|—|opening angle 开启角度；wall opening 墙洞"
+     }
+    },
+    {
+     "t": "应急冲淋与洗眼器的布置",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "The site safety team sent comments on the emergency showers and eyewash stations.",
+         "现场安全团队发来关于应急冲淋和洗眼器的意见。"
+        ],
+        [
+         "We placed one shower inside each hazardous warehouse room and each solid waste room.",
+         "我们在每个危险品仓库房间和固废仓库房间内各设一个冲淋。"
+        ],
+        [
+         "In the utility building, we added one in the waste water treatment room, the acid washing area, and the cooling tower room.",
+         "在公用工程楼里，我们在废水处理间、酸洗区和冷却塔房间各增加了一个。"
+        ],
+        [
+         "In the production building, there is one in each feeding room on the third floor, and three more in the filling area.",
+         "在厂房里，三层每个投料间各设一个，灌装区再增加三个。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "An emergency shower and an eyewash station must be easy to reach, and the path must be clear.",
+         "应急冲淋和洗眼器必须容易到达，通道必须畅通。"
+        ],
+        [
+         "A common rule is that a person should reach one within about ten seconds.",
+         "一个常见的原则是，人应在约十秒内到达。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the explosion area, we did not put the eyewash station in the middle, because a forklift might hit it.",
+         "在防爆区，我们没有把洗眼器放在中间，因为叉车可能撞到它。"
+        ],
+        [
+         "We also added guard rails two hundred millimetres from the wall, to protect it.",
+         "我们还在离墙两百毫米处加了防撞栏杆来保护它。"
+        ],
+        [
+         "For the laboratory, the client only wanted showers and no eyewash stations.",
+         "对于实验室，客户只要冲淋，不要洗眼器。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Keep the location of showers consistent in the drawings, the room book, and the BOQ.",
+         "冲淋的位置在图纸、房间表和工程量清单里要保持一致。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "The numbers changed several times, so I updated the BOQ each time.",
+         "数量变了好几次，所以我每次都更新了 BOQ。"
+        ],
+        [
+         "For example, the hazardous waste building now has five, and the solid waste building has two.",
+         "比如危废仓库现在有五个，固废仓库有两个。"
+        ],
+        [
+         "I also made sure the process team sent the latest input for the showers and the eyewash stations.",
+         "我还确保工艺团队发来了冲淋和洗眼器的最新提资。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A useful sentence is: we updated the positions according to the safety comments, please check.",
+         "一句有用的话：我们已根据安全意见更新位置，请查看。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you decide where to place emergency showers?",
+        "你如何决定应急冲淋的位置？"
+       ],
+       "a": [
+        [
+         "I follow the safety team comments and the process hazards in each room.",
+         "我依据安全团队的意见和每个房间的工艺危险源。"
+        ],
+        [
+         "I keep the path clear and avoid places where forklifts may hit them.",
+         "我保持通道畅通，避开叉车可能撞到的地方。"
+        ],
+        [
+         "I update the drawings and the BOQ after every change.",
+         "每次变更后，我都更新图纸和 BOQ。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How do you keep the number of safety devices correct across documents?",
+        "你如何保证各文件里的安全设施数量一致？"
+       ],
+       "a": [
+        [
+         "I keep one master list of locations and numbers.",
+         "我维护一份位置和数量的总清单。"
+        ],
+        [
+         "After every update, I compare the drawings, the room book, and the BOQ.",
+         "每次更新后，我对比图纸、房间表和 BOQ。"
+        ],
+        [
+         "I correct any difference and tell the team.",
+         "我更正任何差异，并告知团队。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "eyewash": "ˈaɪˌwɑʃ|n.|洗眼器|eye wash station|—|eyewash station 洗眼器",
+      "shower": "ˈʃaʊər|n.|冲淋|—|—|emergency shower 应急冲淋",
+      "showers": "ˈʃaʊər|n.|冲淋|—|—|emergency shower 应急冲淋",
+      "hazards": "ˈhæzərdz|n.|危险源|risks|—|process hazards 工艺危险源",
+      "reach": "ritʃ|v.|到达；够到|get to|—|easy to reach 易于到达；within reach 触手可及",
+      "guard": "ɡɑrd|n.|防护；门卫|—|—|guard rail 防护栏杆；guard house 门卫室",
+      "master": "ˈmæstər|adj.|总的；主要的|main|—|master list 总清单；master plan 总平面图",
+      "stations": "ˈsteɪʃənz|n.|站；装置|—|—|eyewash station 洗眼器；charging station 充电站"
+     }
+    },
+    {
+     "t": "货梯选型与设计的通用要点",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "In my project, I sized the freight lift from the pallet jack and the pallet, and I confirmed the data with the supplier.",
+         "在我的项目里，我根据地牛和托盘来确定货梯尺寸，并与供应商确认了数据。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In China, freight lifts are usually called class IV lifts, and GB/T 7025.2 gives the typical arrangement of the car, the shaft, and the machine room.",
+         "在中国，货梯通常称为 IV 类电梯，GB/T 7025.2 给出了轿厢、井道和机房的典型布置。"
+        ],
+        [
+         "The safety rules for passenger and freight lifts are in GB/T 7588.1, and the installation is checked against GB 50310.",
+         "乘客电梯和载货电梯的安全规范在 GB/T 7588.1 中，安装验收依据 GB 50310。"
+        ],
+        [
+         "Always confirm the current edition of each standard, because standards are updated from time to time.",
+         "一定要确认每个标准的现行版本，因为标准会不时更新。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "First, define the heaviest single load, including a pallet, a pallet jack, or even a forklift.",
+         "首先要确定最重的单件荷载，包括托盘、地牛甚至叉车。"
+        ],
+        [
+         "Tell the supplier how the lift will be loaded, because forklift loading needs a stronger car floor and stronger guides.",
+         "要告诉供应商装载方式，因为叉车装载需要更结实的轿厢地板和导轨。"
+        ],
+        [
+         "The rated load should cover the heaviest load with a safety margin, not only the average load.",
+         "额定载重要覆盖最重的荷载并留有安全余量，而不是只看平均荷载。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "Size the car from the cargo plus clearance on each side, and check the clear door opening, not the nominal door size.",
+         "轿厢尺寸按货物加两侧余量确定，并核对门的净开口，而不是名义尺寸。"
+        ],
+        [
+         "Vertical sliding doors are common for freight lifts, because they give a wide opening and save floor space.",
+         "垂直滑动门在货梯中很常见，因为开口宽而且节省占地。"
+        ],
+        [
+         "Check the height of the tallest cargo, including the pallet.",
+         "要核对最高货物的高度，包括托盘。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "The shaft size, the pit depth, and the overhead height depend on the speed and the car height, so always use the supplier drawing.",
+         "井道尺寸、底坑深度和顶层高度取决于速度和轿厢高度，所以一定要以供应商的图纸为准。"
+        ],
+        [
+         "Waterproof the pit, and provide drainage if the groundwater level is high.",
+         "底坑要做防水，地下水位高时还要设排水。"
+        ],
+        [
+         "Give the lift loads on the pit slab and the machine beams to the structural engineer early.",
+         "要尽早把电梯对底坑板和机房梁的荷载提给结构工程师。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In an explosion hazard area, do not place the lift door in the hazardous zone, or ask for an explosion proof lift.",
+         "在爆炸危险区，不要把电梯门设在危险区内，否则要选防爆电梯。"
+        ],
+        [
+         "A freight lift is normally not an escape route, and it should not be counted as a fire lift.",
+         "货梯通常不作疏散通道，也不能当作消防电梯。"
+        ],
+        [
+         "In a cleanroom or a food plant, ask for a stainless steel car, and protect the walls with guards.",
+         "在洁净室或食品厂，要选不锈钢轿厢，并在轿壁上加防撞护板。"
+        ],
+        [
+         "Check the levelling accuracy between the car and the floor, because a pallet jack can get stuck on a small step.",
+         "要核对轿厢与楼面的平层精度，因为一个小台阶就可能卡住地牛。"
+        ],
+        [
+         "Leave enough turning space in front of the door.",
+         "门前要留出足够的回转空间。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "What information do you need before you design a freight lift?",
+        "设计货梯之前你需要哪些信息？"
+       ],
+       "a": [
+        [
+         "I need the heaviest load, the size of the cargo, and the loading method, for example a pallet jack or a forklift.",
+         "我需要最重的荷载、货物尺寸和装载方式，比如地牛还是叉车。"
+        ],
+        [
+         "I also need the floor levels, the travel height, and the position of the shaft.",
+         "我还需要楼层标高、提升高度和井道位置。"
+        ],
+        [
+         "Then I confirm the shaft, the pit, and the overhead dimensions with the lift supplier.",
+         "然后与电梯供应商确认井道、底坑和顶层高度的尺寸。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What special points do you check for a freight lift in an industrial building?",
+        "在工业建筑里，你会特别检查货梯的哪些方面？"
+       ],
+       "a": [
+        [
+         "I check whether the lift is in an explosion hazard area, and I avoid putting the door there.",
+         "我检查电梯是否在爆炸危险区，并避免把门设在那里。"
+        ],
+        [
+         "I check the levelling accuracy and the turning space for pallet jacks.",
+         "我检查平层精度和地牛的回转空间。"
+        ],
+        [
+         "I also give the lift loads to the structural engineer early.",
+         "我还会尽早把电梯荷载提给结构工程师。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "levelling": "ˈlɛvəlɪŋ|n.|平层；找平|alignment|—|levelling accuracy 平层精度",
+      "overhead": "ˈoʊvərˌhɛd|n.|顶层高度；头顶空间|headroom|—|overhead height 顶层高度",
+      "margin": "ˈmɑrdʒɪn|n.|余量；裕度|allowance|—|safety margin 安全余量",
+      "guides": "ɡaɪdz|n.|导轨|rails|—|guide rail 导轨",
+      "loading": "ˈloʊdɪŋ|n.|装载；荷载|—|unloading 卸载|loading method 装载方式；load capacity 载重能力",
+      "turning": "ˈtɜrnɪŋ|n.|转弯；回转|—|—|turning space 回转空间；turning circle 回转圆",
+      "sill": "sɪl|n.|门坎；地坎|threshold|—|landing sill 层门地坎"
+     }
+    }
+   ]
+  },
+  {
+   "n": "管理类",
+   "c": [
+    {
+     "t": "跨专业提资与模型协调",
+     "a": [
+      {
+       "k": "me",
+       "s": [
+        [
+         "On one project, a change in one discipline often affected the others, so I sent input to each team.",
+         "在一个项目中，一个专业的改动常常会影响其他专业，所以我会向各团队发提资。"
+        ],
+        [
+         "When the five G machine room moved to the utility building, the building indicators changed.",
+         "当 5G 机房放到公用工程楼上后，建筑指标发生了变化。"
+        ],
+        [
+         "I sent the new project summary to every discipline.",
+         "我把新的工程概况发给了每个专业。"
+        ],
+        [
+         "The actual floor area was about seven thousand and seventy square metres, and the calculated floor area was about eleven thousand seven hundred and fifty.",
+         "实际建筑面积约七千零七十平方米，计算建筑面积约一万一千七百五十平方米。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "When you send input to other teams, say what changed, which drawing is affected, and what you need from them.",
+         "向其他团队提资时，要说明改了什么、哪张图受影响、需要他们做什么。"
+        ],
+        [
+         "Put the date and the version on every input.",
+         "每份提资都要标注日期和版本。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In another case, a water pipe had to pass through the floor slab, so I mirrored a whole office room on the second floor.",
+         "另一次，一根水管必须穿过楼板，所以我把二楼的一间办公室整个镜像了。"
+        ],
+        [
+         "The doors and sockets moved, so I informed all disciplines.",
+         "门和插座的位置都变了，所以我通知了所有专业。"
+        ],
+        [
+         "We also asked the structural engineer to add secondary beams for the two roof huts.",
+         "我们还请结构工程师为两个屋顶小间增加次梁。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "A good way to avoid conflict is to share the model changes in a short meeting.",
+         "避免冲突的好办法是在短会上分享模型的改动。"
+        ],
+        [
+         "Say: this change affects your drawings, could you please check?",
+         "可以说：这项改动会影响你们的图纸，请查看。"
+        ]
+       ]
+      },
+      {
+       "k": "me",
+       "s": [
+        [
+         "In the BIM review for the utility building, we found some problems.",
+         "在公用工程楼的 BIM 评审中，我们发现了一些问题。"
+        ],
+        [
+         "A vertical ladder needs a cage, and the door should have a spring, so nobody falls out.",
+         "垂直爬梯需要护笼，门要加弹簧，防止有人摔出去。"
+        ],
+        [
+         "The pipes had to pass between the hoist track and the concrete beam, about two hundred and fifty millimetres below the main beam.",
+         "管线要从电动葫芦轨道和混凝土梁之间穿过，位置在主梁下约两百五十毫米。"
+        ],
+        [
+         "Also, a column in front of the pipe gallery blocked the equipment transport route.",
+         "另外，管廊前的一根柱子挡住了设备运输路线。"
+        ]
+       ]
+      },
+      {
+       "k": "ai",
+       "s": [
+        [
+         "In a BIM review, record every issue with a picture, a location, and an owner.",
+         "BIM 评审中，每个问题都要记录图片、位置和负责人。"
+        ]
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": [
+        "How do you coordinate changes between disciplines?",
+        "你如何协调各专业之间的变更？"
+       ],
+       "a": [
+        [
+         "I send a clear input with the change, the affected drawings, and the date.",
+         "我发一份清楚的提资，写明改动、受影响的图纸和日期。"
+        ],
+        [
+         "I follow up until each discipline confirms.",
+         "我持续跟进，直到每个专业确认。"
+        ],
+        [
+         "I also use BIM review meetings to find clashes early.",
+         "我还会通过 BIM 评审会尽早发现碰撞。"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Tell me about a problem you found in a BIM review.",
+        "说说你在 BIM 评审中发现的一个问题。"
+       ],
+       "a": [
+        [
+         "In one review, a pipe route clashed with a hoist track and a beam.",
+         "在一次评审中，一条管线路由与葫芦轨道和梁发生了碰撞。"
+        ],
+        [
+         "We agreed to run the pipes between them, with a clear gap below the main beam.",
+         "我们商定让管线从它们之间穿过，并在主梁下留出净空。"
+        ],
+        [
+         "I updated the model and told every discipline.",
+         "我更新了模型，并告知每个专业。"
+        ]
+       ]
+      }
+     ],
+     "v": {
+      "indicators": "ˈɪndɪˌkeɪtərz|n.|指标|metrics|—|building indicators 建筑指标；key indicators 关键指标",
+      "mirrored": "ˈmɪrərd|adj.|镜像的|flipped|—|mirrored layout 镜像布局",
+      "secondary": "ˈsɛkənˌdɛri|adj.|次要的；次级的|minor|primary 主要的|secondary beam 次梁",
+      "gallery": "ˈɡæləri|n.|廊道|corridor|—|pipe gallery 管廊",
+      "track": "træk|n.|轨道|rail|—|hoist track 葫芦轨道",
+      "spring": "sprɪŋ|n.|弹簧|—|—|spring door 弹簧门",
+      "summary": "ˈsʌməri|n.|概况；总结|overview|—|project summary 工程概况"
+     }
+    }
+   ]
+  }
+ ]
+}
